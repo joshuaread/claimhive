@@ -38,6 +38,9 @@ ClaimHive is a cloud-based practice management and document-automation platform 
 - About: https://claimhive.app/about
 - Privacy: https://claimhive.app/privacy
 - Terms: https://claimhive.app/terms
+- Start: https://claimhive.app/start
+- Blog: https://claimhive.app/blog
+- Hail map: https://claimhive.app/hail-map
 
 ## Guides
 - ClaimHive Blog: https://claimhive.app/blog
