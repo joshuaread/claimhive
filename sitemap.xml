@@ -62,13 +62,43 @@
   </url>
   <url>
     <loc>https://claimhive.app/blog</loc>
-    <lastmod>2026-11-01</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.6</priority>
     <changefreq>weekly</changefreq>
   </url>
   <url>
     <loc>https://claimhive.app/blog/public-adjuster-record-keeping</loc>
     <lastmod>2026-11-01</lastmod>
+    <priority>0.6</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://claimhive.app/blog/how-to-become-a-public-adjuster</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://claimhive.app/blog/public-adjuster-fees</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://claimhive.app/blog/public-adjuster-contract-requirements</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://claimhive.app/blog/insurance-claim-deadlines-texas-florida</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://claimhive.app/blog/document-hail-and-wind-damage</loc>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
   </url>
