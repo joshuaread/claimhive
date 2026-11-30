@@ -105,19 +105,19 @@
   <header class="site-header" style="border-bottom: 1px solid var(--hive-border-subtle); background: rgba(250, 249, 246, 0.94);">
     <div class="container container-wide">
       <nav class="nav-bar" style="height: 72px;">
-        <a href="index.html" class="brand-logo-link" aria-label="ClaimHive Home">
+        <a href="/" class="brand-logo-link" aria-label="ClaimHive Home">
           <img src="assets/claim-hive-horizontal.svg" alt="ClaimHive" class="brand-logo-img" style="height: 32px;" width="130" height="32">
         </a>
 
         <ul class="nav-links">
-          <li><a href="index.html" class="nav-link active">Home</a></li>
-          <li><a href="product.html" class="nav-link">Product</a></li>
-          <li><a href="pricing.html" class="nav-link">Pricing</a></li>
-          <li><a href="about.html" class="nav-link">About</a></li>
+          <li><a href="/" class="nav-link active">Home</a></li>
+          <li><a href="/product" class="nav-link">Product</a></li>
+          <li><a href="/pricing" class="nav-link">Pricing</a></li>
+          <li><a href="/about" class="nav-link">About</a></li>
         </ul>
 
         <div class="nav-actions">
-          <a href="request.html?cohort=beta" class="btn btn-sm btn-navy" style="background: #1A1A1A; color: #FFFFFF; border-radius: 999px; padding: 0.5rem 1.15rem; font-size: 0.8125rem; font-weight: 600;" data-open-modal="beta" data-cta-location="nav">
+          <a href="/request?cohort=beta" class="btn btn-sm btn-navy" style="background: #1A1A1A; color: #FFFFFF; border-radius: 999px; padding: 0.5rem 1.15rem; font-size: 0.8125rem; font-weight: 600;" data-open-modal="beta" data-cta-location="nav">
             Request beta access
           </a>
           <button class="mobile-toggle" aria-label="Toggle Navigation">☰</button>
@@ -128,12 +128,12 @@
 
   <!-- MOBILE MENU DRAWER -->
   <div class="mobile-menu-drawer">
-    <a href="index.html" class="nav-link active">Home</a>
-    <a href="product.html" class="nav-link">Product</a>
-    <a href="pricing.html" class="nav-link">Pricing</a>
-    <a href="about.html" class="nav-link">About</a>
+    <a href="/" class="nav-link active">Home</a>
+    <a href="/product" class="nav-link">Product</a>
+    <a href="/pricing" class="nav-link">Pricing</a>
+    <a href="/about" class="nav-link">About</a>
     <div style="margin-top: 1.5rem;">
-      <a href="request.html?cohort=beta" class="btn btn-lg btn-gold" style="width: 100%; text-align: center;" data-open-modal="beta" data-cta-location="mobile_nav">
+      <a href="/request?cohort=beta" class="btn btn-lg btn-gold" style="width: 100%; text-align: center;" data-open-modal="beta" data-cta-location="mobile_nav">
         Request beta access
       </a>
     </div>
@@ -171,7 +171,7 @@
               <a href="https://ops.claimhive.app/login" class="btn btn-gold btn-alpha-pulse" style="padding: 0.75rem 1.65rem; border-radius: 999px; font-weight: 600;" data-cta-location="hero_start_free">
                 Start free until Jan 1, 2027
               </a>
-              <a href="request.html?cohort=beta" class="btn btn-outline" style="padding: 0.75rem 1.65rem; border-radius: 999px; background: #FFFFFF; font-weight: 600; color: var(--hive-ink); border-color: var(--hive-border-strong);" data-cta-location="hero">
+              <a href="/request?cohort=beta" class="btn btn-outline" style="padding: 0.75rem 1.65rem; border-radius: 999px; background: #FFFFFF; font-weight: 600; color: var(--hive-ink); border-color: var(--hive-border-strong);" data-cta-location="hero">
                 Request beta access
               </a>
             </div>
@@ -428,7 +428,7 @@
           <span>exclusive features no other public adjusting platform lists. 56 capabilities in all.</span>
         </div>
         <div>
-          <a href="product.html#competitor-matrix" class="strip-compare-link">
+          <a href="/product#competitor-matrix" class="strip-compare-link">
             <span>View comparison chart</span>
             <span style="font-size: 1rem; line-height: 1;">&rarr;</span>
           </a>
@@ -597,7 +597,7 @@
         </div>
 
         <div>
-          <a href="pricing.html" class="btn btn-outline" style="border-radius: 999px; padding: 0.75rem 2rem; background: #FFFFFF; font-weight: 600; color: var(--hive-ink); border-color: var(--hive-border-strong);">
+          <a href="/pricing" class="btn btn-outline" style="border-radius: 999px; padding: 0.75rem 2rem; background: #FFFFFF; font-weight: 600; color: var(--hive-ink); border-color: var(--hive-border-strong);">
             See pricing
           </a>
         </div>
@@ -717,17 +717,20 @@
 
         <div class="footer-nav-col">
           <div class="footer-nav-title">Navigation</div>
-          <a href="index.html" class="footer-nav-link">Home</a>
-          <a href="product.html" class="footer-nav-link">Product</a>
-          <a href="pricing.html" class="footer-nav-link">Pricing</a>
-          <a href="about.html" class="footer-nav-link">About Us</a>
+          <a href="/" class="footer-nav-link">Home</a>
+          <a href="/product" class="footer-nav-link">Product</a>
+          <a href="/pricing" class="footer-nav-link">Pricing</a>
+          <a href="/about" class="footer-nav-link">About Us</a>
+          <a href="/blog" class="footer-nav-link">Blog</a>
+          <a href="/hail-map" class="footer-nav-link">Hail map</a>
+          <a href="/start" class="footer-nav-link">Start</a>
         </div>
 
         <div class="footer-nav-col">
           <div class="footer-nav-title">Trust &amp; Legal</div>
-          <a href="security.html" class="footer-nav-link">Security &amp; Trust</a>
-          <a href="privacy.html" class="footer-nav-link">Privacy Policy</a>
-          <a href="terms.html" class="footer-nav-link">Terms of Service</a>
+          <a href="/security" class="footer-nav-link">Security &amp; Trust</a>
+          <a href="/privacy" class="footer-nav-link">Privacy Policy</a>
+          <a href="/terms" class="footer-nav-link">Terms of Service</a>
           <a href="mailto:hello@claimhive.app" class="footer-nav-link">hello@claimhive.app</a>
         </div>
 

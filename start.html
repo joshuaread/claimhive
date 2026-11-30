@@ -6,7 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <title>Claim management for public adjusters | ClaimHive</title>
   <meta name="description"
-    content="Every claim. Every deadline. Every check. One place. ClaimHive drafts carrier replies for your yes, tracks state deadlines you confirm, and follows carrier checks and commissions.">
+    content="Every claim, deadline, and check in one place. ClaimHive drafts carrier replies for your yes, tracks deadlines you confirm, and follows checks and commissions.">
   <link rel="canonical" href="https://claimhive.app/start">
   <meta name="theme-color" content="#FFFFFF">
 
@@ -46,7 +46,7 @@
   <meta property="og:url" content="https://claimhive.app/start">
   <meta property="og:title" content="Claim management for public adjusters | ClaimHive">
   <meta property="og:description"
-    content="Every claim. Every deadline. Every check. One place. ClaimHive drafts carrier replies for your yes, tracks state deadlines you confirm, and follows carrier checks and commissions.">
+    content="Every claim, deadline, and check in one place. ClaimHive drafts carrier replies for your yes, tracks deadlines you confirm, and follows checks and commissions.">
   <meta property="og:image" content="https://claimhive.app/assets/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -57,7 +57,7 @@
   <meta name="twitter:url" content="https://claimhive.app/start">
   <meta name="twitter:title" content="Claim management for public adjusters | ClaimHive">
   <meta name="twitter:description"
-    content="Every claim. Every deadline. Every check. One place. ClaimHive drafts carrier replies for your yes, tracks state deadlines you confirm, and follows carrier checks and commissions.">
+    content="Every claim, deadline, and check in one place. ClaimHive drafts carrier replies for your yes, tracks deadlines you confirm, and follows checks and commissions.">
   <meta name="twitter:image" content="https://claimhive.app/assets/og-image.png">
 
   <!-- Inertial smooth scrolling (Lenis) + Unified Analytics + Parallel Agent Board + Page Engine -->
@@ -65,6 +65,157 @@
   <script src="js/analytics.js" defer></script>
   <script src="js/claim-run.js" defer></script>
   <script src="js/start-huge.js" defer></script>
+
+  <!-- Structured data: Organization + SoftwareApplication (same nodes as index.html), WebPage, FAQPage -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://claimhive.app/#organization",
+      "name": "ClaimHive",
+      "url": "https://claimhive.app",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://claimhive.app/assets/claim-hive-logo.png"
+      },
+      "email": "hello@claimhive.app",
+      "description": "ClaimHive is an AI command center and CRM for licensed U.S. public adjusting firms. Beta is open.",
+      "sameAs": [
+        "https://www.linkedin.com/company/claimhive/",
+        "https://x.com/ClaimHiveApp",
+        "https://www.youtube.com/@ClaimHive"
+      ]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://claimhive.app/#software",
+      "name": "ClaimHive",
+      "url": "https://claimhive.app",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Web",
+      "description": "ClaimHive is the AI command center and CRM built with working public adjusters. Beta is open. Founding price is $80 per seat per month plus direct token usage, locked for as long as the firm stays subscribed, for firms that join before January 31, 2027.",
+      "offers": {
+        "@type": "Offer",
+        "price": "80",
+        "priceCurrency": "USD",
+        "description": "$80 per seat per month plus direct token usage"
+      },
+      "publisher": {
+        "@id": "https://claimhive.app/#organization"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://claimhive.app/start#webpage",
+      "url": "https://claimhive.app/start",
+      "name": "Claim management for public adjusters | ClaimHive",
+      "description": "Every claim, deadline, and check in one place. ClaimHive drafts carrier replies for your yes, tracks deadlines you confirm, and follows checks and commissions.",
+      "isPartOf": {
+        "@id": "https://claimhive.app/#organization"
+      },
+      "about": {
+        "@id": "https://claimhive.app/#software"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://claimhive.app/start#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is my client data used to train public AI?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. ClaimHive does not use customer claim documents, estimates, photos, or messages to train public AI models or models shared across firms, and we never sell adjuster or client data. When ClaimHive's AI sorts email, reads a document, or drafts a reply, that content goes to a third-party AI provider that processes it under its own terms (we do not make a retention guarantee on its behalf). AI requests and responses may also be logged for debugging by our observability provider. Google OAuth tokens are encrypted with AES-256-GCM, all data is encrypted in transit (TLS), and firm owners and admins must use two-step sign-in. Read more in our privacy policy and on our security page."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will it replace my CRM?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It's built to. Claims, contacts, documents, tasks, deadlines and leads live in one place. The client portal is Coming soon. ClaimHive is claim management for public adjusters, with a leads list and a lead form for your website. Each claim has its documents, tasks, deadlines and timeline in one file."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I lose control?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. ClaimHive drafts the reply. You approve every reply. Nothing goes out until you approve it."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much does ClaimHive cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Free until January 1, 2027. Then $80/seat/month, the founding rate. We estimate AI usage at about $50 per seat per month for a typical seat. It is an estimate, not a guarantee."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does the claim team preview show?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A preview of specialist agents working one claim at the same time, with you approving what leaves. It is coming before GA and is not in the beta today."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What software do public adjusters use to manage claims?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Public adjusters often spread a claim across email, folders, spreadsheets and notes. ClaimHive is claim management built for that work. It drafts replies to your claim emails and keeps each claim's documents, tasks, deadlines and timeline in one file."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Which email does ClaimHive work with?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Your Gmail. You connect it during setup."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does ClaimHive track state deadlines?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "ClaimHive tracks state deadlines on the claim, including proof of loss. You confirm the dates for your states."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I get leads from my own website?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. ClaimHive has a lead form you can put on your own website, and a leads list with AI review."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use my own templates for letters and documents?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. ClaimHive builds letters and documents from your own templates."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I track carrier checks and commissions?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, for admin roles. ClaimHive has a CFO view, commissions and carrier check tracking."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
 </head>
 
 <body>
@@ -1130,8 +1281,8 @@
                 </li>
                 <li>Google OAuth tokens are encrypted with AES-256-GCM, all data is encrypted in transit (TLS), and firm
                   owners and admins must use two-step sign-in.</li>
-                <li>Read more in our <a href="privacy.html">privacy policy</a> and on our <a
-                    href="security.html">security page</a>.</li>
+                <li>Read more in our <a href="/privacy">privacy policy</a> and on our <a
+                    href="/security">security page</a>.</li>
               </ul>
             </details>
             <details class="hg-faq-item">
@@ -1230,9 +1381,12 @@
   <footer class="hg-footer" data-surface="dark">
     <div class="hg-wrap hg-footer__inner">
       <nav aria-label="Legal">
-        <a href="privacy.html">Privacy</a>
-        <a href="terms.html">Terms</a>
-        <a href="security.html">Security</a>
+        <a href="/">Home</a>
+        <a href="/blog">Blog</a>
+        <a href="/hail-map">Hail map</a>
+        <a href="/privacy">Privacy</a>
+        <a href="/terms">Terms</a>
+        <a href="/security">Security</a>
       </nav>
       <p>&copy; 2026 ClaimHive Inc.</p>
     </div>
