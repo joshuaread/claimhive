@@ -62,7 +62,7 @@
   </url>
   <url>
     <loc>https://claimhive.app/blog</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.6</priority>
     <changefreq>weekly</changefreq>
   </url>
@@ -99,6 +99,18 @@
   <url>
     <loc>https://claimhive.app/blog/document-hail-and-wind-damage</loc>
     <lastmod>2026-11-30</lastmod>
+    <priority>0.6</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://claimhive.app/blog/pennsylvania-public-adjuster-law-2026</loc>
+    <lastmod>2026-12-24</lastmod>
+    <priority>0.6</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://claimhive.app/blog/texas-appraisal-rules-2027</loc>
+    <lastmod>2026-12-24</lastmod>
     <priority>0.6</priority>
     <changefreq>monthly</changefreq>
   </url>
