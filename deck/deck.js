@@ -25,6 +25,7 @@
       el.classList.toggle('in', revealAll || n < step);
     });
     slide.classList.toggle('s1', revealAll || step >= 1);
+    slide.classList.toggle('s2', revealAll || step >= 2);
     countEl.textContent = (cur + 1) + ' / ' + slides.length + '  ' + slide.getAttribute('data-title');
     var counts = slide.querySelectorAll('.p-to .count');
     counts.forEach(function (c) {
@@ -83,7 +84,7 @@
     if (e.clientX < window.innerWidth * 0.2) prev(); else next();
   });
   window.addEventListener('resize', fit);
-  window.addEventListener('beforeprint', function () { document.body.classList.add('print'); slides.forEach(function (s) { s.classList.add('s1'); }); });
+  window.addEventListener('beforeprint', function () { document.body.classList.add('print'); slides.forEach(function (s) { s.classList.add('s1', 's2'); }); });
   window.addEventListener('afterprint', function () { document.body.classList.remove('print'); render(false); });
 
   fit();
