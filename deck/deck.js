@@ -4,6 +4,7 @@
   var countEl = document.getElementById('count');
   var cur = 0;
   var step = 0;
+  var allMode = false;
 
   function fit() {
     var s = Math.min(window.innerWidth / 1920, window.innerHeight / 1080);
@@ -46,12 +47,12 @@
   function show(i, startStep) {
     cur = Math.max(0, Math.min(slides.length - 1, i));
     slides.forEach(function (s, k) { s.classList.toggle('active', k === cur); });
-    step = startStep || 0;
+    step = allMode ? maxStep(slides[cur]) : (startStep || 0);
     slides[cur].querySelectorAll('.count[data-done]').forEach(function (c) {
       delete c.dataset.done;
       c.textContent = c.dataset.from;
     });
-    render(false);
+    render(allMode);
     history.replaceState(null, '', '#' + (cur + 1));
   }
 
@@ -72,6 +73,7 @@
   }
 
   document.addEventListener('keydown', function (e) {
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
     if (e.key === 'ArrowRight' || e.key === ' ' || e.key === 'PageDown' || e.key === 'Enter') { e.preventDefault(); next(); }
     else if (e.key === 'ArrowLeft' || e.key === 'PageUp' || e.key === 'Backspace') { e.preventDefault(); prev(); }
     else if (e.key === 'Home') show(0, 0);
@@ -84,13 +86,13 @@
     if (e.clientX < window.innerWidth * 0.2) prev(); else next();
   });
   window.addEventListener('resize', fit);
-  window.addEventListener('beforeprint', function () { document.body.classList.add('print'); slides.forEach(function (s) { s.classList.add('s1', 's2'); }); });
-  window.addEventListener('afterprint', function () { document.body.classList.remove('print'); render(false); });
+  window.addEventListener('beforeprint', function () { document.body.classList.add('print'); document.querySelectorAll('.count').forEach(function (c) { c.textContent = c.dataset.to; c.dataset.done = '1'; }); slides.forEach(function (s) { s.classList.add('s1', 's2'); }); });
+  window.addEventListener('afterprint', function () { document.body.classList.remove('print'); show(cur, step); });
 
   fit();
   var start = parseInt((location.hash || '#1').slice(1), 10) - 1 || 0;
   var q = new URLSearchParams(location.search);
+  allMode = q.get('all') === '1';
   show(start, 0);
-  if (q.get('all') === '1') render(true);
-  window.__deck = { show: show, next: next, prev: prev, all: function () { render(true); }, count: slides.length };
+  window.__deck = { show: show, next: next, prev: prev, all: function () { allMode = true; step = maxStep(slides[cur]); render(true); }, count: slides.length };
 })();

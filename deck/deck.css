@@ -211,6 +211,7 @@ h1.big{font-size:116px}
 .hint{opacity:.8}
 
 @media print{
+  *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
   @page{size:1920px 1080px;margin:0}
   html,body{overflow:visible;height:auto;background:#fff}
   #viewport{position:static;display:block}
