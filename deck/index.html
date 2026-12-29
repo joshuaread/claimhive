@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ClaimHive: Pitch deck for public adjusters</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="../favicon.ico">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&family=Merriweather:wght@700;900&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="deck.css">
+</head>
+<body>
+<div id="viewport">
+<div id="stage">
+
+<!-- 1. COLD OPEN -->
+<section class="slide dark" data-title="Cold open">
+  <div class="pattern"></div>
+  <div class="center">
+    <div class="mono dim b" data-b="0">11:42 PM · TUESDAY</div>
+    <div class="phone b" data-b="1">
+      <div class="phone-head"><span class="dot"></span> Gmail · Sample Carrier adjuster</div>
+      <div class="phone-body">
+        <strong>RE: RE: RE: FW: Claim 4417</strong>
+        <p>&ldquo;Did you send the updated photos yet? Waiting since Tuesday.&rdquo;</p>
+      </div>
+    </div>
+    <h1 class="big b" data-b="2">You know this email.</h1>
+    <p class="sub b" data-b="3">You sent the photos. You just can&rsquo;t remember <em>where</em>.</p>
+  </div>
+  <div class="foot-brand"><img src="../assets/claim-hive-icon.svg" alt=""> ClaimHive</div>
+</section>
+
+<!-- 2. THE PILE -->
+<section class="slide light pile-slide" data-title="The pile">
+  <div class="kicker">THE REAL JOB</div>
+  <h2>Public adjusting is a 7-tab job.</h2>
+  <div class="pile">
+    <div class="chip c1 b" data-b="0"><span class="chip-t">Sales CRM</span><span class="chip-s">No proof-of-loss field</span></div>
+    <div class="chip c2 b" data-b="0"><span class="chip-t">Gmail</span><span class="chip-s bad">87 unread</span></div>
+    <div class="chip c3 b" data-b="0"><span class="chip-t">Google Drive</span><span class="chip-s">policy_scan_FINAL_v2.pdf</span></div>
+    <div class="chip c4 b" data-b="0"><span class="chip-t">Tracker_v9.xlsx</span><span class="chip-s bad">#REF!</span></div>
+    <div class="chip c5 b" data-b="0"><span class="chip-t">Task app</span><span class="chip-s bad">12 overdue</span></div>
+    <div class="chip c6 b" data-b="0"><span class="chip-t">Portal add-on</span><span class="chip-s">Not synced</span></div>
+    <div class="chip c7 b" data-b="0"><span class="chip-t">Sticky note</span><span class="chip-s bad">POL DUE FRIDAY??</span></div>
+  </div>
+  <p class="punch b" data-b="1">Every handoff between tabs is a place a claim can die.</p>
+</section>
+
+<!-- 3. ONE FILE -->
+<section class="slide light collapse-slide" data-title="One file">
+  <div class="kicker">THE FIX</div>
+  <h2>One claim. One file. One login.</h2>
+  <div class="collapse-stage">
+    <div class="mini m1">Sales CRM</div><div class="mini m2">Gmail</div><div class="mini m3">Drive</div>
+    <div class="mini m4">Sheet</div><div class="mini m5">Tasks</div><div class="mini m6">Portal</div><div class="mini m7">Notes</div>
+    <div class="file-card">
+      <div class="file-head"><span class="mono">CLAIM 4417 · SAMPLE</span><span class="pill ok">On track</span></div>
+      <div class="file-grid">
+        <div><label>Carrier emails</label><b>14</b></div>
+        <div><label>Documents</label><b>38</b></div>
+        <div><label>Next deadline</label><b class="warn">Proof of loss · 3 days</b></div>
+        <div><label>Next action</label><b>Send reinspection times</b></div>
+      </div>
+      <div class="file-foot">Emails · documents · tasks · deadlines · estimate · checks</div>
+    </div>
+  </div>
+  <p class="punch b" data-b="1">Your next step is always right in front of you.</p>
+</section>
+
+<!-- 4. EMAIL -> DRAFT -->
+<section class="slide light email-slide" data-title="Drafts while you work">
+  <div class="kicker">AHA 1 · EMAILS ANSWER THEMSELVES (ALMOST)</div>
+  <h2>The reply is already written.<br><span class="gold">You just say yes.</span></h2>
+  <div class="email-flow">
+    <div class="card carrier b" data-b="0">
+      <div class="card-top"><span class="pill">New in Gmail</span> <span>Sample Carrier adjuster</span></div>
+      <p>&ldquo;We would like to reinspect the property. Please send two times next week that work for the policyholder.&rdquo;</p>
+    </div>
+    <div class="arrow b" data-b="1">
+      <div class="tag">Claim matched: 4417</div>
+      <div class="tag">Reinspection request detected</div>
+      <div class="tag">Photo set ready</div>
+    </div>
+    <div class="card draft b" data-b="2">
+      <div class="card-top"><span class="pill gold">Draft · waiting for you</span></div>
+      <p>&ldquo;Thanks for the note. The policyholder can meet you Tuesday or Thursday morning next week. Tell me which works and I will be on site. The updated photo set is on the claim file.&rdquo;</p>
+      <div class="btn b" data-b="3">Approve reply</div>
+    </div>
+  </div>
+  <p class="fine">Sample workflow, fictional claim. Nothing is sent until you approve it.</p>
+</section>
+
+<!-- 5. ESTIMATE COMPARISON -->
+<section class="slide light est-slide" data-title="Estimate comparison">
+  <div class="kicker">AHA 2 · THE GAP, IN THREE CLICKS</div>
+  <h2>Your estimate next to theirs.<br><span class="gold">The difference can&rsquo;t hide.</span></h2>
+  <table class="est">
+    <thead><tr><th>Line item</th><th>Your Xactimate</th><th>Carrier</th><th>What ClaimHive flags</th></tr></thead>
+    <tbody>
+      <tr class="b" data-b="0"><td>Tear off shingle roof</td><td>38.0 SQ · $2,371</td><td>31.0 SQ · $1,677</td><td><span class="flag q">Quantity cut</span></td></tr>
+      <tr class="b" data-b="0"><td>Laminated shingles + felt</td><td>38.0 SQ · $12,105</td><td>31.0 SQ · $8,407</td><td><span class="flag p">Lower price</span> <span class="flag q">Quantity cut</span></td></tr>
+      <tr class="b" data-b="0"><td>Drip edge</td><td>412 LF · $1,599</td><td class="miss">Not included</td><td><span class="flag m">Missing item</span></td></tr>
+      <tr class="b" data-b="0"><td>Ridge vent</td><td>86 LF · $948</td><td>86 LF · $948</td><td><span class="flag ok">Match</span></td></tr>
+      <tr class="b" data-b="0"><td>Interior drywall repair</td><td>3 rooms · $2,340</td><td class="miss">Not included</td><td><span class="flag m">Missing item</span></td></tr>
+    </tbody>
+    <tfoot><tr class="b" data-b="1"><td>Total</td><td>$19,363</td><td>$11,032</td><td class="gap">$8,331 gap, found in seconds</td></tr></tfoot>
+  </table>
+  <p class="punch small b" data-b="2">The differences were always there. Now you see them before the carrier call.</p>
+  <p class="fine">Sample data, fictional claim. ClaimHive organizes and reconciles Xactimate and Symbility estimates. It does not price line items.</p>
+</section>
+
+<!-- 6. DEADLINES -->
+<section class="slide dark deadline-slide" data-title="Deadlines">
+  <div class="pattern"></div>
+  <div class="kicker gold">AHA 3 · NOTHING SLIPS</div>
+  <h2>The deadline finds you.<br><span class="gold">You don&rsquo;t find the deadline.</span></h2>
+  <div class="dl-grid">
+    <div class="dl hot b" data-b="0"><div class="dl-when">3 days</div><div class="dl-what">Proof of loss due</div><div class="dl-claim">Claim 4417 · sample</div></div>
+    <div class="dl warn b" data-b="1"><div class="dl-when">Today</div><div class="dl-what">Carrier reply overdue, follow up</div><div class="dl-claim">Claim 4392 · sample</div></div>
+    <div class="dl b" data-b="2"><div class="dl-when">Tue</div><div class="dl-what">Reinspection, confirm times</div><div class="dl-claim">Claim 4417 · sample</div></div>
+    <div class="dl stale b" data-b="3"><div class="dl-when">9 days quiet</div><div class="dl-what">Stale claim watchdog: no activity</div><div class="dl-claim">Claim 4301 · sample</div></div>
+  </div>
+  <p class="punch light-txt b" data-b="4">Zero files sit forgotten. Zero &ldquo;POL due Friday??&rdquo; sticky notes.</p>
+  <p class="fine dark-fine">Sample data. Deadlines vary by state, and you confirm the dates for your state.</p>
+</section>
+
+<!-- 7. AGENTS -->
+<section class="slide light agents-slide" data-title="Your claim team">
+  <div class="kicker">AHA 4 · YOUR WHOLE CLAIM TEAM, WORKING AT ONCE</div>
+  <h2>One claim comes in.<br><span class="gold">Chip&rsquo;s agents start working.</span></h2>
+  <div class="agents">
+    <div class="ag b" data-b="0"><i></i><b>Reads the policy</b><span>Endorsements, limits, exclusions</span></div>
+    <div class="ag b" data-b="0"><i></i><b>Checks the weather</b><span>Date-of-loss storm data</span></div>
+    <div class="ag b" data-b="0"><i></i><b>Screens red flags</b><span>Before you commit</span></div>
+    <div class="ag b" data-b="0"><i></i><b>Drafts the paperwork</b><span>Agreement, letter of rep</span></div>
+    <div class="ag b" data-b="0"><i></i><b>Builds proof of loss</b><span>Ready for review</span></div>
+  </div>
+  <div class="gate b" data-b="1">
+    <div class="gate-l">Claim package ready.</div>
+    <div class="gate-r">Nothing goes to the carrier until <b>you</b> say yes.</div>
+  </div>
+  <p class="fine">Agent run shown is a preview of a feature coming before GA. Example values are fictional. Every draft and deadline calculation requires licensed adjuster review.</p>
+</section>
+
+<!-- 8. EXPORT + MONEY -->
+<section class="slide light two-col" data-title="Export and back office">
+  <div class="kicker">AHA 5 · THE FILE IS ALWAYS READY. SO IS THE MONEY.</div>
+  <h2>Attorney needs the file?<br><span class="gold">One click.</span></h2>
+  <div class="cols">
+    <div class="col b" data-b="0">
+      <div class="col-h">Export the whole claim</div>
+      <ul class="timeline">
+        <li><b>Mar 3</b> Loss reported</li>
+        <li><b>Mar 5</b> Letter of representation sent</li>
+        <li><b>Mar 12</b> Carrier inspection</li>
+        <li><b>Mar 29</b> Carrier estimate received</li>
+        <li><b>Apr 2</b> Rebuttal and demand sent</li>
+      </ul>
+      <div class="btn">Export claim file &rarr;</div>
+      <p class="mini-note">Every document, email, and event already in order. No late nights digging through folders.</p>
+    </div>
+    <div class="col b" data-b="1">
+      <div class="col-h">Know what you&rsquo;re owed</div>
+      <div class="money">
+        <div class="mrow"><span>Negotiating</span><b>$412,000</b></div>
+        <div class="mrow"><span>Agreed, awaiting check</span><b>$96,500</b></div>
+        <div class="mrow"><span>Check received</span><b>$58,200</b></div>
+        <div class="mrow tot"><span>Contingency fees pipeline</span><b>Tracked live</b></div>
+      </div>
+      <p class="mini-note">Fees by stage, carrier checks, and adjuster commissions, tied to the claim files that earn them. Sample numbers.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 9. LEADS -->
+<section class="slide dark leads-slide" data-title="Lead engine">
+  <div class="pattern"></div>
+  <div class="kicker gold">AHA 6 · OWN YOUR PIPELINE</div>
+  <h2>If someone else controls your referrals,<br><span class="gold">they control your income.</span></h2>
+  <div class="lead-row">
+    <div class="lead-big b" data-b="0"><span class="num">&lt; $1.50</span><span class="lbl">per lead from the ClaimHive form on your own site</span></div>
+    <div class="lead-steps">
+      <div class="ls b" data-b="1"><b>1</b> Add the lead form to your website</div>
+      <div class="ls b" data-b="2"><b>2</b> AI checks each lead</div>
+      <div class="ls b" data-b="3"><b>3</b> Straight into your pipeline</div>
+      <div class="ls b" data-b="4"><b>4</b> Pass jobs to trusted contractors, not the other way around</div>
+    </div>
+  </div>
+  <p class="fine dark-fine">Hail and storm radar lead detection and aerial roof measurements: roofs coming before GA.</p>
+</section>
+
+<!-- 10. PROOF -->
+<section class="slide light proof-slide" data-title="Proof">
+  <div class="kicker">THE RESULT</div>
+  <h2>Double your production.<br><span class="gold">Not your hours.</span></h2>
+  <div class="proof">
+    <div class="p-from"><span class="count" data-from="10" data-to="10">10</span><label>claims a month<br>per adjuster</label></div>
+    <div class="p-arrow">&rarr;</div>
+    <div class="p-to b" data-b="0"><span class="count" data-from="10" data-to="18">18</span><label>claims a month<br>per adjuster</label></div>
+  </div>
+  <p class="punch small b" data-b="1">Same adjusters. Same hours. Paperwork, follow-ups, and photo sorting handled by Chip.</p>
+  <p class="fine">One working firm&rsquo;s average result. Results vary.</p>
+</section>
+
+<!-- 11. TRUST -->
+<section class="slide light trust-slide" data-title="Trust">
+  <div class="kicker">WHY YOU CAN TRUST IT WITH A CLAIM FILE</div>
+  <h2>Built for you. <span class="gold">Not for the carrier.</span></h2>
+  <div class="trust-grid">
+    <div class="tr b" data-b="0"><b>You approve everything</b><span>No email, letter, or demand leaves without a licensed adjuster&rsquo;s yes.</span></div>
+    <div class="tr b" data-b="1"><b>Zero training on your files</b><span>Your estimates, photos, and strategy are never used to train public or cross-firm models.</span></div>
+    <div class="tr b" data-b="2"><b>Built with working PAs</b><span>Every screen started as a real problem on a live claim file, on catastrophe and large-loss work.</span></div>
+    <div class="tr b" data-b="3"><b>Your data stays yours</b><span>Month to month, cancel anytime, full export whenever you want it.</span></div>
+  </div>
+</section>
+
+<!-- 12. PRICE -->
+<section class="slide light price-slide" data-title="Pricing">
+  <div class="kicker">FAIR BY DESIGN</div>
+  <h2>$80 a seat. <span class="gold">No cut of your fees.</span></h2>
+  <div class="price-row">
+    <div class="pc hero b" data-b="0">
+      <div class="pc-n">ClaimHive</div>
+      <div class="pc-p">$80<small>/seat/mo</small></div>
+      <ul><li>Chip and AI drafts on every seat</li><li>All six hubs</li><li>Plus direct token usage (about $15 to $45 a seat)</li><li>No per-claim fees, no settlement cut</li></ul>
+    </div>
+    <div class="pc b" data-b="1">
+      <div class="pc-n">ClaimWizard</div>
+      <div class="pc-p">$99<small>/mo, solo</small></div>
+      <ul><li>21 features listed</li><li>Business tier $250/mo for 3</li></ul>
+    </div>
+    <div class="pc b" data-b="1">
+      <div class="pc-n">Brelly</div>
+      <div class="pc-p">$125<small>/mo, solo</small></div>
+      <ul><li>20 features listed</li><li>Usage capped by plan tier</li></ul>
+    </div>
+  </div>
+  <div class="offer b" data-b="2"><b>Free until Jan 1, 2027.</b> Join before Jan 31, 2027 and the founding $80 rate is locked for as long as you stay subscribed.</div>
+  <p class="fine">Competitor pricing and features from public vendor websites as of September 30, 2026. Subject to change. ClaimHive lists 56 capabilities across six hubs; client portal and growth hub are coming before GA.</p>
+</section>
+
+<!-- 13. CTA -->
+<section class="slide dark cta-slide" data-title="Join the beta">
+  <div class="pattern"></div>
+  <img class="cta-logo" src="../assets/claim-hive-icon.svg" alt="">
+  <h1 class="big">Work twice the claims.<br><span class="gold">Keep your evenings.</span></h1>
+  <div class="cta-row">
+    <div class="cta-btn">Request beta access &rarr; claimhive.app/request</div>
+  </div>
+  <p class="sub">Beta is open · GA January 1, 2027 · Optional 15-minute setup call with Josh Read, founder</p>
+  <p class="mono contact">Call or text (850) 400-HIVE · hello@claimhive.app</p>
+</section>
+
+</div>
+<div id="hud"><span id="count"></span><span class="hint">&larr; &rarr; to navigate · F fullscreen · P print</span></div>
+</div>
+<script src="deck.js"></script>
+</body>
+</html>
