@@ -26,7 +26,7 @@
       el.classList.toggle('in', revealAll || n < step);
     });
     slide.classList.toggle('s1', revealAll || step >= 1);
-    slide.classList.toggle('s2', revealAll || step >= 2);
+    slide.classList.toggle('s2', revealAll || step >= maxStep(slide));
     countEl.textContent = (cur + 1) + ' / ' + slides.length + '  ' + slide.getAttribute('data-title');
     var counts = slide.querySelectorAll('.p-to .count');
     counts.forEach(function (c) {
@@ -38,7 +38,7 @@
           if (!t0) t0 = t;
           var p = Math.min((t - t0) / 1400, 1);
           c.textContent = Math.round(from + (to - from) * p);
-          if (p < 1) requestAnimationFrame(tick);
+          if (p < 1) c._raf = requestAnimationFrame(tick);
         })(performance.now());
       }
     });
@@ -63,6 +63,7 @@
   }
 
   function prev() {
+    if (allMode) { if (cur > 0) show(cur - 1, 0); return; }
     if (step > 0) { step--; render(false); }
     else if (cur > 0) {
       var p = slides[cur - 1];
@@ -86,7 +87,7 @@
     if (e.clientX < window.innerWidth * 0.2) prev(); else next();
   });
   window.addEventListener('resize', fit);
-  window.addEventListener('beforeprint', function () { document.body.classList.add('print'); document.querySelectorAll('.count').forEach(function (c) { c.textContent = c.dataset.to; c.dataset.done = '1'; }); slides.forEach(function (s) { s.classList.add('s1', 's2'); }); });
+  window.addEventListener('beforeprint', function () { document.body.classList.add('print'); document.querySelectorAll('.count').forEach(function (c) { cancelAnimationFrame(c._raf); c.textContent = c.dataset.to; c.dataset.done = '1'; }); slides.forEach(function (s) { s.classList.add('s1', 's2'); }); });
   window.addEventListener('afterprint', function () { document.body.classList.remove('print'); show(cur, step); });
 
   fit();
