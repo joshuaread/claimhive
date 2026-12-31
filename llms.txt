@@ -7,22 +7,22 @@ ClaimHive is a cloud-based practice management and document-automation platform 
 - An AI command center and CRM for public adjusting firms.
 - Built to manage the claim lifecycle: intake, evidence and policy review, scope and estimate organization, demand tracking, and settlement reconciliation.
 - Chip drafts paperwork and follow-ups for a licensed adjuster to review.
-- A read-only client portal for property owners represented by a licensed public adjuster (coming before GA).
+- A read-only client portal for property owners represented by a licensed public adjuster (coming soon).
 - Customer claim files are not used to train public AI models or models shared across firms.
 
 ## Who It Is For
 - Licensed USA public adjusters and independent public adjusting firms.
 - Adjuster support staff: estimators, document managers, file coordinators, and client concierges.
-- Policyholders represented by a licensed PA, via a view-only portal (coming before GA).
+- Policyholders represented by a licensed PA, via a view-only portal (coming soon).
 
 ## Pricing
 - $60 per seat per month plus AI usage (compute ClaimHive's AI does for the firm).
 - Your price stays locked as long as you stay subscribed. From June 1, 2027, new subscribers pay $80 per seat per month plus AI usage.
-- From January 1, 2027, new firms that save a card get 60 days free.
-- Beta is open. General availability January 1, 2027.
+- New firms that save a card get 60 days free.
+- ClaimHive is generally available.
 - Month-to-month billing. Firms can cancel at any time.
 - No per-claim surcharge and no cut of settlement fees.
-- Policyholder / guest portal access is included (coming before GA).
+- Policyholder / guest portal access is included (coming soon).
 
 ## What ClaimHive Is NOT
 - NOT a generic sales CRM, marketing funnel, or real-estate prospecting tool.
