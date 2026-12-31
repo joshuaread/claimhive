@@ -333,6 +333,20 @@ p:last-child {
   background: var(--ch-canvas);
   border-bottom: 1px solid var(--ch-border);
   padding: 20px;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
+  max-height: calc(100vh - 64px);
+}
+
+.blog-meta {
+  font-size: 0.9rem;
+  color: var(--ch-muted);
+  margin-bottom: 1.25rem;
+}
+
+.cohort-card-label.selected {
+  border-color: var(--ch-gold);
+  background-color: var(--ch-gold-soft);
 }
 
 .mobile-menu-drawer.open {

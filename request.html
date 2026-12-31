@@ -117,11 +117,7 @@
       <div class="ch-header-actions">
         <a href="https://ops.claimhive.app/login" class="ch-btn ch-btn-primary ch-btn-sm ch-header-cta-desktop" data-cta-location="header">Start free for 60 days</a>
         <a href="https://ops.claimhive.app/login" class="ch-btn ch-btn-primary ch-btn-sm ch-header-cta-mobile" data-cta-location="header_mobile">Start free</a>
-        <button type="button" class="mobile-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="ch-mobile-drawer">
-          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
-            <path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-          </svg>
-        </button>
+        <button type="button" class="mobile-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="ch-mobile-drawer" style="font-size:1.25rem; line-height:1;">&#9776;</button>
       </div>
     </div>
 
@@ -163,7 +159,7 @@
                 <li>From June 1, 2027, new subscribers pay $80 per seat per month plus AI usage</li>
                 <li>We review every request by hand</li>
               </ul>
-              <p class="ch-small ch-mono" data-seat-counter style="margin-top:14px; color:var(--ch-ink); font-weight:600; display:none;"></p>
+              <p class="ch-small ch-mono" data-seat-counter hidden style="margin-top:14px; color:var(--ch-ink); font-weight:600;"></p>
             </div>
           </div>
 
@@ -181,11 +177,11 @@
                 <div class="ch-form-group">
                   <span class="ch-label">Preferred Cohort</span>
                   <div style="display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:10px;">
-                    <label id="label-cohort-alpha" class="ch-card-warm" style="padding:12px; cursor:pointer; display:flex; align-items:flex-start; gap:8px;">
+                    <label id="label-cohort-alpha" class="ch-card-warm cohort-card-label" style="padding:12px; cursor:pointer; display:flex; align-items:flex-start; gap:8px;">
                       <input type="radio" name="cohort" value="Beta Cohort (Nov 1, 2026)" data-cohort="beta" checked style="margin-top:3px;">
                       <span><strong style="display:block; font-size:0.9rem;">Beta / Early Onboarding</strong><span class="ch-small ch-muted">Hand-reviewed invite</span></span>
                     </label>
-                    <label id="label-cohort-january" class="ch-card-warm" style="padding:12px; cursor:pointer; display:flex; align-items:flex-start; gap:8px;">
+                    <label id="label-cohort-january" class="ch-card-warm cohort-card-label" style="padding:12px; cursor:pointer; display:flex; align-items:flex-start; gap:8px;">
                       <input type="radio" name="cohort" value="General Availability (Jan 1, 2027)" data-cohort="ga" style="margin-top:3px;">
                       <span><strong style="display:block; font-size:0.9rem;">Launched Jan 1, 2027</strong><span class="ch-small ch-muted">60-day free trial</span></span>
                     </label>

@@ -29,14 +29,9 @@
     initTabGroup('[data-tabs="before-after"]', 'data-ba-btn', 'data-ba-panel');
     initTabGroup('[data-tabs="properties"]', 'data-prop-tab', 'data-prop-panel');
 
-    // Close mobile menu on Escape
-    document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape') {
-        var drawer = document.querySelector('.mobile-menu-drawer.open');
-        var toggle = document.querySelector('.mobile-toggle');
-        if (drawer) drawer.classList.remove('open');
-        if (toggle) toggle.setAttribute('aria-expanded', 'false');
-      }
-    });
+    if (window.location.pathname.indexOf('/blog/') === 0) {
+      var blogLink = document.querySelector('.ch-nav a.nav-link[href="/blog"]');
+      if (blogLink) blogLink.classList.add('active');
+    }
   });
 })();
