@@ -2883,7 +2883,7 @@ html.motion .hg-h1__line:nth-child(2)>span {
   gap: 24px 56px;
 }
 
-/* Separate Tom & Jon Quotes (50/50 vertical architectural hairline) */
+/* Alpha tester quote */
 .hg-team-block {
   margin-top: clamp(56px, 7vw, 96px);
   padding-top: clamp(44px, 5vw, 72px);
@@ -2893,26 +2893,17 @@ html.motion .hg-h1__line:nth-child(2)>span {
 .hg-quotes {
   margin-top: 32px;
   display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
+  grid-template-columns: minmax(0, 1fr);
   border-top: 1px solid var(--hg-rule-strong);
   border-bottom: 1px solid var(--hg-rule-strong);
 }
 
 .hg-quote {
-  padding: clamp(28px, 4vw, 52px) clamp(24px, 4vw, 52px);
+  padding: clamp(28px, 4vw, 52px) 0;
   display: flex;
   flex-direction: column;
   justify-content: space-between;
   gap: 28px;
-}
-
-.hg-quote:first-child {
-  padding-left: 0;
-  border-right: 1px solid var(--hg-rule);
-}
-
-.hg-quote:last-child {
-  padding-right: 0;
 }
 
 .hg-quote p {
@@ -2960,19 +2951,17 @@ html.motion .hg-h1__line:nth-child(2)>span {
 
   .hg-compare-grid,
   .hg-scale-block,
-  .hg-quotes,
   .hg-gap-grid {
     grid-template-columns: 1fr;
   }
 
-  .hg-compare-col,
-  .hg-quote:first-child {
+  .hg-compare-col {
     padding: 24px 0;
     border-right: 0;
     border-bottom: 1px solid var(--hg-rule);
   }
 
-  .hg-quote:last-child {
+  .hg-quote {
     padding: 24px 0;
   }
 }
