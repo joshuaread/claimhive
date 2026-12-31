@@ -37,6 +37,7 @@ ClaimHive is a cloud-based practice management and document-automation platform 
 - Request beta access: https://claimhive.app/request
 - Security: https://claimhive.app/security
 - About: https://claimhive.app/about
+- Partners: https://claimhive.app/partners — Partners earn $12 per month for each referred seat, for the first 12 months. No ClaimHive account is needed to apply.
 - Privacy: https://claimhive.app/privacy
 - Terms: https://claimhive.app/terms
 - Start: https://claimhive.app/start
