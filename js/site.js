@@ -283,7 +283,7 @@ document.addEventListener('DOMContentLoaded', () => {
               Priority reservation secured for ${escapeHtml(firmName)}.
             </div>
             <p style="font-size: 0.8125rem; color: var(--hive-text-secondary); line-height: 1.55; max-width: 440px; margin: 0 auto 1.25rem;">
-              Beta invites are rolling out in cohorts. We lock in your founding $80/seat rate for as long as you stay subscribed and will notify <strong>${escapeHtml(email)}</strong> before credentials go live.
+              Beta invites are rolling out in cohorts. ClaimHive is $60 per seat per month plus AI usage. Your price stays locked as long as you stay subscribed. From June 1, 2027, new subscribers pay $80 per seat per month plus AI usage. We will notify <strong>${escapeHtml(email)}</strong> before credentials go live.
             </p>
             <div style="background: var(--hive-canvas); border: 1px solid var(--hive-border-subtle); border-radius: var(--hive-radius-md); padding: 1rem; max-width: 440px; margin: 0 auto 1.25rem; text-align: left;">
               <div style="font-size: 0.75rem; font-weight: 700; color: var(--hive-gold-deep); text-transform: uppercase; margin-bottom: 0.25rem;">
@@ -344,9 +344,9 @@ document.addEventListener('DOMContentLoaded', () => {
     if (seatInput && seatInput.value != seats) seatInput.value = seats;
 
     if (seats <= 10) {
-      const monthly = seats * 80;
+      const monthly = seats * 60;
       if (seatPriceDisplay) seatPriceDisplay.textContent = `$${monthly}`;
-      if (seatTotalDisplay) seatTotalDisplay.textContent = `${seats} seat${seats > 1 ? 's' : ''} at $80 / seat / mo`;
+      if (seatTotalDisplay) seatTotalDisplay.textContent = `${seats} seat${seats > 1 ? 's' : ''} at $60 per seat per month plus AI usage`;
       if (enterpriseNotice) enterpriseNotice.style.display = 'none';
       if (seatCtaBtn) {
         seatCtaBtn.innerHTML = `<span>Request beta access</span> <span class="hive-star-icon">✦</span>`;

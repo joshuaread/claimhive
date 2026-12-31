@@ -10,14 +10,14 @@ All pages follow the unhurried, spacious aesthetic of modern civic platforms (e.
 
 | Page | File | Purpose & Highlights |
 | :--- | :--- | :--- |
-| **Home** | [`index.html`](file:///Users/josh/Projects/ClaimHive/Website/index.html) | Value prop, radical **$80/seat** pricing above the fold, 4 adjuster bottlenecks concierge, Josh Read's quote, 5-stage preview, Beta is open CTAs. |
+| **Home** | [`index.html`](file:///Users/josh/Projects/ClaimHive/Website/index.html) | Value prop, pricing at **$60 per seat per month plus AI usage** above the fold, 4 adjuster bottlenecks concierge, Josh Read's quote, 5-stage preview, Beta is open CTAs. |
 | **Product** | [`product.html`](file:///Users/josh/Projects/ClaimHive/Website/product.html) | Honest UI walkthrough of the 5 linear claim stages: Intake & Docketing, Evidence & Scoping, Estimate & Gaps, Letters & Demands, and the Next Action Engine. |
-| **Pricing** | [`pricing.html`](file:///Users/josh/Projects/ClaimHive/Website/pricing.html) | **$80/seat/month flat**. Policyholders & external engineers 100% free forever. Founding rate locked for as long as the firm stays subscribed. Zero per-claim fees, no cuts of fee settlements, comparison table & FAQ. |
+| **Pricing** | [`pricing.html`](file:///Users/josh/Projects/ClaimHive/Website/pricing.html) | **$60 per seat per month plus AI usage**. Policyholders & external engineers 100% free forever. Your price stays locked as long as you stay subscribed. From June 1, 2027, new subscribers pay $80 per seat per month plus AI usage. Zero per-claim fees, no cuts of fee settlements, comparison table & FAQ. |
 | **Security & Trust** | [`security.html`](file:///Users/josh/Projects/ClaimHive/Website/security.html) | Institutional confidentiality: US-based SOC-2 vault, AES-256 KMS encryption, **Zero AI Training on Customer Claim Files**, 1-click full data export, and direct founder escalation. |
 | **About Us** | [`about.html`](file:///Users/josh/Projects/ClaimHive/Website/about.html) | Josh Read's founder letter, catastrophe track record, and a founder profile for Josh Read (the only named founder). |
 | **Request Access** | [`request.html`](file:///Users/josh/Projects/ClaimHive/Website/request.html) | Frictionless intake application for Founding Cohorts (Alpha Q4 2026 vs. January 2027) wired to `Seats_200` Google Sheet schema, spam honeypot trap, and instant confirmation screen. |
 | **Privacy Policy** | [`privacy.html`](file:///Users/josh/Projects/ClaimHive/Website/privacy.html) | Plain-English privacy covenants, explicit work-product privilege protection, zero commercialization of claim data, and DoD-grade data sanitization. |
-| **Terms of Service** | [`terms.html`](file:///Users/josh/Projects/ClaimHive/Website/terms.html) | Fair B2B SaaS agreement: month-to-month flexibility, $80 founding price guarantee, 100% adjuster data ownership, 99.9% catastrophe SLA, and 30-day money-back guarantee. |
+| **Terms of Service** | [`terms.html`](file:///Users/josh/Projects/ClaimHive/Website/terms.html) | Fair B2B SaaS agreement: month-to-month flexibility, $60 per seat per month plus AI usage and price lock, 100% adjuster data ownership, 99.9% catastrophe SLA, and 30-day money-back guarantee. |
 | **Design System** | [`design-system.html`](file:///Users/josh/Projects/ClaimHive/Website/design-system.html) | Living style guide, token dictionary, clickable token copy, and interactive Public Adjuster ROI & Capacity Calculator. |
 
 ---
@@ -77,8 +77,8 @@ python3 -m http.server 3000
 
 ## 🛡️ Core Promises to USA Public Adjusters
 
-1. **Flat $80/Seat/Month**: No tiers, no percentage of your settlement fees, and no per-claim toll booths.
+1. **$60 per seat per month plus AI usage**: no percentage of your settlement fees, and no per-claim toll booths.
 2. **Policyholders Always 100% Free**: Unlimited client portal access so insureds stay informed without calling you 10 times a week.
-3. **Founding Lock While Subscribed**: Firms that join before January 31, 2027 keep $80/seat for as long as they stay subscribed.
+3. **Price Lock While Subscribed**: Your price stays locked as long as you stay subscribed. From June 1, 2027, new subscribers pay $80 per seat per month plus AI usage.
 4. **Zero AI Training on Claim Files**: Your estimates, photos, and legal strategies remain privileged work product.
 5. **Direct Line to Josh Read**: Call or text **(850) 400-HIVE**.
