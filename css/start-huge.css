@@ -2883,7 +2883,7 @@ html.motion .hg-h1__line:nth-child(2)>span {
   gap: 24px 56px;
 }
 
-/* Separate Tom & Jon Quotes (50/50 vertical architectural hairline) */
+/* Separate the two alpha tester quotes (50/50 vertical architectural hairline) */
 .hg-team-block {
   margin-top: clamp(56px, 7vw, 96px);
   padding-top: clamp(44px, 5vw, 72px);
