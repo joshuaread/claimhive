@@ -3226,7 +3226,8 @@ html.motion .hg-h1__line:nth-child(2)>span {
 
 .hg-footer nav {
   display: flex;
-  gap: 24px;
+  flex-wrap: wrap;
+  gap: 12px 24px;
 }
 
 .hg-footer a {
