@@ -1,13 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Public Adjuster CRM & Claims Software | ClaimHive</title>
   <meta name="description" content="Claim CRM, weather intel, Chip, client portal, growth hub, and back office in one hive for public adjusting firms. Built with working public adjusters.">
-
-  <link rel="canonical" href="https://claimhive.app/product">
   <meta name="twitter:url" content="https://claimhive.app/product">
   <meta property="og:image:height" content="630">
   <meta property="og:image:width" content="1200">
@@ -22,24 +19,24 @@
   <meta name="twitter:title" content="Public Adjuster CRM &amp; Claims Software | ClaimHive">
   <meta name="twitter:description" content="Claim CRM, weather intel, Chip, client portal, growth hub, and back office in one hive for public adjusting firms. Built with working public adjusters.">
   <meta name="twitter:image" content="https://claimhive.app/assets/og-image.png">
+  <link rel="canonical" href="https://claimhive.app/product">
 
-  <!-- Typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"></noscript>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap"></noscript>
 
-  <!-- Core Stylesheets -->
   <link rel="stylesheet" href="css/tokens.css">
-  <link rel="stylesheet" href="css/components.css">
   <link rel="stylesheet" href="css/site.css">
 
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
   <link rel="icon" type="image/svg+xml" href="assets/claim-hive-icon.svg">
   <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
   <script src="js/analytics.js" defer></script>
   <script src="js/site.js?v=2026-12-30" defer></script>
+  <script src="js/redesign.js" defer></script>
 
   <script type="application/ld+json">
 {
@@ -97,844 +94,365 @@
 }
   </script>
 </head>
-
-<body class="bg-serene">
-
-  <!-- TOP ASSURANCE / SCARCITY STRIP -->
-  <div class="top-assurance-bar">
-    <span class="hide-mobile">Beta: Open &nbsp;•&nbsp;</span>
-    <span>NOW OPEN / LAUNCHED JAN 1, 2027</span>
-    &nbsp;•&nbsp;
-    <span class="highlight">✦ CLAIM CRM, CHIP AND BACK OFFICE INCLUDED • NO PUBLIC MODEL TRAINING</span>
+<body>
+  <div class="ch-topbar">
+    Now open &middot; Launched Jan 1, 2027 &middot; Free for 60 days &middot; <a href="https://ops.claimhive.app/login">Start free for 60 days</a>
   </div>
 
-  <!-- STICKY SITE HEADER -->
   <header class="site-header">
-    <div class="container container-wide">
-      <nav class="nav-bar">
-        <a href="/" class="brand-logo-link" aria-label="ClaimHive Home">
-          <img src="assets/claim-hive-horizontal.svg" alt="ClaimHive" class="brand-logo-img" width="155" height="38">
-        </a>
+    <div class="ch-container ch-header-inner">
+      <a href="/" class="ch-brand" aria-label="ClaimHive Home">
+        <img src="assets/claim-hive-horizontal.svg" alt="ClaimHive" width="144" height="30">
+      </a>
 
-        <ul class="nav-links">
-          <li><a href="/" class="nav-link">Home</a></li>
-          <li><a href="/product" class="nav-link active">Product</a></li>
-          <li><a href="/pricing" class="nav-link">Pricing</a></li>
-          <li><a href="/about" class="nav-link">About Us</a></li>
-        </ul>
-
-        <div class="nav-actions">
-          <a href="/request?cohort=beta" class="btn btn-sm btn-gold" data-cta-location="nav">
-            <span>Request beta access</span>
-            <span class="hive-star-icon">✦</span>
-          </a>
-          <button class="mobile-toggle" aria-label="Toggle Navigation">☰</button>
-        </div>
+      <nav class="ch-nav" aria-label="Primary navigation">
+        <a href="/" class="nav-link">Home</a>
+        <a href="/product" class="nav-link active">Product</a>
+        <a href="/pricing" class="nav-link">Pricing</a>
+        <a href="/about" class="nav-link">About</a>
+        <a href="/blog" class="nav-link">Blog</a>
       </nav>
+
+      <div class="ch-header-actions">
+        <a href="https://ops.claimhive.app/login" class="ch-btn ch-btn-primary ch-btn-sm ch-header-cta-desktop" data-cta-location="header">Start free for 60 days</a>
+        <a href="https://ops.claimhive.app/login" class="ch-btn ch-btn-primary ch-btn-sm ch-header-cta-mobile" data-cta-location="header_mobile">Start free</a>
+        <button type="button" class="mobile-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="ch-mobile-drawer">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <div id="ch-mobile-drawer" class="mobile-menu-drawer" aria-label="Mobile navigation">
+      <nav>
+        <a href="/">Home</a>
+        <a href="/product">Product</a>
+        <a href="/pricing">Pricing</a>
+        <a href="/start">Start</a>
+        <a href="/about">About</a>
+        <a href="/blog">Blog</a>
+        <a href="/security">Security</a>
+      </nav>
+      <div class="ch-drawer-actions">
+        <a href="https://ops.claimhive.app/login" class="ch-btn ch-btn-primary ch-btn-full" data-cta-location="mobile_drawer">Start free for 60 days</a>
+        <a href="/request?cohort=beta" class="ch-link-quiet" style="text-align:center;">Request beta access</a>
+      </div>
     </div>
   </header>
 
-  <!-- MOBILE MENU DRAWER -->
-  <div class="mobile-menu-drawer">
-    <a href="/" class="nav-link">Home</a>
-    <a href="/product" class="nav-link active">Product (Six Hubs)</a>
-    <a href="/pricing" class="nav-link">Pricing ($60 + AI usage)</a>
-    <a href="/about" class="nav-link">About Us</a>
-    <div style="margin-top: 1.5rem;">
-      <a href="/request?cohort=beta" class="btn btn-lg btn-gold" style="width: 100%; text-align: center;" data-cta-location="mobile_nav">
-        Request beta access ✦
-      </a>
-    </div>
-  </div>
-
-  <!-- HERO SECTION -->
-  <section class="hero-spacious" style="padding-bottom: clamp(2.5rem, 5vw, 4.5rem); text-align: center;">
-    <div class="container container-narrow">
-      <h1 class="page-hero-title"
-        style="font-size: clamp(2.25rem, 4.5vw, 3.75rem); line-height: 1.15; color: var(--hive-ink); margin-bottom: 1.25rem; letter-spacing: -0.025em;">
-        Everything a public adjuster does.<br>
-        <span class="font-editorial-italic" style="color: var(--hive-gold-deep); font-weight: 400;">In one hive.</span>
-      </h1>
-      <p class="page-hero-subtitle"
-        style="font-size: clamp(1.0625rem, 2vw, 1.25rem); color: var(--hive-text-secondary); max-width: 640px; margin: 0 auto 2.5rem; line-height: 1.65;">
-        Six hubs that used to live in six disconnected tools, now working together in one hive, so a claim moves forward
-        even when you're on a roof.
-      </p>
-
-      <div style="display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
-        <a href="/request?cohort=beta" class="btn btn-lg btn-gold" data-cta-location="hero">
-          <span>Request beta access</span>
-          <span class="hive-star-icon">✦</span>
-        </a>
-        <a href="#competitor-matrix" class="btn btn-lg btn-outline">
-          <span>View 56-feature matrix</span>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- THE SIX HUBS -->
-  <section class="section-spacious" style="padding-top: 0;">
-    <div class="container container-wide">
-
-      <!-- HUB 1: CLAIM CRM -->
-      <div
-        style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: clamp(2rem, 5vw, 4rem); align-items: center; padding: 4.5rem 0; border-top: 1px solid var(--hive-border-subtle);">
-        <div>
-          <div
-            style="width: 52px; height: 52px; border-radius: var(--hive-radius-lg); background: var(--hive-gold-50); border: 1px solid var(--hive-gold-200); display: flex; align-items: center; justify-content: center; margin-bottom: 1.5rem;">
-            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--hive-gold-deep)"
-              stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M7 2.5 L17 2.5 L22 12 L17 21.5 L7 21.5 L2 12 Z"></path>
-              <path d="M8 10h8M8 13.5h8M8 17h5"></path>
-            </svg>
-          </div>
-          <span
-            style="font-family: var(--hive-font-display); font-size: 0.75rem; font-weight: 700; color: var(--hive-gold-deep); text-transform: uppercase; letter-spacing: 0.08em; display: block; margin-bottom: 0.5rem;">HUB
-            1 • CLAIM CRM</span>
-          <h2
-            style="font-family: var(--hive-font-heading); font-size: clamp(1.875rem, 3.5vw, 2.5rem); font-weight: 700; color: var(--hive-navy-900); line-height: 1.2; letter-spacing: -0.02em; margin-bottom: 1rem;">
-            Every claim. One hive.</h2>
-          <p
-            style="font-size: 1.0625rem; color: var(--hive-text-secondary); line-height: 1.65; max-width: 480px; margin: 0;">
-            Files, statutory deadlines, carrier correspondence, and insured contacts organized the way a loss actually
-            unfolds, from the first notice to the final payment check.
-          </p>
-        </div>
-        <div
-          style="padding: clamp(2rem, 4vw, 2.75rem); border-radius: var(--hive-radius-2xl); background: #FFFFFF; border: 1px solid var(--hive-border-subtle); box-shadow: var(--hive-shadow-card); display: flex; flex-direction: column; gap: 1.125rem;">
-          <div style="display: flex; gap: 0.875rem; align-items: flex-start;"><svg width="20" height="18"
-              viewBox="0 0 34 30" style="flex-shrink: 0; margin-top: 3px" aria-hidden="true">
-              <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z" fill="var(--hive-gold-honey)"></path>
-            </svg><span
-              style="font-family: var(--hive-font-body); font-size: 0.9375rem; color: var(--hive-text-secondary); line-height: 1.55;">Visual
-              claim pipeline flowing from first notice to final settlement, with an active loss map</span></div>
-          <div style="display: flex; gap: 0.875rem; align-items: flex-start;"><svg width="20" height="18"
-              viewBox="0 0 34 30" style="flex-shrink: 0; margin-top: 3px" aria-hidden="true">
-              <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z" fill="var(--hive-gold-honey)"></path>
-            </svg><span
-              style="font-family: var(--hive-font-body); font-size: 0.9375rem; color: var(--hive-text-secondary); line-height: 1.55;">State
-              statute compliance engine with automated deadline tracking</span></div>
-          <div style="display: flex; gap: 0.875rem; align-items: flex-start;"><svg width="20" height="18"
-              viewBox="0 0 34 30" style="flex-shrink: 0; margin-top: 3px" aria-hidden="true">
-              <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z" fill="var(--hive-gold-honey)"></path>
-            </svg><span
-              style="font-family: var(--hive-font-body); font-size: 0.9375rem; color: var(--hive-text-secondary); line-height: 1.55;">Stale
-              claims watchdog so that zero files sit forgotten or delayed</span></div>
-          <div style="display: flex; gap: 0.875rem; align-items: flex-start;"><svg width="20" height="18"
-              viewBox="0 0 34 30" style="flex-shrink: 0; margin-top: 3px" aria-hidden="true">
-              <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z" fill="var(--hive-gold-honey)"></path>
-            </svg><span
-              style="font-family: var(--hive-font-body); font-size: 0.9375rem; color: var(--hive-text-secondary); line-height: 1.55;">Claim
-              strategy wizard with next-step negotiation guidance</span></div>
-        </div>
-      </div>
-
-      <!-- HUB 2: LEADS + ROOFS -->
-      <div
-        style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: clamp(2rem, 5vw, 4rem); align-items: center; padding: 4.5rem 0; border-top: 1px solid var(--hive-border-subtle);">
-        <div>
-          <div
-            style="width: 52px; height: 52px; border-radius: var(--hive-radius-lg); background: var(--hive-gold-50); border: 1px solid var(--hive-gold-200); display: flex; align-items: center; justify-content: center; margin-bottom: 1.5rem;">
-            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--hive-gold-deep)"
-              stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z"></path>
-              <circle cx="12" cy="10" r="2.5"></circle>
-            </svg>
-          </div>
-          <span
-            style="font-family: var(--hive-font-display); font-size: 0.75rem; font-weight: 700; color: var(--hive-gold-deep); text-transform: uppercase; letter-spacing: 0.08em; display: block; margin-bottom: 0.5rem;">HUB
-            2 • LEADS &amp; ROOFS · ROOFS COMING SOON</span>
-          <h2
-            style="font-family: var(--hive-font-heading); font-size: clamp(1.875rem, 3.5vw, 2.5rem); font-weight: 700; color: var(--hive-navy-900); line-height: 1.2; letter-spacing: -0.02em; margin-bottom: 1rem;">
-            From the first knock to the first estimate.</h2>
-          <p
-            style="font-size: 1.0625rem; color: var(--hive-text-secondary); line-height: 1.65; max-width: 480px; margin: 0;">
-            Source qualified weather-impacted leads and pull verified aerial roof measurements without ever tabbing out
-            to third-party tools.
-          </p>
-        </div>
-        <div
-          style="padding: clamp(2rem, 4vw, 2.75rem); border-radius: var(--hive-radius-2xl); background: #FFFFFF; border: 1px solid var(--hive-border-subtle); box-shadow: var(--hive-shadow-card); display: flex; flex-direction: column; gap: 1.125rem;">
-          <div style="display: flex; gap: 0.875rem; align-items: flex-start;"><svg width="20" height="18"
-              viewBox="0 0 34 30" style="flex-shrink: 0; margin-top: 3px" aria-hidden="true">
-              <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z" fill="var(--hive-gold-honey)"></path>
-            </svg><span
-              style="font-family: var(--hive-font-body); font-size: 0.9375rem; color: var(--hive-text-secondary); line-height: 1.55;">Hail
-              and storm radar lead detection with address-level impact scoring</span></div>
-          <div style="display: flex; gap: 0.875rem; align-items: flex-start;"><svg width="20" height="18"
-              viewBox="0 0 34 30" style="flex-shrink: 0; margin-top: 3px" aria-hidden="true">
-              <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z" fill="var(--hive-gold-honey)"></path>
-            </svg><span
-              style="font-family: var(--hive-font-body); font-size: 0.9375rem; color: var(--hive-text-secondary); line-height: 1.55;">Single-click
-              aerial roof measurement integration direct to file</span></div>
-          <div style="display: flex; gap: 0.875rem; align-items: flex-start;"><svg width="20" height="18"
-              viewBox="0 0 34 30" style="flex-shrink: 0; margin-top: 3px" aria-hidden="true">
-              <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z" fill="var(--hive-gold-honey)"></path>
-            </svg><span
-              style="font-family: var(--hive-font-body); font-size: 0.9375rem; color: var(--hive-text-secondary); line-height: 1.55;">Live
-              interactive claim map of your firm’s entire active territory</span></div>
-        </div>
-      </div>
-
-      <!-- HUB 3: CHIP AI ASSISTANT -->
-      <div
-        style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: clamp(2rem, 5vw, 4rem); align-items: center; padding: 4.5rem 0; border-top: 1px solid var(--hive-border-subtle);">
-        <div>
-          <div
-            style="width: 52px; height: 52px; border-radius: var(--hive-radius-lg); background: var(--hive-gold-50); border: 1px solid var(--hive-gold-200); display: flex; align-items: center; justify-content: center; margin-bottom: 1.5rem;">
-            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--hive-gold-deep)"
-              stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <rect x="4" y="7" width="16" height="12" rx="3"></rect>
-              <path d="M9 12h.01M15 12h.01M9.5 15.5h5M12 3v4"></path>
-            </svg>
-          </div>
-          <span
-            style="font-family: var(--hive-font-display); font-size: 0.75rem; font-weight: 700; color: var(--hive-gold-deep); text-transform: uppercase; letter-spacing: 0.08em; display: block; margin-bottom: 0.5rem;">HUB
-            3 • CHIP AI ASSISTANT</span>
-          <h2
-            style="font-family: var(--hive-font-heading); font-size: clamp(1.875rem, 3.5vw, 2.5rem); font-weight: 700; color: var(--hive-navy-900); line-height: 1.2; letter-spacing: -0.02em; margin-bottom: 1rem;">
-            An AI crew, not a generic chatbot.</h2>
-          <p
-            style="font-size: 1.0625rem; color: var(--hive-text-secondary); line-height: 1.65; max-width: 480px; margin: 0;">
-            Chip, the ClaimHive Intelligence Platform, drafts replies and documents and suggests changes. You
-            approve each one. Your confidential
-            client and loss data is not used to train public or cross-firm AI models.
-          </p>
-        </div>
-        <div
-          style="padding: clamp(2rem, 4vw, 2.75rem); border-radius: var(--hive-radius-2xl); background: #FFFFFF; border: 1px solid var(--hive-border-subtle); box-shadow: var(--hive-shadow-card); display: flex; flex-direction: column; gap: 1.125rem;">
-          <div style="display: flex; gap: 0.875rem; align-items: flex-start;"><svg width="20" height="18"
-              viewBox="0 0 34 30" style="flex-shrink: 0; margin-top: 3px" aria-hidden="true">
-              <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z" fill="var(--hive-gold-honey)"></path>
-            </svg><span
-              style="font-family: var(--hive-font-body); font-size: 0.9375rem; color: var(--hive-text-secondary); line-height: 1.55;">Automated
-              policy extraction, endorsement parsing, and Xactimate comparison</span></div>
-          <div style="display: flex; gap: 0.875rem; align-items: flex-start;"><svg width="20" height="18"
-              viewBox="0 0 34 30" style="flex-shrink: 0; margin-top: 3px" aria-hidden="true">
-              <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z" fill="var(--hive-gold-honey)"></path>
-            </svg><span
-              style="font-family: var(--hive-font-body); font-size: 0.9375rem; color: var(--hive-text-secondary); line-height: 1.55;">Drafts
-              robust formal demand letters, tolling agreements, and carrier rebuttals</span></div>
-          <div style="display: flex; gap: 0.875rem; align-items: flex-start;"><svg width="20" height="18"
-              viewBox="0 0 34 30" style="flex-shrink: 0; margin-top: 3px" aria-hidden="true">
-              <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z" fill="var(--hive-gold-honey)"></path>
-            </svg><span
-              style="font-family: var(--hive-font-body); font-size: 0.9375rem; color: var(--hive-text-secondary); line-height: 1.55;">Ingests
-              carrier emails, scans check amounts, and auto-files to the claim room</span></div>
-          <div style="display: flex; gap: 0.875rem; align-items: flex-start;"><svg width="20" height="18"
-              viewBox="0 0 34 30" style="flex-shrink: 0; margin-top: 3px" aria-hidden="true">
-              <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z" fill="var(--hive-gold-honey)"></path>
-            </svg><span
-              style="font-family: var(--hive-font-body); font-size: 0.9375rem; color: var(--hive-text-secondary); line-height: 1.55;">Instant
-              intake document ingestion from FNOL PDFs and inspection voice notes</span></div>
-          <div style="display: flex; gap: 0.875rem; align-items: flex-start;"><svg width="20" height="18"
-              viewBox="0 0 34 30" style="flex-shrink: 0; margin-top: 3px" aria-hidden="true">
-              <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z" fill="var(--hive-gold-honey)"></path>
-            </svg><span
-              style="font-family: var(--hive-font-body); font-size: 0.9375rem; color: var(--hive-text-secondary); line-height: 1.55;">Photo
-              tagging, damage cataloging, and automated line-item scope drafting</span></div>
-        </div>
-      </div>
-
-      <!-- HUB 4: CLIENT PORTAL -->
-      <div
-        style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: clamp(2rem, 5vw, 4rem); align-items: center; padding: 4.5rem 0; border-top: 1px solid var(--hive-border-subtle);">
-        <div>
-          <div
-            style="width: 52px; height: 52px; border-radius: var(--hive-radius-lg); background: var(--hive-gold-50); border: 1px solid var(--hive-gold-200); display: flex; align-items: center; justify-content: center; margin-bottom: 1.5rem;">
-            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--hive-gold-deep)"
-              stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <rect x="3" y="4" width="18" height="14" rx="2"></rect>
-              <path d="M3 9h18M8 21h8"></path>
-            </svg>
-          </div>
-          <span
-            style="font-family: var(--hive-font-display); font-size: 0.75rem; font-weight: 700; color: var(--hive-gold-deep); text-transform: uppercase; letter-spacing: 0.08em; display: block; margin-bottom: 0.5rem;">HUB
-            4 • CLIENT PORTAL · COMING SOON</span>
-          <h2
-            style="font-family: var(--hive-font-heading); font-size: clamp(1.875rem, 3.5vw, 2.5rem); font-weight: 700; color: var(--hive-navy-900); line-height: 1.2; letter-spacing: -0.02em; margin-bottom: 1rem;">
-            Fewer "any update?" calls.</h2>
-          <p
-            style="font-size: 1.0625rem; color: var(--hive-text-secondary); line-height: 1.65; max-width: 480px; margin: 0;">
-            Give policyholders calm, transparent visibility into their claim progress while you update them by phone
-            voice memo or automated SMS in seconds.
-          </p>
-        </div>
-        <div
-          style="padding: clamp(2rem, 4vw, 2.75rem); border-radius: var(--hive-radius-2xl); background: #FFFFFF; border: 1px solid var(--hive-border-subtle); box-shadow: var(--hive-shadow-card); display: flex; flex-direction: column; gap: 1.125rem;">
-          <div style="display: flex; gap: 0.875rem; align-items: flex-start;"><svg width="20" height="18"
-              viewBox="0 0 34 30" style="flex-shrink: 0; margin-top: 3px" aria-hidden="true">
-              <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z" fill="var(--hive-gold-honey)"></path>
-            </svg><span
-              style="font-family: var(--hive-font-body); font-size: 0.9375rem; color: var(--hive-text-secondary); line-height: 1.55;">Visual
-              progress timeline so clients see momentum without calling you</span></div>
-          <div style="display: flex; gap: 0.875rem; align-items: flex-start;"><svg width="20" height="18"
-              viewBox="0 0 34 30" style="flex-shrink: 0; margin-top: 3px" aria-hidden="true">
-              <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z" fill="var(--hive-gold-honey)"></path>
-            </svg><span
-              style="font-family: var(--hive-font-body); font-size: 0.9375rem; color: var(--hive-text-secondary); line-height: 1.55;">Broadcast
-              voice memos and SMS milestone updates right from your phone</span></div>
-          <div style="display: flex; gap: 0.875rem; align-items: flex-start;"><svg width="20" height="18"
-              viewBox="0 0 34 30" style="flex-shrink: 0; margin-top: 3px" aria-hidden="true">
-              <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z" fill="var(--hive-gold-honey)"></path>
-            </svg><span
-              style="font-family: var(--hive-font-body); font-size: 0.9375rem; color: var(--hive-text-secondary); line-height: 1.55;">Seamless
-              mobile e-signatures and encrypted client document uploads</span></div>
-        </div>
-      </div>
-
-      <!-- HUB 5: GROWTH HUB -->
-      <div
-        style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: clamp(2rem, 5vw, 4rem); align-items: center; padding: 4.5rem 0; border-top: 1px solid var(--hive-border-subtle);">
-        <div>
-          <div
-            style="width: 52px; height: 52px; border-radius: var(--hive-radius-lg); background: var(--hive-gold-50); border: 1px solid var(--hive-gold-200); display: flex; align-items: center; justify-content: center; margin-bottom: 1.5rem;">
-            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--hive-gold-deep)"
-              stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M3 17l6-6 4 4 8-8"></path>
-              <path d="M15 7h6v6"></path>
-            </svg>
-          </div>
-          <span
-            style="font-family: var(--hive-font-display); font-size: 0.75rem; font-weight: 700; color: var(--hive-gold-deep); text-transform: uppercase; letter-spacing: 0.08em; display: block; margin-bottom: 0.5rem;">HUB
-            5 • GROWTH HUB · COMING SOON</span>
-          <h2
-            style="font-family: var(--hive-font-heading); font-size: clamp(1.875rem, 3.5vw, 2.5rem); font-weight: 700; color: var(--hive-navy-900); line-height: 1.2; letter-spacing: -0.02em; margin-bottom: 1rem;">
-            Business that scales itself.</h2>
-          <p
-            style="font-size: 1.0625rem; color: var(--hive-text-secondary); line-height: 1.65; max-width: 480px; margin: 0;">
-            Institutional authority marketing and attorney/contractor business development engines built in which means
-            no digital marketing agency required.
-          </p>
-        </div>
-        <div
-          style="padding: clamp(2rem, 4vw, 2.75rem); border-radius: var(--hive-radius-2xl); background: #FFFFFF; border: 1px solid var(--hive-border-subtle); box-shadow: var(--hive-shadow-card); display: flex; flex-direction: column; gap: 1.125rem;">
-          <div style="display: flex; gap: 0.875rem; align-items: flex-start;"><svg width="20" height="18"
-              viewBox="0 0 34 30" style="flex-shrink: 0; margin-top: 3px" aria-hidden="true">
-              <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z" fill="var(--hive-gold-honey)"></path>
-            </svg><span
-              style="font-family: var(--hive-font-body); font-size: 0.9375rem; color: var(--hive-text-secondary); line-height: 1.55;">State-specific
-              educational blog generator and social distribution</span></div>
-          <div style="display: flex; gap: 0.875rem; align-items: flex-start;"><svg width="20" height="18"
-              viewBox="0 0 34 30" style="flex-shrink: 0; margin-top: 3px" aria-hidden="true">
-              <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z" fill="var(--hive-gold-honey)"></path>
-            </svg><span
-              style="font-family: var(--hive-font-body); font-size: 0.9375rem; color: var(--hive-text-secondary); line-height: 1.55;">Automated
-              Google review wizard triggered upon successful settlement checks</span></div>
-          <div style="display: flex; gap: 0.875rem; align-items: flex-start;"><svg width="20" height="18"
-              viewBox="0 0 34 30" style="flex-shrink: 0; margin-top: 3px" aria-hidden="true">
-              <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z" fill="var(--hive-gold-honey)"></path>
-            </svg><span
-              style="font-family: var(--hive-font-body); font-size: 0.9375rem; color: var(--hive-text-secondary); line-height: 1.55;">Referral
-              partner portal for attorneys, contractors, and PA sales analytics</span></div>
-        </div>
-      </div>
-
-      <!-- HUB 6: BACK OFFICE -->
-      <div
-        style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: clamp(2rem, 5vw, 4rem); align-items: center; padding: 4.5rem 0; border-top: 1px solid var(--hive-border-subtle);">
-        <div>
-          <div
-            style="width: 52px; height: 52px; border-radius: var(--hive-radius-lg); background: var(--hive-gold-50); border: 1px solid var(--hive-gold-200); display: flex; align-items: center; justify-content: center; margin-bottom: 1.5rem;">
-            <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--hive-gold-deep)"
-              stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <circle cx="12" cy="12" r="9"></circle>
-              <path
-                d="M15 9.5c-.5-1-1.6-1.5-3-1.5-1.7 0-3 .8-3 2s1.3 1.7 3 2 3 .8 3 2-1.3 2-3 2c-1.4 0-2.5-.5-3-1.5M12 6v2M12 16v2">
-              </path>
-            </svg>
-          </div>
-          <span
-            style="font-family: var(--hive-font-display); font-size: 0.75rem; font-weight: 700; color: var(--hive-gold-deep); text-transform: uppercase; letter-spacing: 0.08em; display: block; margin-bottom: 0.5rem;">HUB
-            6 • BACK OFFICE</span>
-          <h2
-            style="font-family: var(--hive-font-heading); font-size: clamp(1.875rem, 3.5vw, 2.5rem); font-weight: 700; color: var(--hive-navy-900); line-height: 1.2; letter-spacing: -0.02em; margin-bottom: 1rem;">
-            Know what you're owed. Always.</h2>
-          <p
-            style="font-size: 1.0625rem; color: var(--hive-text-secondary); line-height: 1.65; max-width: 480px; margin: 0;">
-            The operational finance engine of your firm, directly tied to the active insurance files driving your
-            revenue.
-          </p>
-        </div>
-        <div
-          style="padding: clamp(2rem, 4vw, 2.75rem); border-radius: var(--hive-radius-2xl); background: #FFFFFF; border: 1px solid var(--hive-border-subtle); box-shadow: var(--hive-shadow-card); display: flex; flex-direction: column; gap: 1.125rem;">
-          <div style="display: flex; gap: 0.875rem; align-items: flex-start;"><svg width="20" height="18"
-              viewBox="0 0 34 30" style="flex-shrink: 0; margin-top: 3px" aria-hidden="true">
-              <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z" fill="var(--hive-gold-honey)"></path>
-            </svg><span
-              style="font-family: var(--hive-font-body); font-size: 0.9375rem; color: var(--hive-text-secondary); line-height: 1.55;">Contingency
-              fee pipeline tracking real-time revenue forecasts across all stages</span></div>
-          <div style="display: flex; gap: 0.875rem; align-items: flex-start;"><svg width="20" height="18"
-              viewBox="0 0 34 30" style="flex-shrink: 0; margin-top: 3px" aria-hidden="true">
-              <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z" fill="var(--hive-gold-honey)"></path>
-            </svg><span
-              style="font-family: var(--hive-font-body); font-size: 0.9375rem; color: var(--hive-text-secondary); line-height: 1.55;">QuickBooks
-              & payment gateway integration for automated fee settlement</span></div>
-          <div style="display: flex; gap: 0.875rem; align-items: flex-start;"><svg width="20" height="18"
-              viewBox="0 0 34 30" style="flex-shrink: 0; margin-top: 3px" aria-hidden="true">
-              <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z" fill="var(--hive-gold-honey)"></path>
-            </svg><span
-              style="font-family: var(--hive-font-body); font-size: 0.9375rem; color: var(--hive-text-secondary); line-height: 1.55;">Virtual
-              CFO dashboard, adjuster commission payroll, and state license tracking</span></div>
-        </div>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- INTERACTIVE CAPACITY & REVENUE BREAKTHROUGH CALCULATOR -->
-  <section
-    style="background: var(--hive-navy-950); color: #FFFFFF; padding: clamp(4.5rem, 8vw, 7rem) 0; position: relative; overflow: hidden;">
-    <div
-      style="position: absolute; inset: 0; background-image: var(--hive-pattern-dark); background-size: 56px 96px; opacity: 0.25; pointer-events: none;">
-    </div>
-
-    <div class="container container-wide" style="position: relative; z-index: 1;">
-      <div style="text-align: center; max-width: 760px; margin: 0 auto 3.5rem;">
-        <h2
-          style="font-family: var(--hive-font-heading); font-size: clamp(2.25rem, 4.5vw, 3.5rem); font-weight: 700; line-height: 1.15; color: #FFFFFF; margin: 0 0 1rem; letter-spacing: -0.02em;">
-          From 10 claims a month&nbsp;to&nbsp;18.
-        </h2>
-        <p style="font-size: 1.0625rem; color: #CBD5E1; line-height: 1.65; margin: 0;">
-          ClaimHive takes over repetitive documentation, carrier follow-ups, and photo sorting. In one working firm, adjusters went from an average of 10 to 18 claims a month.
-          <strong style="color: #FFFFFF; font-weight: 600; white-space: nowrap;">One firm's result. Results vary.</strong>
-        </p>
-      </div>
-
-      <!-- One-firm result (replaces the interactive simulator) -->
-      <div style="display: grid; grid-template-columns: 1fr; max-width: 640px; margin: 0 auto;">
-
-
-        <div
-          style="background: #FFFFFF; border-radius: var(--hive-radius-2xl); border: 2.5px solid var(--hive-gold-honey); padding: clamp(2rem, 4vw, 3rem); box-shadow: 0 20px 50px rgba(0,0,0,0.3); display: flex; flex-direction: column; justify-content: space-between; color: var(--hive-ink);">
-
-          <div>
-            <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.5rem;">
-              <span
-                style="font-family: var(--hive-font-display); font-size: 0.8125rem; font-weight: 700; color: var(--hive-gold-deep); text-transform: uppercase; letter-spacing: 0.06em;">
-                ONE FIRM'S RESULT
-              </span>
-              <span
-                style="font-family: var(--hive-font-display); font-size: 0.75rem; font-weight: 700; background: var(--hive-gold-100); color: var(--hive-navy-900); padding: 0.3rem 0.65rem; border-radius: var(--hive-radius-pill); border: 1px solid var(--hive-gold-honey);">
-                One firm's result. Results vary.
-              </span>
+  <main id="main">
+    <section class="ch-hero" style="padding-bottom:44px;">
+      <div class="ch-container">
+        <div class="ch-grid">
+          <div class="col-9">
+            <span class="ch-eyebrow">Product Overview</span>
+            <h1>Everything a public adjuster does. In one hive.</h1>
+            <p class="ch-lead" style="margin-top:16px; max-width:60ch;">
+              Six connected hubs built around how public adjusting firms actually work a loss. Clear labels show what ships today and what is coming soon.
+            </p>
+            <div class="ch-jump-bar" aria-label="Jump to product hubs">
+              <a href="#hub-crm" class="ch-jump-link">01 Claim CRM</a>
+              <a href="#hub-intake" class="ch-jump-link">02 Intake &amp; Leads</a>
+              <a href="#hub-chip" class="ch-jump-link">03 Chip AI</a>
+              <a href="#hub-portal" class="ch-jump-link">04 Client Portal</a>
+              <a href="#hub-growth" class="ch-jump-link">05 Growth &amp; Weather</a>
+              <a href="#hub-finance" class="ch-jump-link">06 Back Office</a>
+              <a href="#competitor-matrix" class="ch-jump-link">Feature Matrix</a>
             </div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-            <!-- The Big Caseload Shift Counter (10 -> 18) -->
-            <div
-              style="background: var(--hive-canvas); border: 1px solid var(--hive-border-subtle); border-radius: var(--hive-radius-xl); padding: 1.5rem; text-align: center; margin-bottom: 2rem;">
-              <div
-                style="font-size: 0.75rem; font-weight: 700; color: var(--hive-text-muted); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.5rem;">
-                Claims a month per adjuster (average)
+    <section class="ch-section ch-section-alt" id="hub-crm">
+      <div class="ch-container">
+        <div class="ch-grid ch-grid-center">
+          <div class="col-5">
+            <span class="ch-eyebrow">01 &middot; Claim CRM</span>
+            <h2>Every claim. One hive.</h2>
+            <p style="margin-top:12px;">
+              Keep every document, task, state deadline and email timeline inside one claim file instead of six disconnected apps.
+            </p>
+            <ul class="ch-check-list" style="margin-top:16px;">
+              <li>Gmail claim sync: connect Gmail, review proposed claims, and confirm each one</li>
+              <li>State deadline tracking including proof of loss (you confirm the dates for your states)</li>
+              <li>Document templates and photo damage scan inside the same file</li>
+            </ul>
+          </div>
+          <div class="col-7">
+            <div class="ch-sample-frame">
+              <div class="ch-frame-bar">
+                <span class="ch-frame-url">ops.claimhive.app/claims</span>
+                <span class="ch-badge">Sample claim</span>
               </div>
-              <div style="display: flex; align-items: baseline; justify-content: center; gap: 1.25rem;">
-                <span
-                  style="font-family: var(--hive-font-heading); font-size: clamp(3.25rem, 6vw, 4.5rem); font-weight: 700; line-height: 1; color: var(--hive-text-muted); font-variant-numeric: tabular-nums;">
-                  10
-                </span>
-                <span
-                  style="font-size: clamp(1.75rem, 3.5vw, 2.5rem); color: var(--hive-gold-deep); font-weight: 700;">→</span>
-                <span
-                  style="font-family: var(--hive-font-heading); font-size: clamp(3.25rem, 6vw, 4.5rem); font-weight: 700; line-height: 1; color: var(--hive-navy-900); font-variant-numeric: tabular-nums;">
-                  18
-                </span>
+              <div class="ch-frame-media">
+                <img src="assets/start/claims-list-poster.webp" alt="ClaimHive Claim CRM workspace showing active claims and statuses" width="1280" height="720">
               </div>
             </div>
-
-            <p style="font-size: 0.9375rem; color: var(--hive-text-secondary); line-height: 1.6; margin: 0 0 2rem; text-align: center;">In one working firm, adjusters went from an average of 10 to 18 claims a month.</p>
-          </div>
-
-          <div>
-            <a href="/request?cohort=beta" class="btn btn-gold btn-lg" style="width: 100%; text-align: center;" data-cta-location="mid">
-              <span>Request beta access</span>
-              <span class="hive-star-icon">✦</span>
-            </a>
-          </div>
-
-        </div>
-
-      </div>
-    </div>
-
-  </section>
-
-  <!-- COMPETITOR MATRIX -->
-  <section id="competitor-matrix" class="section-spacious">
-    <div class="container container-wide">
-      <div style="text-align: center; max-width: 760px; margin: 0 auto 3rem;">
-        <h2
-          style="font-family: var(--hive-font-heading); font-size: clamp(2.25rem, 4vw, 3.25rem); font-weight: 700; color: var(--hive-navy-900); line-height: 1.15; letter-spacing: -0.02em; margin-bottom: 1rem;">
-          How ClaimHive compares<br>
-          <span class="font-editorial-italic"
-            style="color: var(--hive-gold-deep); font-weight: 400; display: inline-block; margin-top: 0.15rem;">feature by feature.</span>
-        </h2>
-        <p style="font-size: 1.125rem; color: var(--hive-text-secondary); line-height: 1.6; margin: 0;">
-          We lined ClaimHive up against the tools public adjusters use today. Count the features each one lists.
-        </p>
-      </div>
-
-      <!-- Comparison Table -->
-      <div
-        style="overflow-x: auto; -webkit-overflow-scrolling: touch; background: #FFFFFF; border: 1px solid var(--hive-border-subtle); border-radius: var(--hive-radius-2xl); box-shadow: var(--hive-shadow-card);">
-        <div style="min-width: 740px;">
-          <div
-            style="display: grid; grid-template-columns: minmax(280px, 2.5fr) repeat(4, minmax(90px, 1fr)); gap: 8px; padding: 1.25rem 1.5rem; font-family: var(--hive-font-display); font-size: 0.8125rem; font-weight: 700; color: var(--hive-navy-900); background: var(--hive-canvas-alt); border-bottom: 1px solid var(--hive-border-subtle);">
-            <span>FEATURE CAPABILITY</span>
-            <span style="text-align: center; color: var(--hive-navy-900);">ClaimHive</span>
-            <span style="text-align: center; color: var(--hive-text-secondary);">ClaimWizard</span>
-            <span style="text-align: center; color: var(--hive-text-secondary);">Brelly</span>
-            <span style="text-align: center; color: var(--hive-text-secondary);">Drodat</span>
-          </div>
-
-          <div
-            style="display: grid; grid-template-columns: minmax(280px, 2.5fr) repeat(4, minmax(90px, 1fr)); gap: 8px; align-items: center; min-height: 56px; padding: 0 1.5rem; border-bottom: 1px solid var(--hive-border-subtle);">
-            <span style="font-size: 0.9375rem; color: var(--hive-navy-900); font-weight: 500;">Claim pipeline — intake
-              to settlement</span>
-            <span
-              style="display: flex; justify-content: center; align-items: center; align-self: stretch; background: var(--hive-gold-50);"><svg
-                width="20" height="18" viewBox="0 0 34 30" aria-hidden="true">
-                <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z" fill="var(--hive-gold-honey)"></path>
-              </svg></span>
-            <span style="text-align: center;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
-                stroke="var(--hive-text-muted)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
-                aria-hidden="true">
-                <polyline points="20 6 9 17 4 12"></polyline>
-              </svg></span>
-            <span style="text-align: center;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
-                stroke="var(--hive-text-muted)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
-                aria-hidden="true">
-                <polyline points="20 6 9 17 4 12"></polyline>
-              </svg></span>
-            <span style="text-align: center;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
-                stroke="var(--hive-text-muted)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
-                aria-hidden="true">
-                <polyline points="20 6 9 17 4 12"></polyline>
-              </svg></span>
-          </div>
-          <div
-            style="display: grid; grid-template-columns: minmax(280px, 2.5fr) repeat(4, minmax(90px, 1fr)); gap: 8px; align-items: center; min-height: 56px; padding: 0 1.5rem; border-bottom: 1px solid var(--hive-border-subtle);">
-            <span style="font-size: 0.9375rem; color: var(--hive-navy-900); font-weight: 500;">Client portal & automated
-              milestone updates (coming soon)</span>
-            <span
-              style="display: flex; justify-content: center; align-items: center; align-self: stretch; background: var(--hive-gold-50);"><svg
-                width="20" height="18" viewBox="0 0 34 30" aria-hidden="true">
-                <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z" fill="var(--hive-gold-honey)"></path>
-              </svg></span>
-            <span style="text-align: center;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
-                stroke="var(--hive-text-muted)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
-                aria-hidden="true">
-                <polyline points="20 6 9 17 4 12"></polyline>
-              </svg></span>
-            <span style="text-align: center;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
-                stroke="var(--hive-text-muted)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
-                aria-hidden="true">
-                <polyline points="20 6 9 17 4 12"></polyline>
-              </svg></span>
-            <span style="text-align: center;"><span
-                style="color: var(--hive-border-strong); font-size: 1.25rem;">—</span></span>
-          </div>
-          <div
-            style="display: grid; grid-template-columns: minmax(280px, 2.5fr) repeat(4, minmax(90px, 1fr)); gap: 8px; align-items: center; min-height: 56px; padding: 0 1.5rem; border-bottom: 1px solid var(--hive-border-subtle);">
-            <span style="font-size: 0.9375rem; color: var(--hive-navy-900); font-weight: 500;">Mobile
-              e-signatures</span>
-            <span
-              style="display: flex; justify-content: center; align-items: center; align-self: stretch; background: var(--hive-gold-50);"><svg
-                width="20" height="18" viewBox="0 0 34 30" aria-hidden="true">
-                <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z" fill="var(--hive-gold-honey)"></path>
-              </svg></span>
-            <span style="text-align: center;"><span
-                style="color: var(--hive-border-strong); font-size: 1.25rem;">—</span></span>
-            <span style="text-align: center;"><span
-                style="color: var(--hive-border-strong); font-size: 1.25rem;">—</span></span>
-            <span style="text-align: center;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
-                stroke="var(--hive-text-muted)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
-                aria-hidden="true">
-                <polyline points="20 6 9 17 4 12"></polyline>
-              </svg></span>
-          </div>
-          <div
-            style="display: grid; grid-template-columns: minmax(280px, 2.5fr) repeat(4, minmax(90px, 1fr)); gap: 8px; align-items: center; min-height: 56px; padding: 0 1.5rem; border-bottom: 1px solid var(--hive-border-subtle);">
-            <span style="font-size: 0.9375rem; color: var(--hive-navy-900); font-weight: 500;">AI lead generation with
-              radar storm scoring</span>
-            <span
-              style="display: flex; justify-content: center; align-items: center; align-self: stretch; background: var(--hive-gold-50);"><svg
-                width="20" height="18" viewBox="0 0 34 30" aria-hidden="true">
-                <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z" fill="var(--hive-gold-honey)"></path>
-              </svg></span>
-            <span style="text-align: center;"><span
-                style="color: var(--hive-border-strong); font-size: 1.25rem;">—</span></span>
-            <span style="text-align: center;"><span
-                style="color: var(--hive-border-strong); font-size: 1.25rem;">—</span></span>
-            <span style="text-align: center;"><span
-                style="color: var(--hive-border-strong); font-size: 1.25rem;">—</span></span>
-          </div>
-          <div
-            style="display: grid; grid-template-columns: minmax(280px, 2.5fr) repeat(4, minmax(90px, 1fr)); gap: 8px; align-items: center; min-height: 56px; padding: 0 1.5rem; border-bottom: 1px solid var(--hive-border-subtle);">
-            <span style="font-size: 0.9375rem; color: var(--hive-navy-900); font-weight: 500;">AI claim engine /
-              specialized agents</span>
-            <span
-              style="display: flex; justify-content: center; align-items: center; align-self: stretch; background: var(--hive-gold-50);"><svg
-                width="20" height="18" viewBox="0 0 34 30" aria-hidden="true">
-                <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z" fill="var(--hive-gold-honey)"></path>
-              </svg></span>
-            <span style="text-align: center;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
-                stroke="var(--hive-text-muted)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
-                aria-hidden="true">
-                <polyline points="20 6 9 17 4 12"></polyline>
-              </svg></span>
-            <span style="text-align: center;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
-                stroke="var(--hive-text-muted)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
-                aria-hidden="true">
-                <polyline points="20 6 9 17 4 12"></polyline>
-              </svg></span>
-            <span style="text-align: center;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
-                stroke="var(--hive-text-muted)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
-                aria-hidden="true">
-                <polyline points="20 6 9 17 4 12"></polyline>
-              </svg></span>
-          </div>
-          <div
-            style="display: grid; grid-template-columns: minmax(280px, 2.5fr) repeat(4, minmax(90px, 1fr)); gap: 8px; align-items: center; min-height: 56px; padding: 0 1.5rem; border-bottom: 1px solid var(--hive-border-subtle);">
-            <span style="font-size: 0.9375rem; color: var(--hive-navy-900); font-weight: 500;">AI drafting — demands,
-              tolling & correspondence</span>
-            <span
-              style="display: flex; justify-content: center; align-items: center; align-self: stretch; background: var(--hive-gold-50);"><svg
-                width="20" height="18" viewBox="0 0 34 30" aria-hidden="true">
-                <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z" fill="var(--hive-gold-honey)"></path>
-              </svg></span>
-            <span style="text-align: center;"><span
-                style="color: var(--hive-border-strong); font-size: 1.25rem;">—</span></span>
-            <span style="text-align: center;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
-                stroke="var(--hive-text-muted)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
-                aria-hidden="true">
-                <polyline points="20 6 9 17 4 12"></polyline>
-              </svg></span>
-            <span style="text-align: center;"><span
-                style="color: var(--hive-border-strong); font-size: 1.25rem;">—</span></span>
-          </div>
-          <div
-            style="display: grid; grid-template-columns: minmax(280px, 2.5fr) repeat(4, minmax(90px, 1fr)); gap: 8px; align-items: center; min-height: 56px; padding: 0 1.5rem; border-bottom: 1px solid var(--hive-border-subtle);">
-            <span style="font-size: 0.9375rem; color: var(--hive-navy-900); font-weight: 500;">AI inspections from photo
-              catalog & voice notes</span>
-            <span
-              style="display: flex; justify-content: center; align-items: center; align-self: stretch; background: var(--hive-gold-50);"><svg
-                width="20" height="18" viewBox="0 0 34 30" aria-hidden="true">
-                <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z" fill="var(--hive-gold-honey)"></path>
-              </svg></span>
-            <span style="text-align: center;"><span
-                style="color: var(--hive-border-strong); font-size: 1.25rem;">—</span></span>
-            <span style="text-align: center;"><span
-                style="color: var(--hive-border-strong); font-size: 1.25rem;">—</span></span>
-            <span style="text-align: center;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
-                stroke="var(--hive-text-muted)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
-                aria-hidden="true">
-                <polyline points="20 6 9 17 4 12"></polyline>
-              </svg></span>
-          </div>
-          <div
-            style="display: grid; grid-template-columns: minmax(280px, 2.5fr) repeat(4, minmax(90px, 1fr)); gap: 8px; align-items: center; min-height: 56px; padding: 0 1.5rem; border-bottom: 1px solid var(--hive-border-subtle);">
-            <span style="font-size: 0.9375rem; color: var(--hive-navy-900); font-weight: 500;">Single-click aerial roof
-              measurements (coming soon)</span>
-            <span
-              style="display: flex; justify-content: center; align-items: center; align-self: stretch; background: var(--hive-gold-50);"><svg
-                width="20" height="18" viewBox="0 0 34 30" aria-hidden="true">
-                <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z" fill="var(--hive-gold-honey)"></path>
-              </svg></span>
-            <span style="text-align: center;"><span
-                style="color: var(--hive-border-strong); font-size: 1.25rem;">—</span></span>
-            <span style="text-align: center;"><span
-                style="color: var(--hive-border-strong); font-size: 1.25rem;">—</span></span>
-            <span style="text-align: center;"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"
-                stroke="var(--hive-text-muted)" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"
-                aria-hidden="true">
-                <polyline points="20 6 9 17 4 12"></polyline>
-              </svg></span>
-          </div>
-          <div
-            style="display: grid; grid-template-columns: minmax(280px, 2.5fr) repeat(4, minmax(90px, 1fr)); gap: 8px; align-items: center; min-height: 56px; padding: 0 1.5rem; border-bottom: 1px solid var(--hive-border-subtle);">
-            <span style="font-size: 0.9375rem; color: var(--hive-navy-900); font-weight: 500;">Growth Hub — blog
-              generator, review wizard & social (coming soon)</span>
-            <span
-              style="display: flex; justify-content: center; align-items: center; align-self: stretch; background: var(--hive-gold-50);"><svg
-                width="20" height="18" viewBox="0 0 34 30" aria-hidden="true">
-                <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z" fill="var(--hive-gold-honey)"></path>
-              </svg></span>
-            <span style="text-align: center;"><span
-                style="color: var(--hive-border-strong); font-size: 1.25rem;">—</span></span>
-            <span style="text-align: center;"><span
-                style="color: var(--hive-border-strong); font-size: 1.25rem;">—</span></span>
-            <span style="text-align: center;"><span
-                style="color: var(--hive-border-strong); font-size: 1.25rem;">—</span></span>
-          </div>
-          <div
-            style="display: grid; grid-template-columns: minmax(280px, 2.5fr) repeat(4, minmax(90px, 1fr)); gap: 8px; align-items: center; min-height: 56px; padding: 0 1.5rem; border-bottom: 1px solid var(--hive-border-subtle);">
-            <span style="font-size: 0.9375rem; color: var(--hive-navy-900); font-weight: 500;">State statute compliance
-              tracking & deadline alerts</span>
-            <span
-              style="display: flex; justify-content: center; align-items: center; align-self: stretch; background: var(--hive-gold-50);"><svg
-                width="20" height="18" viewBox="0 0 34 30" aria-hidden="true">
-                <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z" fill="var(--hive-gold-honey)"></path>
-              </svg></span>
-            <span style="text-align: center;"><span
-                style="color: var(--hive-border-strong); font-size: 1.25rem;">—</span></span>
-            <span style="text-align: center;"><span
-                style="color: var(--hive-border-strong); font-size: 1.25rem;">—</span></span>
-            <span style="text-align: center;"><span
-                style="color: var(--hive-border-strong); font-size: 1.25rem;">—</span></span>
-          </div>
-          <div
-            style="display: grid; grid-template-columns: minmax(280px, 2.5fr) repeat(4, minmax(90px, 1fr)); gap: 8px; align-items: center; min-height: 56px; padding: 0 1.5rem; border-bottom: 1px solid var(--hive-border-subtle);">
-            <span style="font-size: 0.9375rem; color: var(--hive-navy-900); font-weight: 500;">Chip AI assistant included
-              with every seat</span>
-            <span
-              style="display: flex; justify-content: center; align-items: center; align-self: stretch; background: var(--hive-gold-50);"><svg
-                width="20" height="18" viewBox="0 0 34 30" aria-hidden="true">
-                <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z" fill="var(--hive-gold-honey)"></path>
-              </svg></span>
-            <span style="text-align: center;"><span
-                style="color: var(--hive-border-strong); font-size: 1.25rem;">—</span></span>
-            <span style="text-align: center;"><span
-                style="color: var(--hive-border-strong); font-size: 1.25rem;">—</span></span>
-            <span style="text-align: center;"><span
-                style="color: var(--hive-border-strong); font-size: 1.25rem;">—</span></span>
-          </div>
-          <div
-            style="display: grid; grid-template-columns: minmax(280px, 2.5fr) repeat(4, minmax(90px, 1fr)); gap: 8px; align-items: center; min-height: 56px; padding: 0 1.5rem; border-bottom: 1px solid var(--hive-border-subtle);">
-            <span style="font-size: 0.9375rem; color: var(--hive-navy-900); font-weight: 500;">Privately harnessed LLM
-              (no public model training)</span>
-            <span
-              style="display: flex; justify-content: center; align-items: center; align-self: stretch; background: var(--hive-gold-50);"><svg
-                width="20" height="18" viewBox="0 0 34 30" aria-hidden="true">
-                <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z" fill="var(--hive-gold-honey)"></path>
-              </svg></span>
-            <span style="text-align: center;"><span
-                style="color: var(--hive-border-strong); font-size: 1.25rem;">—</span></span>
-            <span style="text-align: center;"><span
-                style="color: var(--hive-border-strong); font-size: 1.25rem;">—</span></span>
-            <span style="text-align: center;"><span
-                style="color: var(--hive-border-strong); font-size: 1.25rem;">—</span></span>
-          </div>
-          <div
-            style="display: grid; grid-template-columns: minmax(280px, 2.5fr) repeat(4, minmax(90px, 1fr)); gap: 8px; align-items: center; min-height: 56px; padding: 0 1.5rem; border-bottom: 1px solid var(--hive-border-subtle);">
-            <span style="font-size: 0.9375rem; color: var(--hive-navy-900); font-weight: 500;">Revenue tracker —
-              contingency fees owed at every stage</span>
-            <span
-              style="display: flex; justify-content: center; align-items: center; align-self: stretch; background: var(--hive-gold-50);"><svg
-                width="20" height="18" viewBox="0 0 34 30" aria-hidden="true">
-                <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z" fill="var(--hive-gold-honey)"></path>
-              </svg></span>
-            <span style="text-align: center;"><span
-                style="color: var(--hive-border-strong); font-size: 1.25rem;">—</span></span>
-            <span style="text-align: center;"><span
-                style="color: var(--hive-border-strong); font-size: 1.25rem;">—</span></span>
-            <span style="text-align: center;"><span
-                style="color: var(--hive-border-strong); font-size: 1.25rem;">—</span></span>
-          </div>
-          <div
-            style="display: grid; grid-template-columns: minmax(280px, 2.5fr) repeat(4, minmax(90px, 1fr)); gap: 8px; align-items: center; min-height: 56px; padding: 0 1.5rem; border-bottom: 1px solid var(--hive-border-subtle);">
-            <span style="font-size: 0.9375rem; color: var(--hive-navy-900); font-weight: 500;">Two-way voice memo and
-              SMS client updates</span>
-            <span
-              style="display: flex; justify-content: center; align-items: center; align-self: stretch; background: var(--hive-gold-50);"><svg
-                width="20" height="18" viewBox="0 0 34 30" aria-hidden="true">
-                <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z" fill="var(--hive-gold-honey)"></path>
-              </svg></span>
-            <span style="text-align: center;"><span
-                style="color: var(--hive-border-strong); font-size: 1.25rem;">—</span></span>
-            <span style="text-align: center;"><span
-                style="color: var(--hive-border-strong); font-size: 1.25rem;">—</span></span>
-            <span style="text-align: center;"><span
-                style="color: var(--hive-border-strong); font-size: 1.25rem;">—</span></span>
           </div>
         </div>
       </div>
-      <p style="margin: 2rem 0 0; font-size: 0.8125rem; color: var(--hive-text-muted); text-align: center;">Competitor
-        features as listed on vendor websites, September 30, 2026. "—" indicates the vendor does not list the capability
-        on public materials. Trademarks belong to their respective owners.</p>
-    </div>
-  </section>
+    </section>
 
-  <!-- FINAL SCARCITY CTA -->
-  <section class="section-spacious" style="text-align: center; padding-top: 2rem;">
-    <div class="container container-reading">
-      <svg width="46" height="40" viewBox="0 0 34 30" fill="none" stroke="var(--hive-gold-honey)" stroke-width="2"
-        aria-hidden="true">
-        <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z"></path>
-      </svg>
-      <h2
-        style="font-family: var(--hive-font-heading); font-size: clamp(2.25rem, 4.5vw, 3.5rem); font-weight: 700; line-height: 1.15; color: var(--hive-navy-900); margin: 1.25rem 0 0; letter-spacing: -0.02em;">
-        Beta is open.<br>
-        <span class="font-editorial-italic" style="color: var(--hive-gold-deep); font-weight: 400;">Space is
-          limited.</span>
-      </h2>
-      <div style="margin-top: 2.25rem;">
-        <a href="/request?cohort=beta" class="btn btn-lg btn-gold" data-cta-location="page_end">
-          <span>Request beta access</span>
-          <span class="hive-star-icon">✦</span>
-        </a>
+    <section class="ch-section" id="hub-intake">
+      <div class="ch-container">
+        <div class="ch-grid ch-grid-center">
+          <div class="col-7">
+            <div class="ch-sample-frame">
+              <div class="ch-frame-bar">
+                <span class="ch-frame-url">ops.claimhive.app/leads</span>
+                <span class="ch-badge">Sample claim</span>
+              </div>
+              <div class="ch-frame-media">
+                <img src="assets/start/claim-overview-poster.webp" alt="ClaimHive claim intake and lead overview" width="1280" height="720">
+              </div>
+            </div>
+          </div>
+          <div class="col-5 ch-mobile-first">
+            <span class="ch-eyebrow">02 &middot; Intake &amp; Leads</span>
+            <h2>From the first inquiry to an organized file.</h2>
+            <p style="margin-top:12px;">
+              Capture new policyholder inquiries directly from your website and review leads in one queue.
+            </p>
+            <ul class="ch-check-list" style="margin-top:16px;">
+              <li>Leads list with AI review to prioritize incoming property losses</li>
+              <li>Embeddable lead form you can put on your own website</li>
+              <li>Roof measurements: <span class="ch-badge ch-badge-neutral">Coming soon</span></li>
+            </ul>
+          </div>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <footer class="site-footer">
-    <div class="container container-wide">
-      <div class="footer-top">
-        <div class="footer-brand">
-          <img src="assets/claim-hive-horizontal.svg" alt="ClaimHive" class="footer-logo-img" width="155" height="38" loading="lazy" decoding="async">
-          <p class="footer-desc">
-            The AI-powered command center built with working public adjusters.
+    <section class="ch-section ch-section-alt" id="hub-chip">
+      <div class="ch-container">
+        <div class="ch-grid ch-grid-center">
+          <div class="col-5">
+            <span class="ch-eyebrow">03 &middot; Chip AI Assistant</span>
+            <h2>An AI assistant built for claim files.</h2>
+            <p style="margin-top:12px;">
+              Chip reads your connected claim emails, answers questions about your files, and drafts replies. Nothing sends or changes without your approval.
+            </p>
+            <ul class="ch-check-list" style="margin-top:16px;">
+              <li>Drafts carrier and policyholder replies directly from your connected Gmail</li>
+              <li>Suggests claim updates and waits for your yes before applying changes</li>
+              <li>ClaimHive does not use customer claim files to train public AI models</li>
+            </ul>
+          </div>
+          <div class="col-7">
+            <div class="ch-card">
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; padding-bottom:12px; border-bottom:1px solid var(--ch-border);">
+                <strong>Chip &mdash; Draft &amp; Action Queue</strong>
+                <span class="ch-badge">Approval required</span>
+              </div>
+              <div style="margin-top:14px; display:flex; flex-direction:column; gap:12px;">
+                <div class="ch-card-warm" style="padding:14px 16px;">
+                  <div class="ch-meta-label">Email draft</div>
+                  <div class="ch-meta-value" style="margin-top:4px;">Supplemental documentation reply to desk adjuster &mdash; ready for review</div>
+                </div>
+                <div class="ch-card-warm" style="padding:14px 16px;">
+                  <div class="ch-meta-label">Suggested task</div>
+                  <div class="ch-meta-value" style="margin-top:4px;">Confirm state proof-of-loss deadline on Sample Claim #4821</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ch-section" id="hub-portal">
+      <div class="ch-container">
+        <div class="ch-grid ch-grid-center">
+          <div class="col-7">
+            <div class="ch-card">
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:14px;">
+                <strong>Policyholder Portal</strong>
+                <span class="ch-badge ch-badge-neutral">Coming soon</span>
+              </div>
+              <p class="ch-small ch-muted">
+                Planned status view so policyholders can check claim milestones and upload requested documents without repeated status calls.
+              </p>
+            </div>
+          </div>
+          <div class="col-5 ch-mobile-first">
+            <span class="ch-eyebrow">04 &middot; Policyholder Portal</span>
+            <h2>Fewer &ldquo;any update?&rdquo; calls.</h2>
+            <p style="margin-top:12px;">
+              Keep policyholders informed as their claim moves from inspection through settlement. <span class="ch-badge ch-badge-neutral">Coming soon</span>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ch-section ch-section-alt" id="hub-growth">
+      <div class="ch-container">
+        <div class="ch-grid ch-grid-center">
+          <div class="col-5">
+            <span class="ch-eyebrow">05 &middot; Growth &amp; Weather</span>
+            <h2>Tools to grow your firm&rsquo;s pipeline.</h2>
+            <p style="margin-top:12px;">
+              Today, ClaimHive ships a live leads list, website lead form, and our public <a href="/hail-map">NOAA Hail Map</a>. Additional growth and weather modules are on the roadmap.
+            </p>
+            <ul class="ch-check-list" style="margin-top:16px;">
+              <li>Public NOAA hail reports map available today</li>
+              <li>Automated review requests &amp; storm alerts: <span class="ch-badge ch-badge-neutral">Coming soon</span></li>
+            </ul>
+          </div>
+          <div class="col-7">
+            <div class="ch-sample-frame">
+              <div class="ch-frame-bar">
+                <span class="ch-frame-url">ops.claimhive.app/deadlines</span>
+                <span class="ch-badge">Sample claim</span>
+              </div>
+              <div class="ch-frame-media">
+                <img src="assets/start/deadline-poster.webp" alt="ClaimHive deadline and compliance view" width="1280" height="720">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ch-section" id="hub-finance">
+      <div class="ch-container">
+        <div class="ch-grid ch-grid-center">
+          <div class="col-7">
+            <div class="ch-card">
+              <div style="display:flex; justify-content:space-between; align-items:center; gap:8px; padding-bottom:12px; border-bottom:1px solid var(--ch-border);">
+                <strong>Back Office &mdash; Admin View</strong>
+                <span class="ch-badge">Included</span>
+              </div>
+              <div class="ch-frame-meta" style="padding:16px 0 0;">
+                <div class="ch-meta-item">
+                  <div class="ch-meta-label">CFO View</div>
+                  <div class="ch-meta-value">Firm-wide revenue &amp; open pipeline</div>
+                </div>
+                <div class="ch-meta-item">
+                  <div class="ch-meta-label">Carrier Checks</div>
+                  <div class="ch-meta-value">Track checks received &amp; disbursed</div>
+                </div>
+                <div class="ch-meta-item">
+                  <div class="ch-meta-label">Commissions</div>
+                  <div class="ch-meta-value">Adjuster splits in one ledger</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-5 ch-mobile-first">
+            <span class="ch-eyebrow">06 &middot; Firm Back Office</span>
+            <h2>Know what you&rsquo;re owed. Always.</h2>
+            <p style="margin-top:12px;">
+              Built-in financial visibility for firm owners and admins: CFO view, adjuster commissions, and carrier check tracking in one place.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ch-section ch-section-alt" id="competitor-matrix">
+      <div class="ch-container">
+        <span class="ch-eyebrow">Feature Matrix</span>
+        <h2>What ships today and what is coming soon.</h2>
+        <div class="ch-table-wrap" style="margin-top:24px;">
+          <table class="ch-table">
+            <thead>
+              <tr>
+                <th>Capability</th>
+                <th class="ch-col-highlight">ClaimHive Status</th>
+                <th>Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr><td>Gmail claim inbox &amp; drafted replies</td><td class="ch-col-highlight">Live</td><td>Nothing sends without your approval</td></tr>
+              <tr><td>Inbox claim proposals</td><td class="ch-col-highlight">Live</td><td>You confirm each proposed claim</td></tr>
+              <tr><td>Claim files, documents, tasks &amp; timeline</td><td class="ch-col-highlight">Live</td><td>One workspace per loss</td></tr>
+              <tr><td>State deadline tracking (incl. proof of loss)</td><td class="ch-col-highlight">Live</td><td>You confirm dates for your states</td></tr>
+              <tr><td>Chip AI assistant with approval queue</td><td class="ch-col-highlight">Live</td><td>Answers questions &amp; suggests edits</td></tr>
+              <tr><td>Document templates &amp; photo damage scan</td><td class="ch-col-highlight">Live</td><td>Uses your firm&rsquo;s templates</td></tr>
+              <tr><td>Leads list + website lead form</td><td class="ch-col-highlight">Live</td><td>AI-assisted lead review included</td></tr>
+              <tr><td>Back office: CFO view, commissions, carrier checks</td><td class="ch-col-highlight">Live</td><td>Admin roles only</td></tr>
+              <tr><td>Sign in with Google + admin MFA</td><td class="ch-col-highlight">Live</td><td>Two-step sign-in required for owners/admins</td></tr>
+              <tr><td>Policyholder portal &amp; magic links</td><td><span class="ch-badge ch-badge-neutral">Coming soon</span></td><td>On roadmap</td></tr>
+              <tr><td>Roof measurements &amp; automated storm alerts</td><td><span class="ch-badge ch-badge-neutral">Coming soon</span></td><td>On roadmap</td></tr>
+              <tr><td>Multi-agent claim run &amp; review automation</td><td><span class="ch-badge ch-badge-neutral">Coming soon</span></td><td>On roadmap</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <section class="ch-section ch-section-dark">
+      <div class="ch-container">
+        <div class="ch-grid ch-grid-center">
+          <div class="col-7">
+            <span class="ch-eyebrow">Start today</span>
+            <h2>Start free for 60 days.</h2>
+            <p style="margin-top:10px;">Then $60 per seat per month plus AI usage, locked for as long as you stay subscribed.</p>
+          </div>
+          <div class="col-5">
+            <div class="ch-actions" style="margin-top:0;">
+              <a href="https://ops.claimhive.app/login" class="ch-btn ch-btn-primary" data-cta-location="product_footer_cta">Start free for 60 days</a>
+              <a href="/pricing" class="ch-link-quiet">See pricing</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="ch-footer">
+    <div class="ch-container">
+      <div class="ch-grid">
+        <div class="col-4">
+          <a href="/" class="ch-brand" aria-label="ClaimHive Home">
+            <img src="assets/claim-hive-horizontal.svg" alt="ClaimHive" width="136" height="28">
+          </a>
+          <p class="ch-small ch-muted" style="margin-top:14px; max-width:32ch;">
+            The AI command center built with working public adjusters. You approve every message before it leaves.
           </p>
-          <div class="footer-social">
-            <a href="https://www.linkedin.com/company/claimhive/" class="footer-social-link" aria-label="ClaimHive on LinkedIn" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
-            </a>
-            <a href="https://x.com/ClaimHiveApp" class="footer-social-link" aria-label="ClaimHive on X" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.67l7.73-8.84L1.25 2.25h6.83l4.71 6.23 5.45-6.23zm-1.16 17.52h1.83L7.08 4.13H5.12l11.96 15.64z"/></svg>
-            </a>
-            <a href="https://www.youtube.com/@ClaimHive" class="footer-social-link" aria-label="ClaimHive on YouTube" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true" focusable="false"><path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19 31.6 31.6 0 0 0 0 12a31.6 31.6 0 0 0 .5 5.81 3.02 3.02 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14A31.6 31.6 0 0 0 24 12a31.6 31.6 0 0 0-.5-5.81zM9.55 15.57V8.43L15.82 12l-6.27 3.57z"/></svg>
-            </a>
-            <a href="https://www.tiktok.com/@claimhive" class="footer-social-link" aria-label="ClaimHive on TikTok" target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
-            </a>
-          </div>
+          <p class="ch-small" style="margin-top:12px;">
+            <a href="mailto:hello@claimhive.app">hello@claimhive.app</a>
+          </p>
         </div>
 
-        <div class="footer-nav-col">
-          <div class="footer-nav-title">Navigation</div>
-          <a href="/" class="footer-nav-link">Home</a>
-          <a href="/product" class="footer-nav-link">Product</a>
-          <a href="/pricing" class="footer-nav-link">Pricing</a>
-          <a href="/about" class="footer-nav-link">About Us</a>
-          <a href="/blog" class="footer-nav-link">Blog</a>
-          <a href="/hail-map" class="footer-nav-link">Hail map</a>
-          <a href="/start" class="footer-nav-link">Start</a>
+        <div class="col-3 ch-footer-col">
+          <h4>Product</h4>
+          <ul class="ch-footer-links">
+            <li><a href="/product">Product overview</a></li>
+            <li><a href="/pricing">Pricing</a></li>
+            <li><a href="/start">How it works</a></li>
+            <li><a href="/hail-map">Hail map</a></li>
+          </ul>
         </div>
 
-        <div class="footer-nav-col">
-          <div class="footer-nav-title">Trust &amp; Legal</div>
-          <a href="/security" class="footer-nav-link">Security &amp; Trust</a>
-          <a href="/privacy" class="footer-nav-link">Privacy Policy</a>
-          <a href="/terms" class="footer-nav-link">Terms of Service</a>
-          <a href="mailto:hello@claimhive.app" class="footer-nav-link">hello@claimhive.app</a>
+        <div class="col-3 ch-footer-col">
+          <h4>Company</h4>
+          <ul class="ch-footer-links">
+            <li><a href="/about">About</a></li>
+            <li><a href="/blog">Blog</a></li>
+            <li><a href="/request?cohort=beta">Request beta access</a></li>
+            <li><a href="https://ops.claimhive.app/login">Sign in</a></li>
+          </ul>
         </div>
 
-        <div class="footer-nav-col">
-          <div class="footer-nav-title">Release dates</div>
-          <span style="font-size: 0.8125rem; color: #CBD5E1;">Beta: Open</span>
-          <span style="font-size: 0.8125rem; color: var(--hive-gold-honey); margin-top: 0.5rem;">✦ 24 Exclusive
-            Capabilities</span>
+        <div class="col-2 ch-footer-col">
+          <h4>Trust &amp; Legal</h4>
+          <ul class="ch-footer-links">
+            <li><a href="/security">Security &amp; Trust</a></li>
+            <li><a href="/privacy">Privacy Policy</a></li>
+            <li><a href="/terms">Terms of Service</a></li>
+          </ul>
         </div>
       </div>
 
-      <div class="footer-bottom">
-        <div>© 2026 ClaimHive Inc. Built for licensed public adjusters across the United States.</div>
-        <div>No Public Model Training</div>
+      <div class="ch-footer-bottom">
+        <span>&copy; 2026 ClaimHive Inc. Built for licensed public adjusters across the United States.</span>
+        <span>ClaimHive does not use customer claim files to train public AI models.</span>
       </div>
     </div>
   </footer>
-
 </body>
-
 </html>

@@ -1,46 +1,12 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Claim management for public adjusters | ClaimHive</title>
   <meta name="description"
     content="Every claim, deadline, and check in one place. ClaimHive drafts carrier replies for your yes, tracks deadlines you confirm, and follows checks and commissions.">
-  <link rel="canonical" href="https://claimhive.app/start">
   <meta name="theme-color" content="#FFFFFF">
-
-  <!-- Motion gate: runs before first paint. No JS or reduced motion = static, fully assembled page. -->
-  <script>
-    (function (d) {
-      var c = d.documentElement.classList;
-      c.add('js');
-      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: no-preference)').matches) c.add('motion');
-    })(document);
-  </script>
-
-  <!-- Fonts: Archivo (Brooklyn industrial grotesque display) + IBM Plex Sans (editorial body) + IBM Plex Mono (tabular data) -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="image" href="assets/start/claims-list-poster.webp" fetchpriority="high">
-  <link rel="stylesheet"
-    href="https://fonts.googleapis.com/css2?family=Archivo:wght@600;700;800&family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
-
-  <!-- Tokens + Parallel Claim Board stylesheet + Dedicated HUGE Brooklyn stylesheet -->
-  <link rel="stylesheet" href="css/tokens.css">
-  <link rel="stylesheet" href="css/claim-run.css" media="print" onload="this.media='all'">
-  <noscript>
-    <link rel="stylesheet" href="css/claim-run.css">
-  </noscript>
-  <link rel="stylesheet" href="css/start-huge.css">
-
-  <!-- Favicon -->
-  <link rel="icon" href="favicon.ico" sizes="any">
-  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
-  <link rel="icon" type="image/svg+xml" href="assets/claim-hive-icon.svg">
-  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-
-  <!-- Open Graph / Social Sharing -->
   <meta property="og:site_name" content="ClaimHive">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://claimhive.app/start">
@@ -50,8 +16,6 @@
   <meta property="og:image" content="https://claimhive.app/assets/og-image.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-
-  <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@ClaimHiveApp">
   <meta name="twitter:url" content="https://claimhive.app/start">
@@ -59,14 +23,25 @@
   <meta name="twitter:description"
     content="Every claim, deadline, and check in one place. ClaimHive drafts carrier replies for your yes, tracks deadlines you confirm, and follows checks and commissions.">
   <meta name="twitter:image" content="https://claimhive.app/assets/og-image.png">
+  <link rel="canonical" href="https://claimhive.app/start">
 
-  <!-- Inertial smooth scrolling (Lenis) + Unified Analytics + Parallel Agent Board + Page Engine -->
-  <script src="https://unpkg.com/lenis@1.1.9/dist/lenis.min.js" defer></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap"></noscript>
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/site.css">
+
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
+  <link rel="icon" type="image/svg+xml" href="assets/claim-hive-icon.svg">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+
   <script src="js/analytics.js" defer></script>
-  <script src="js/claim-run.js" defer></script>
-  <script src="js/start-huge.js" defer></script>
+  <script src="js/site.js?v=2026-12-30" defer></script>
+  <script src="js/redesign.js" defer></script>
 
-  <!-- Structured data: Organization + SoftwareApplication (same nodes as index.html), WebPage, FAQPage -->
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -217,1188 +192,347 @@
 }
   </script>
 </head>
-
 <body>
-  <a class="hg-skip" href="#main">Skip to content</a>
+  <div class="ch-topbar">
+    Now open &middot; Launched Jan 1, 2027 &middot; Free for 60 days &middot; <a href="https://ops.claimhive.app/login">Start free for 60 days</a>
+  </div>
 
-  <!-- Stroke icon sprite (consistent 1.75px line weight, currentColor) -->
-  <svg class="hg-sprite" aria-hidden="true" focusable="false">
-    <symbol id="i-lock" viewBox="0 0 24 24">
-      <path d="M6.5 11h11v9h-11zM9 11V8a3 3 0 0 1 6 0v3" />
-    </symbol>
-    <symbol id="i-mail" viewBox="0 0 24 24">
-      <path d="M4 6h16v12H4zM4.5 6.5L12 12l7.5-5.5" />
-    </symbol>
-    <symbol id="i-check" viewBox="0 0 24 24">
-      <path d="M5 12.5l4.5 4.5L19 7.5" />
-    </symbol>
-    <symbol id="i-chat" viewBox="0 0 24 24">
-      <path d="M4 5h16v11H10l-4 4v-4H4z" />
-    </symbol>
-    <symbol id="i-inbox" viewBox="0 0 24 24">
-      <path d="M4 13l2.5-7h11L20 13v6H4zM4 13h5l1 2h4l1-2h5" />
-    </symbol>
-    <symbol id="i-folder" viewBox="0 0 24 24">
-      <path d="M3.5 6h6l2 2.5h9v10.5h-17z" />
-    </symbol>
-    <symbol id="i-calendar" viewBox="0 0 24 24">
-      <path d="M4 6h16v14H4zM4 10.5h16M8.5 4v4M15.5 4v4" />
-    </symbol>
-    <symbol id="i-person-plus" viewBox="0 0 24 24">
-      <path
-        d="M3.5 19.5v-1a5 5 0 0 1 5-5h2a5 5 0 0 1 5 5v1M9.5 10a3.25 3.25 0 1 0 0-6.5 3.25 3.25 0 0 0 0 6.5zM19 8v6M16 11h6" />
-    </symbol>
-    <symbol id="i-doc" viewBox="0 0 24 24">
-      <path d="M6 3.5h8l4 4v13H6zM14 3.5v4h4M9 12h6M9 15.5h6" />
-    </symbol>
-    <symbol id="i-chart" viewBox="0 0 24 24">
-      <path d="M4 4v16h16M8 16v-4M12 16V8M16 16v-6" />
-    </symbol>
-    <symbol id="i-storm" viewBox="0 0 24 24">
-      <path d="M7 15.5a4 4 0 0 1-.5-7.97A5.5 5.5 0 0 1 17 7.5a4 4 0 0 1 .5 8M12.5 11l-3 5h4l-2 4.5" />
-    </symbol>
-    <symbol id="i-roof" viewBox="0 0 24 24">
-      <path d="M3 12l9-7 9 7M5.5 10.5V20h13v-9.5M9 20v-5h6v5" />
-    </symbol>
-    <symbol id="i-camera" viewBox="0 0 24 24">
-      <path d="M3.5 8h4l1.5-2.5h6L16.5 8h4v11.5h-17zM12 17a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7z" />
-    </symbol>
-    <symbol id="i-weather" viewBox="0 0 24 24">
-      <path
-        d="M8 4v1.5M3.5 8.5H5M11 6l-1 1M5 6l1 1M7 16.5a3.5 3.5 0 0 1 0-7 3.5 3.5 0 0 1 3.4 2.6A3.5 3.5 0 1 1 11 18.5H7z" />
-    </symbol>
-  </svg>
-
-  <!-- ARCHITECTURAL MASTHEAD -->
-  <header class="hg-header" id="hgHeader">
-    <div class="hg-wrap hg-header__inner">
-      <a href="#top" class="hg-brand">
-        <img src="assets/claim-hive-icon.svg" alt="" width="26" height="24">
-        <span>ClaimHive</span>
+  <header class="site-header">
+    <div class="ch-container ch-header-inner">
+      <a href="/" class="ch-brand" aria-label="ClaimHive Home">
+        <img src="assets/claim-hive-horizontal.svg" alt="ClaimHive" width="144" height="30">
       </a>
-      <nav aria-label="Page chapters">
-        <ul class="hg-nav">
-          <li><a href="#one-file">One File</a></li>
-          <li><a href="#approval">Approval</a></li>
-          <li><a href="#properties">Properties</a></li>
-          <li><a href="#beta">Beta</a></li>
-          <li><a href="#offer">Offer</a></li>
-          <li><a href="#faq">FAQ</a></li>
-        </ul>
+
+      <nav class="ch-nav" aria-label="Primary navigation">
+        <a href="/" class="nav-link">Home</a>
+        <a href="/product" class="nav-link">Product</a>
+        <a href="/pricing" class="nav-link">Pricing</a>
+        <a href="/about" class="nav-link">About</a>
+        <a href="/blog" class="nav-link">Blog</a>
       </nav>
-      <a href="https://ops.claimhive.app/login" class="hg-btn hg-btn--soft-gold hg-btn--sm"
-        data-cta-location="ads_start_free_header">
-        <span>Start free</span>
-        <span class="hg-btn__arrow" aria-hidden="true">&rarr;</span>
-      </a>
+
+      <div class="ch-header-actions">
+        <a href="https://ops.claimhive.app/login" class="ch-btn ch-btn-primary ch-btn-sm ch-header-cta-desktop" data-cta-location="header">Start free for 60 days</a>
+        <a href="https://ops.claimhive.app/login" class="ch-btn ch-btn-primary ch-btn-sm ch-header-cta-mobile" data-cta-location="header_mobile">Start free</a>
+        <button type="button" class="mobile-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="ch-mobile-drawer">
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+            <path d="M3 5h14M3 10h14M3 15h14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
     </div>
-    <div class="hg-progress" id="hgProgress" aria-hidden="true"></div>
+
+    <div id="ch-mobile-drawer" class="mobile-menu-drawer" aria-label="Mobile navigation">
+      <nav>
+        <a href="/">Home</a>
+        <a href="/product">Product</a>
+        <a href="/pricing">Pricing</a>
+        <a href="/start">Start</a>
+        <a href="/about">About</a>
+        <a href="/blog">Blog</a>
+        <a href="/security">Security</a>
+      </nav>
+      <div class="ch-drawer-actions">
+        <a href="https://ops.claimhive.app/login" class="ch-btn ch-btn-primary ch-btn-full" data-cta-location="mobile_drawer">Start free for 60 days</a>
+        <a href="/request?cohort=beta" class="ch-link-quiet" style="text-align:center;">Request beta access</a>
+      </div>
+    </div>
   </header>
 
   <main id="main">
-
-    <!-- ===================================================================
-         CHAPTER 1: MONUMENTAL BROOKLYN EDITORIAL HERO
-         =================================================================== -->
-    <section class="hg-hero" id="top" aria-labelledby="hero-title">
-      <div class="hg-wrap">
-        <div class="hg-hero__title-row">
-          <h1 id="hero-title" class="hg-h1">
-            <span class="hg-h1__line"><span>Double your production<span class="hg-dot">.</span></span></span>
-            <span class="hg-h1__line"><span class="hg-h1__muted">Not your hours<span
-                  class="hg-dot">.</span></span></span>
-          </h1>
-        </div>
-
-        <div class="hg-hero__meta-grid">
-          <div class="hg-hero__pitch">
-            <p class="hg-hero__lead">
-              <strong>Built for public adjusters. Not adapted for them.</strong> ClaimHive puts your whole job in one
-              login: private AI agents, one file per claim, a lead engine, and a client portal. Work twice as many
-              claims and keep more profit without adding a single hour to your week.
+    <section class="ch-hero">
+      <div class="ch-container">
+        <div class="ch-grid ch-grid-center">
+          <div class="col-6">
+            <span class="ch-eyebrow">Built for Public Adjusters</span>
+            <h1>Double your production. Not your hours.</h1>
+            <p class="ch-lead" style="margin-top:16px;">
+              Built for public adjusters. Not adapted for them. ClaimHive puts your whole job in one login: Claim CRM, Chip AI assistant, document templates, deadline tracking, and firm back office.
             </p>
-            <div>
-              <a href="#approval" class="hg-link">See the sample claim <span aria-hidden="true">&darr;</span></a>
+            <div class="ch-actions">
+              <a href="https://ops.claimhive.app/login" class="ch-btn ch-btn-primary" data-cta-location="start_hero">Start free for 60 days</a>
+              <a href="/request?cohort=beta" class="ch-link-quiet">Request beta access</a>
             </div>
-          </div>
-
-          <div class="hg-hero__cta-col">
-            <div class="hg-hero__terms">
-              <p class="hg-hero__free">Free for 60 days.</p>
-              <p class="hg-hero__rate">Then $60 per seat per month plus AI usage.</p>
-            </div>
-            <div class="hg-hero__actions">
-              <a href="https://ops.claimhive.app/login" class="hg-btn hg-btn--gold hg-btn--full"
-                data-cta-location="ads_start_free_hero">
-                <span>Start free</span>
-                <span class="hg-btn__arrow" aria-hidden="true">&rarr;</span>
-              </a>
-              <div class="hg-hero__terms hg-btn--full">
-                <p class="hg-hero__rate">Connect Gmail, confirm the claims ClaimHive proposes, and approve each drafted reply.</p>
-                <p class="hg-hero__rate">Your price stays locked as long as you stay subscribed. From June 1, 2027, new subscribers pay $80 per seat per month plus AI usage.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Real ClaimHive Product Stage (Full-frame uncut UI with subtle scroll perspective settle) -->
-        <div class="hg-stage-perspective">
-          <figure class="hg-stage hg-hero-stage" id="hgHeroStage">
-            <div class="hg-stage__bar">
-              <span class="hg-stage__url"><svg aria-hidden="true">
-                  <use href="#i-lock" />
-                </svg> ops.claimhive.app</span>
-              <span>Sample claim, test account</span>
-            </div>
-            <div class="hg-stage__media hg-stage__media--still">
-              <img class="hg-stage__poster" src="assets/start/claims-list-poster.webp"
-                alt="ClaimHive claims list with search bar, filters, and a table of sample claims and their statuses"
-                width="1280" height="676" fetchpriority="high" decoding="async">
-            </div>
-            <figcaption class="hg-sr">Screenshot of ClaimHive with sample data from a test account: the claims list,
-              with a search bar, filters and a table of sample claims and their statuses.</figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===================================================================
-         CHAPTER 2: THE 7-TOOL ANXIETY PILE -> ONE CLAIMHIVE FILE (Scroll-Driven)
-         =================================================================== -->
-    <section class="hg-pile-runway" id="one-file" aria-labelledby="shift-title">
-      <div class="hg-pile-sticky" id="hgPileRoot" data-phase="chaos">
-        <div class="hg-wrap hg-pile-grid">
-          <div class="hg-pile-copy">
-            <h2 id="shift-title" class="hg-h2 hg-pile-h2">
-              <span class="hg-pile-h2__a">Still duct-taping 6+ tools together?</span>
-              <span class="hg-pile-h2__b">ClaimHive replaces the pile<span class="hg-dot">.</span></span>
-            </h2>
-            <p class="hg-body">
-              A CRM that doesn't know what a proof of loss is. Email. Drive. A spreadsheet. A task app. A portal bolted
-              on the side. Or you paid tens of thousands to bend generic software into something that almost fits. Every
-              handoff is a place a claim can die. ClaimHive keeps each claim in a single file.
-            </p>
-
-            <!-- Scroll Scrub Progress Indicator (also clickable to jump cleanly between Chaos and Calm) -->
-            <div class="hg-pile-scrub" aria-label="Scroll progress from scattered tools to one ClaimHive file">
-              <div class="hg-pile-scrub__labels">
-                <button type="button" class="hg-pile-scrub__btn is-active" id="hgPileJumpChaos">7 scattered
-                  tools</button>
-                <button type="button" class="hg-pile-scrub__btn" id="hgPileJumpCalm">One ClaimHive file</button>
-              </div>
-              <div class="hg-pile-scrub__track" aria-hidden="true">
-                <span class="hg-pile-scrub__fill" id="hgPileFill"></span>
-              </div>
-              <p class="hg-pile-scrub__hint" id="hgPileHint">Scroll down to collapse the pile into one file &darr;</p>
-            </div>
-          </div>
-
-          <div class="hg-pile-stage" id="hgPileStage">
-            <!-- Top Live Stress -> Relief Banner -->
-            <div class="hg-pile-status" id="hgPileStatus">
-              <span class="hg-pile-status__chaos">
-                <span class="hg-pile-alert-dot" aria-hidden="true"></span>
-                7 open tools &middot; 87 unread &middot; 12 overdue &middot; Deadline at risk
-              </span>
-              <span class="hg-pile-status__calm">
-                <span class="hg-pile-calm-dot" aria-hidden="true"></span>
-                1 login &middot; 1 claim file &middot; Sample claim, test account
-              </span>
-            </div>
-
-            <div class="hg-pile-viewport">
-              <!-- LAYER 1: Overwhelming 7-tool overlapping chaos pile with recognizable app chrome & full-color icons -->
-              <div class="hg-chaos-layer" id="hgChaosLayer"
-                aria-label="Illustration of seven scattered tools colliding with sample data">
-
-                <!-- 1. Generic Sales CRM -->
-                <article class="hg-chaos-card hg-cc--1 hg-cc--crm" data-cx="120" data-cy="95" data-rot="-3.0">
-                  <div class="hg-cc__bar">
-                    <span class="hg-cc__app">
-                      <span class="hg-cc__ico hg-cc__ico--crm" aria-hidden="true">
-                        <svg viewBox="0 0 24 24">
-                          <circle cx="12" cy="12" r="4" fill="#FF7A59" />
-                          <circle cx="19" cy="6" r="2.2" fill="#FF7A59" />
-                          <circle cx="5" cy="18" r="2.2" fill="#FF7A59" />
-                          <path d="M14.8 9.5L17.4 7.3M9.2 14.5L6.6 16.7" stroke="#FF7A59" stroke-width="1.8" />
-                        </svg>
-                      </span>
-                      <span>Sales CRM</span>
-                    </span>
-                    <span class="hg-cc__pill hg-cc__pill--err">No POL field</span>
-                  </div>
-                  <p class="hg-cc__title">Contact #441 — Sample Policyholder</p>
-                  <div class="hg-cc__funnel" aria-hidden="true">
-                    <span>Lead</span><span>Qualified</span><span class="is-on">Closed Won</span>
-                  </div>
-                  <p class="hg-cc__meta">Built for sales deals—not proof of loss or state deadlines.</p>
-                </article>
-
-                <!-- 2. Gmail Inbox (Real full-color Gmail mark + unread row chrome) -->
-                <article class="hg-chaos-card hg-cc--2 hg-cc--gmail" data-cx="-135" data-cy="100" data-rot="2.5">
-                  <div class="hg-cc__bar">
-                    <span class="hg-cc__app">
-                      <img class="hg-cc__brand-img" src="assets/start/icons/gmail.svg" alt="" width="18" height="14">
-                      <span>Gmail · Inbox</span>
-                    </span>
-                    <span class="hg-cc__pill hg-cc__pill--err">87 unread</span>
-                  </div>
-                  <div class="hg-cc__mailrow">
-                    <div class="hg-cc__mailhead">
-                      <p class="hg-cc__title">RE: RE: RE: FW: Sample claim</p>
-                      <span class="hg-cc__time">11:42 PM</span>
-                    </div>
-                    <p class="hg-cc__meta">Sample Carrier adjuster — “Did you send the updated photos yet? Waiting since
-                      Tuesday.”</p>
-                  </div>
-                </article>
-
-                <!-- 3. Google Drive (Real full-color Drive mark + PDF file chip) -->
-                <article class="hg-chaos-card hg-cc--3 hg-cc--drive" data-cx="130" data-cy="5" data-rot="2.0">
-                  <div class="hg-cc__bar">
-                    <span class="hg-cc__app">
-                      <img class="hg-cc__brand-img" src="assets/start/icons/google-drive.svg" alt="" width="17"
-                        height="16">
-                      <span>My Drive › Claims_2026</span>
-                    </span>
-                    <span class="hg-cc__pill hg-cc__pill--warn">4 duplicates</span>
-                  </div>
-                  <div class="hg-cc__filechip">
-                    <span class="hg-cc__pdf">PDF</span>
-                    <span class="hg-cc__title">policy_scan_FINAL_v2.pdf</span>
-                  </div>
-                  <p class="hg-cc__meta">Old_Uploads / estimate_copy (3).xlsx — which version went out?</p>
-                </article>
-
-                <!-- 4. Spreadsheet (Classic emerald green Sheets/Excel header + fx bar + #REF!) -->
-                <article class="hg-chaos-card hg-cc--4 hg-cc--sheetcard" data-cx="-20" data-cy="-15" data-rot="-2.1">
-                  <div class="hg-cc__bar hg-cc__bar--green">
-                    <span class="hg-cc__app">
-                      <span class="hg-cc__ico hg-cc__ico--sheet" aria-hidden="true">
-                        <svg viewBox="0 0 20 20">
-                          <rect x="2" y="2" width="16" height="16" rx="2" fill="#FFFFFF" />
-                          <path d="M2 7h16M2 12h16M8 7v11" stroke="#188038" stroke-width="1.5" />
-                        </svg>
-                      </span>
-                      <span>Tracker_v9.xlsx</span>
-                    </span>
-                    <span class="hg-cc__pill hg-cc__pill--err hg-mono">#REF!</span>
-                  </div>
-                  <div class="hg-cc__fx"><i>fx</i><span>=SUM(B14:D14)</span></div>
-                  <div class="hg-cc__sheet">
-                    <span>B14</span><b>schedule reinspect?</b>
-                    <span>C14</span><b class="is-err">#REF!</b>
-                    <span>D14</span><b>check mailed???</b>
-                  </div>
-                </article>
-
-                <!-- 5. Task App (Real full-color task dots mark + red overdue badges) -->
-                <article class="hg-chaos-card hg-cc--5 hg-cc--tasks" data-cx="-125" data-cy="-35" data-rot="-3.2">
-                  <div class="hg-cc__bar">
-                    <span class="hg-cc__app">
-                      <img class="hg-cc__brand-img" src="assets/start/icons/asana.svg" alt="" width="17" height="16">
-                      <span>Task List</span>
-                    </span>
-                    <span class="hg-cc__pill hg-cc__pill--err">12 overdue</span>
-                  </div>
-                  <div class="hg-cc__taskrow">
-                    <span class="hg-cc__chk" aria-hidden="true"></span>
-                    <span class="hg-cc__title">Follow up on <span class="hg-mono">SAMPLE-0001</span></span>
-                    <span class="hg-cc__late">4d late</span>
-                  </div>
-                  <div class="hg-cc__taskrow">
-                    <span class="hg-cc__chk" aria-hidden="true"></span>
-                    <span class="hg-cc__meta">Confirm state proof of loss date</span>
-                    <span class="hg-cc__late">Today</span>
-                  </div>
-                </article>
-
-                <!-- 6. Bolted-On Client Portal -->
-                <article class="hg-chaos-card hg-cc--6 hg-cc--portal" data-cx="115" data-cy="-105" data-rot="2.6">
-                  <div class="hg-cc__bar hg-cc__bar--portal">
-                    <span class="hg-cc__app">
-                      <span class="hg-cc__ico hg-cc__ico--portal" aria-hidden="true">
-                        <svg viewBox="0 0 20 20">
-                          <circle cx="10" cy="10" r="8" fill="#4F46E5" />
-                          <path d="M5 10h10M10 3a11 11 0 0 1 0 14M10 3a11 11 0 0 0 0 14" fill="none" stroke="#FFFFFF"
-                            stroke-width="1.3" />
-                        </svg>
-                      </span>
-                      <span>Client Portal Add-On</span>
-                    </span>
-                    <span class="hg-cc__pill hg-cc__pill--warn">Not synced</span>
-                  </div>
-                  <p class="hg-cc__title">3 missed calls from policyholder</p>
-                  <p class="hg-cc__meta">“Portal hasn't updated in 2 weeks. Did the carrier reply?”</p>
-                </article>
-
-                <!-- 7. Yellow Desk Sticky Note (Authentic top adhesive strip) -->
-                <article class="hg-chaos-card hg-cc--7" data-cx="0" data-cy="-90" data-rot="-4.2">
-                  <div class="hg-cc__stickybar">
-                    <span>Desk sticky note</span>
-                    <span class="hg-cc__pill hg-cc__pill--note">Urgent</span>
-                  </div>
-                  <div class="hg-cc__stickybody">
-                    <p class="hg-cc__title">CALL POLICYHOLDER BACK!! POL DUE FRIDAY??</p>
-                    <p class="hg-cc__meta">Which app did I put the carrier adjuster's phone number in?</p>
-                  </div>
-                </article>
-
-              </div>
-
-              <!-- LAYER 2: Calm, Single ClaimHive File (Real full-frame Claim Overview recording) -->
-              <div class="hg-calm-layer" id="hgCalmLayer">
-                <img class="hg-stage__poster" src="assets/start/claim-overview-poster.webp"
-                  alt="ClaimHive single claim file showing status, deadlines, activity feed and files" width="1280"
-                  height="676" loading="lazy" decoding="async">
-                <video class="hg-stage__vid" muted playsinline loop preload="none"
-                  poster="assets/start/claim-overview-poster.webp" width="1280" height="676" aria-hidden="true"
-                  tabindex="-1">
-                  <source data-src="assets/start/claim-overview.webm" type="video/webm">
-                  <source data-src="assets/start/claim-overview.mp4" type="video/mp4">
-                </video>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===================================================================
-         CHAPTER 3: SCROLL-CHOREOGRAPHED GMAIL -> CLAIMHIVE -> APPROVAL GATE
-         =================================================================== -->
-    <section class="hg-gate-runway" id="approval" aria-labelledby="act1-title">
-      <div class="hg-gate-sticky" id="hgGateRoot" data-step="1">
-        <div class="hg-wrap">
-          <div class="hg-approval-head hg-approval-head--tight">
-            <h2 id="act1-title" class="hg-h2">
-              Replies drafted <span class="hg-h2__muted">while you work the next file<span
-                  class="hg-dot">.</span></span>
-            </h2>
-            <p class="hg-body">
-              ClaimHive reads the claim emails in your connected Gmail and writes a draft reply for each one. You read
-              the draft, and it goes out only when you approve it.
+            <p class="ch-small ch-muted" style="margin-top:14px;">
+              Free for 60 days, then $60 per seat per month plus AI usage. Your price stays locked as long as you stay subscribed. From June 1, 2027, new subscribers pay $80 per seat per month plus AI usage.
             </p>
           </div>
 
-          <!-- Interactive 4-Step Process Rail (advances automatically on scroll; clickable to jump) -->
-          <div class="hg-gate-rail" role="tablist" aria-label="How ClaimHive drafts carrier replies">
-            <button type="button" class="hg-gate-rail__step is-active" data-gate-jump="0.06">
-              <span class="hg-gate-rail__num">Step 1</span>
-              <b>Carrier email</b>
-              <span>Lands in connected Gmail</span>
-            </button>
-            <button type="button" class="hg-gate-rail__step" data-gate-jump="0.42">
-              <span class="hg-gate-rail__num">Step 2</span>
-              <b>ClaimHive reads &amp; drafts</b>
-              <span>Matches claim &amp; writes reply</span>
-            </button>
-            <button type="button" class="hg-gate-rail__step" data-gate-jump="0.82">
-              <span class="hg-gate-rail__num">Step 3</span>
-              <b>Held for your approval</b>
-              <span>Never sent automatically</span>
-            </button>
-            <button type="button" class="hg-gate-rail__step" data-gate-jump="approve" id="hgGateStep4">
-              <span class="hg-gate-rail__num">Step 4</span>
-              <b>Approve &amp; log</b>
-              <span id="hgStep4Sub">Click &ldquo;Approve reply&rdquo; below</span>
-            </button>
-            <div class="hg-gate-rail__bar" aria-hidden="true"><span id="hgGateBarFill"></span></div>
-          </div>
-
-          <!-- Two-Pane Connected Workbench: Gmail (Left) -> Conduit -> ClaimHive Approval Gate (Right) -->
-          <div class="hg-workbench hg-workbench--live" id="hgWorkbench" role="region"
-            aria-label="Scroll-driven Gmail to ClaimHive approval workflow">
-            <div class="hg-wb-pipeline">
-
-              <!-- LEFT PANE: Authentic Connected Gmail Inbox -->
-              <div class="hg-wb-gmail">
-                <div class="hg-wb-chrome hg-wb-chrome--gmail">
-                  <span class="hg-wb-chrome__brand">
-                    <img src="assets/start/icons/gmail.svg" alt="" width="18" height="14">
-                    <b>Connected Gmail</b>
-                  </span>
-                  <span class="hg-wb-chrome__badge hg-wb-chrome__badge--sync">Synced &middot; Live</span>
+          <div class="col-6">
+            <div class="ch-sample-frame ch-hero-visual">
+              <div class="ch-frame-bar">
+                <span class="ch-frame-url">ops.claimhive.app/claims</span>
+                <span class="ch-badge">Sample claim, test account</span>
+              </div>
+              <div class="ch-frame-media">
+                <img src="assets/start/claim-overview-poster.webp" alt="ClaimHive sample claim overview in one login" width="1280" height="720">
+              </div>
+              <div class="ch-frame-meta">
+                <div class="ch-meta-item">
+                  <div class="ch-meta-label">Setup</div>
+                  <div class="ch-meta-value">Connect Gmail &amp; confirm proposed claims</div>
                 </div>
-
-                <!-- Background inbox noise rows (shows ClaimHive ignores non-claim email) -->
-                <div class="hg-gm-row hg-gm-row--dim" aria-hidden="true">
-                  <span class="hg-gm-from">Office Supply Co.</span>
-                  <span class="hg-gm-subj">Your monthly invoice receipt</span>
-                  <span class="hg-gm-tag">Ignored</span>
+                <div class="ch-meta-item">
+                  <div class="ch-meta-label">Replies</div>
+                  <div class="ch-meta-value">Drafted for you, sent only on your approval</div>
                 </div>
-
-                <!-- Active Incoming Claim Email -->
-                <div class="hg-gm-active" id="hgGmActive">
-                  <div class="hg-gm-active__top">
-                    <span class="hg-wb-av" aria-hidden="true">SC</span>
-                    <div class="hg-gm-active__who">
-                      <b>Sample Carrier adjuster</b>
-                      <span>Re: Sample claim, reinspection</span>
-                    </div>
-                    <span class="hg-gm-active__pill" id="hgGmPill">New in Gmail</span>
-                  </div>
-                  <p class="hg-gm-active__body">
-                    Hello, we would like to reinspect the property. Please send two times next week that work for the
-                    policyholder.
-                  </p>
-
-                  <!-- Live Extraction Signals (light up during Step 2 as ClaimHive reads Gmail) -->
-                  <div class="hg-gm-extract" id="hgGmExtract">
-                    <span class="hg-gm-chip" data-chip="1">Claim matched: <span
-                        class="hg-mono">SAMPLE-0001</span></span>
-                    <span class="hg-gm-chip" data-chip="2">Detected: Reinspection request</span>
-                    <span class="hg-gm-chip" data-chip="3">File checked: Photo set ready</span>
-                  </div>
-                </div>
-
-                <div class="hg-gm-row hg-gm-row--dim" aria-hidden="true">
-                  <span class="hg-gm-from">Calendar</span>
-                  <span class="hg-gm-subj">Reminder: Friday team check-in</span>
-                  <span class="hg-gm-tag">Ignored</span>
+                <div class="ch-meta-item">
+                  <div class="ch-meta-label">Privacy</div>
+                  <div class="ch-meta-value">No public AI model training</div>
                 </div>
               </div>
-
-              <!-- CENTER BRIDGE: Visual signal transfer from Gmail into ClaimHive -->
-              <div class="hg-wb-bridge" aria-hidden="true">
-                <span class="hg-wb-bridge__line"><i id="hgBridgeFill"></i></span>
-                <span class="hg-wb-bridge__node" id="hgBridgeNode">
-                  <img src="assets/claim-hive-icon.svg" alt="" width="20" height="18">
-                </span>
-                <span class="hg-wb-bridge__label" id="hgBridgeLabel">Synced</span>
-              </div>
-
-              <!-- RIGHT PANE: ClaimHive Draft + Physical Approval Gate -->
-              <div class="hg-wb-hive">
-                <div class="hg-wb-chrome">
-                  <span class="hg-wb-chrome__brand">
-                    <img src="assets/claim-hive-icon.svg" alt="" width="18" height="16">
-                    <b>ClaimHive &middot; <span class="hg-mono">SAMPLE-0001</span></b>
-                  </span>
-                  <span class="hg-wb-chrome__badge" id="hgDraftState">Waiting for Gmail</span>
-                </div>
-
-                <div class="hg-wb-draft-stage">
-                  <div class="hg-wb-draft-box hg-wb-draft-box--staged" id="hgDraftBox">
-                    <span class="hg-draft-line" data-dline="1">Thanks for the note. Sample Policyholder can meet you
-                      Tuesday or Thursday morning next week.</span>
-                    <span class="hg-draft-line" data-dline="2">Tell me which works and I will be on site.</span>
-                    <span class="hg-draft-line" data-dline="3">The updated photo set is on the claim file.</span>
-                  </div>
-                </div>
-
-                <!-- Approval Gate Action Bar -->
-                <div class="hg-wb-actionbar hg-wb-actionbar--gate" id="hgGateBar">
-                  <div class="hg-wb-gatecopy">
-                    <span class="hg-wb-gatekicker" id="hgGateKicker">Approval gate</span>
-                    <p class="hg-wb-hint" id="hgGateHint"><strong>Scroll down</strong> to watch ClaimHive read this
-                      Gmail thread and draft the reply.</p>
-                  </div>
-                  <div class="hg-wb-btns">
-                    <button type="button" class="hg-wb-reset" id="hgResetBtn">Reset</button>
-                    <button type="button" class="hg-btn hg-btn--gold hg-wb-approve" id="hgApproveBtn">
-                      <span>Approve reply</span>
-                      <span class="hg-btn__arrow" aria-hidden="true">&rarr;</span>
-                    </button>
-                  </div>
-                </div>
-              </div>
-
-            </div>
-
-            <!-- Bottom Live Claim Timeline Strip -->
-            <div class="hg-wb-timeline">
-              <span class="hg-wb-log-status">
-                <span class="hg-wb-log-dot" aria-hidden="true"></span>
-                <span id="hgTimelineLog">Carrier email arrived in your connected Gmail.</span>
-              </span>
-              <span>Sample workflow with sample values. Illustration made for this page.</span>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ===================================================================
-         CHAPTER 4: SEAMLESS ISOMETRIC ARCHITECTURAL EXHIBIT (Signature Moment)
-         Full-bleed color-matched studio grounds across all 4 property types
-         paired with ClaimHive's exact core capabilities
-         =================================================================== -->
-    <section class="hg-exhibit hg-exhibit--pinned" id="properties" style="--ex-bg:#BBD7C2"
-      aria-label="Every property type and ClaimHive capability">
-      <div class="hg-exhibit__sticky">
+    <section class="ch-section ch-section-alt" id="one-file" data-tabs="before-after">
+      <div class="ch-container">
+        <div class="ch-grid">
+          <div class="col-8">
+            <span class="ch-eyebrow">One file per claim</span>
+            <h2>Still duct-taping 6+ tools together? ClaimHive replaces the pile.</h2>
+            <p style="margin-top:10px;">Switch between how most firms juggle a claim today and how ClaimHive holds it in one record.</p>
+          </div>
+        </div>
 
-        <!-- Architectural Property Selector Tabs -->
-        <div class="hg-exhibit__topbar">
-          <div class="hg-wrap">
-            <div class="hg-exhibit__tabs" role="tablist" aria-label="Property types handled by public adjusters">
-              <button type="button" class="hg-exhibit__tab is-active" role="tab" aria-selected="true" data-bg="#BBD7C2"
-                data-label="Residential Homes">
-                <span class="hg-exhibit__tab-num">Residential</span>
-                <span class="hg-exhibit__tab-name">Residential Homes</span>
-              </button>
-              <button type="button" class="hg-exhibit__tab" role="tab" aria-selected="false" data-bg="#CECCCB"
-                data-label="Apartment Complexes">
-                <span class="hg-exhibit__tab-num">Multi-family</span>
-                <span class="hg-exhibit__tab-name">Apartment Complexes</span>
-              </button>
-              <button type="button" class="hg-exhibit__tab" role="tab" aria-selected="false" data-bg="#BAC9D0"
-                data-label="Commercial High-Rises">
-                <span class="hg-exhibit__tab-num">Commercial</span>
-                <span class="hg-exhibit__tab-name">Commercial High-Rises</span>
-              </button>
-              <button type="button" class="hg-exhibit__tab" role="tab" aria-selected="false" data-bg="#C6C3B6"
-                data-label="Industrial Warehouses">
-                <span class="hg-exhibit__tab-num">Industrial</span>
-                <span class="hg-exhibit__tab-name">Industrial Warehouses</span>
-              </button>
+        <div class="ch-tab-list" role="tablist" aria-label="Before and after ClaimHive" style="margin-top:24px;">
+          <button type="button" class="ch-tab-btn is-active" role="tab" aria-selected="true" data-ba-btn="before">Before: 6 scattered tools</button>
+          <button type="button" class="ch-tab-btn" role="tab" aria-selected="false" data-ba-btn="after">After: 1 ClaimHive file</button>
+        </div>
+
+        <div class="ch-tab-panel is-active" role="tabpanel" data-ba-panel="before">
+          <div class="ch-card">
+            <div class="ch-tool-grid">
+              <div class="ch-tool-chip"><img src="assets/start/icons/gmail.svg" alt="" width="22" height="22"><span>Gmail inbox threads</span></div>
+              <div class="ch-tool-chip"><img src="assets/start/icons/google-drive.svg" alt="" width="22" height="22"><span>Google Drive folders</span></div>
+              <div class="ch-tool-chip"><img src="assets/start/icons/asana.svg" alt="" width="22" height="22"><span>Task boards</span></div>
+              <div class="ch-tool-chip"><span>Spreadsheets &amp; logs</span></div>
+              <div class="ch-tool-chip"><span>Calendar reminders</span></div>
+              <div class="ch-tool-chip"><span>Separate notes &amp; texts</span></div>
             </div>
+            <p class="ch-small ch-muted" style="margin-top:18px;">
+              Every time a carrier replies or a policyholder calls, your adjuster hunts across six tabs to reconstruct what happened.
+            </p>
           </div>
         </div>
 
-        <!-- Seamless Full-Bleed Architectural Canvas -->
-        <div class="hg-exhibit__canvas">
-          <!-- Full-bleed isometric building renders (mirrored where needed so all 4 anchor harmoniously lower-right) -->
-          <div class="hg-exhibit__visual-layer" aria-hidden="true">
-            <div class="hg-iso-frame is-active">
-              <div class="hg-iso-img-wrap">
-                <img class="hg-iso-img hg-iso-img--flip" src="assets/start/arch-modern-villas.jpg" alt="" width="1024"
-                  height="722" decoding="async">
-              </div>
-              <div class="hg-cad-callout">
-                <span class="hg-cad-callout__node"></span>
-                <span class="hg-cad-callout__line"></span>
-                <span>Residential &middot; One File Per Claim</span>
-              </div>
-            </div>
-
-            <div class="hg-iso-frame">
-              <div class="hg-iso-img-wrap">
-                <img class="hg-iso-img hg-iso-img--flip" src="assets/start/arch-apartment-midrise.jpg" alt=""
-                  width="1024" height="722" loading="lazy" decoding="async">
-              </div>
-              <div class="hg-cad-callout">
-                <span class="hg-cad-callout__node"></span>
-                <span class="hg-cad-callout__line"></span>
-                <span>Multi-family &middot; Xactimate Comparison</span>
-              </div>
-            </div>
-
-            <div class="hg-iso-frame">
-              <div class="hg-iso-img-wrap">
-                <img class="hg-iso-img hg-iso-img--highrise" src="assets/start/arch-commercial-highrise.jpg" alt="" width="1200" height="896"
-                  loading="lazy" decoding="async">
-              </div>
-              <div class="hg-cad-callout">
-                <span class="hg-cad-callout__node"></span>
-                <span class="hg-cad-callout__line"></span>
-                <span>Commercial &middot; One-Click Export &amp; Checks</span>
-              </div>
-            </div>
-
-            <div class="hg-iso-frame">
-              <div class="hg-iso-img-wrap">
-                <img class="hg-iso-img hg-iso-img--warehouse" src="assets/start/arch-industrial-warehouse.jpg" alt="" width="1200"
-                  height="896" loading="lazy" decoding="async">
-              </div>
-              <div class="hg-cad-callout">
-                <span class="hg-cad-callout__node"></span>
-                <span class="hg-cad-callout__line"></span>
-                <span>Industrial &middot; Built-In Lead Engine</span>
-              </div>
-            </div>
-          </div>
-
-          <div class="hg-exhibit__scrim" aria-hidden="true"></div>
-
-          <!-- Left Editorial Column (Plain-English, Benefit-First ClaimHive Copy) -->
-          <div class="hg-wrap hg-exhibit__stage">
-            <div class="hg-exhibit__copy-col">
-              <!-- Slide 1: Residential + Deadlines & Single File -->
-              <article class="hg-exhibit__slide-copy is-active">
-                <span class="hg-exhibit__scope-code">Residential Claims &middot; One File Per Claim</span>
-                <h2 class="hg-exhibit__h2">A CRM tracks contacts. ClaimHive runs claims<span class="hg-dot">.</span>
-                </h2>
-                <p class="hg-exhibit__text">
-                  Every claim keeps its carrier emails, documents, tasks, and deadlines including proof of
-                  loss in one place. You double-check the dates for your state, and your next step is always right
-                  in front of you.
-                </p>
-                <p class="hg-exhibit__text">
-                  Drop in files and AI organizes them for you. Connect Gmail to pull in contacts automatically, share
-                  leads with trusted contractors, and let firm owners track commissions from one dashboard.
-                </p>
-                <p class="hg-exhibit__punch">Never let a claim slip through the cracks.</p>
-              </article>
-
-              <!-- Slide 2: Apartments + Line-by-Line Xactimate & Strategy -->
-              <article class="hg-exhibit__slide-copy">
-                <span class="hg-exhibit__scope-code">Apartment Complexes &middot; Estimate Comparison</span>
-                <h2 class="hg-exhibit__h2">Line by line. The carrier can't hide the difference<span
-                    class="hg-dot">.</span></h2>
-                <p class="hg-exhibit__text">
-                  Put your Xactimate estimate next to the carrier's and compare them in three clicks. Every missing
-                  item,
-                  cut quantity, and lower price shows up right away.
-                </p>
-                <p class="hg-exhibit__text">
-                  ClaimHive reads the full claim file and carrier emails to spot how the insurer is likely to push back
-                  next so your answer is ready before their email even lands.
-                </p>
-                <p class="hg-exhibit__punch">The differences were always there. Now you see them in seconds.</p>
-              </article>
-
-              <!-- Slide 3: Commercial High-Rise + Attorney Exports & Back Office -->
-              <article class="hg-exhibit__slide-copy">
-                <span class="hg-exhibit__scope-code">Commercial High-Rises &middot; Attorney Exports &amp; Checks</span>
-                <h2 class="hg-exhibit__h2">Attorney needs the file? Export it<span class="hg-dot">.</span></h2>
-                <p class="hg-exhibit__text">
-                  When an attorney or subpoena asks for a claim file, export the whole thing in one step. Every
-                  document, email, and timeline event already in order. No more late nights digging through folders.
-                </p>
-                <p class="hg-exhibit__text">
-                  Firm owners also get a built-in back office to track carrier checks, adjuster commissions, and firm
-                  numbers across every residential and commercial claim.
-                </p>
-                <p class="hg-exhibit__punch">Same platform. Same login. Built in the field and tested on real claims.
-                </p>
-              </article>
-
-              <!-- Slide 4: Industrial Warehouse + Lead Engine -->
-              <article class="hg-exhibit__slide-copy">
-                <span class="hg-exhibit__scope-code">Industrial Warehouses &middot; Your Own Lead Engine</span>
-                <h2 class="hg-exhibit__h2">Stop waiting on contractors to feed you claims<span class="hg-dot">.</span>
-                </h2>
-                <p class="hg-exhibit__text">
-                  If someone else controls your referrals, they control your income. Add ClaimHive's lead form to your
-                  own website and get leads for under $1.50 each. AI checked and dropped straight into your pipeline.
-                </p>
-                <p class="hg-exhibit__text">
-                  Then you can pass jobs back to your contractor partners, so you're the one bringing value to the table
-                  instead of waiting by the phone.
-                </p>
-                <p class="hg-exhibit__punch">Own your leads. Own your business.</p>
-              </article>
-            </div>
-          </div>
-        </div>
-
-        <!-- Bottom Architectural Control Bar -->
-        <div class="hg-exhibit__foot">
-          <div class="hg-wrap hg-exhibit__foot-inner">
-            <span id="hgExhibitCounter">1 of 4 &middot; Residential Homes</span>
-            <div class="hg-exhibit__controls">
-              <button type="button" class="hg-exhibit__stepbtn" id="hgExhibitPrev"
-                aria-label="Previous property type">&larr; Prev</button>
-              <button type="button" class="hg-exhibit__stepbtn" id="hgExhibitNext" aria-label="Next property type">Next
-                &rarr;</button>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ===================================================================
-         CHAPTER 5: REAL DEADLINES FOOTAGE + ONBOARDING, INTEGRATIONS, COMMUNITY
-         =================================================================== -->
-    <section class="hg-sec hg-sec--white" id="deadlines"
-      aria-labelledby="deadline-title">
-      <div class="hg-wrap">
-        <div class="hg-approval-head">
-          <h2 id="deadline-title" class="hg-h2">
-            Never miss what's due <span class="hg-h2__muted">on a claim<span class="hg-dot">.</span></span>
-          </h2>
-          <p class="hg-body">
-            Every claim shows its timeline, tasks, and key deadlines, like proof of loss, in one clear view.
-            You double-check the dates for your state, so you always know what needs to happen next.
-          </p>
-        </div>
-
-        <figure class="hg-stage hg-wide-deadline">
-          <div class="hg-stage__bar">
-            <span class="hg-stage__url"><svg aria-hidden="true">
-                <use href="#i-lock" />
-              </svg> ops.claimhive.app</span>
-            <span>Proof of loss deadline row &middot; Sample claim, test account</span>
-          </div>
-          <div class="hg-stage__media hg-stage__media--wide">
-            <img class="hg-stage__poster" src="assets/start/deadline-poster.webp"
-              alt="ClaimHive proof of loss deadline tracking row on a sample claim" width="1152" height="392"
-              decoding="async">
-            <video class="hg-stage__vid" muted playsinline loop preload="none"
-              poster="assets/start/deadline-poster.webp" width="1152" height="392" aria-hidden="true" tabindex="-1">
-              <source data-src="assets/start/deadline.webm" type="video/webm">
-              <source data-src="assets/start/deadline.mp4" type="video/mp4">
-            </video>
-          </div>
-        </figure>
-
-        <!-- Three Hairline Editorial Columns -->
-        <div class="hg-editorial-tri">
-          <div class="hg-editorial-tri__cell">
-            <h3 class="hg-h3">Set up today. Run claims today<span class="hg-dot">.</span></h3>
-            <p class="hg-body">Step-by-step setup gets your firm, team, and Gmail connected in minutes. Drop in your
-              contacts and files, review the active claims ClaimHive pulls together, then hit approve. No consultants.
-              No
-              six-week rollout. You're running real claims on day one.</p>
-          </div>
-          <div class="hg-editorial-tri__cell">
-            <h3 class="hg-h3">Built-in reports, on the way<span class="hg-dot">.</span></h3>
-            <p class="hg-body">Roof measurements, weather reports, and more are coming straight to ClaimHive. Instead of
-              hunting across outside sites and re-uploading PDFs, the reports you need will drop right into the claim
-              file.</p>
-          </div>
-          <div class="hg-editorial-tri__cell">
-            <h3 class="hg-h3">Run your own shop. Never run it alone<span class="hg-dot">.</span></h3>
-            <p class="hg-body">Join a growing community of working public adjusters inside ClaimHive. Talk through tough
-              claims in weekly calls, stay sharp with a monthly industry newsletter, and get backup on the hard files.
-              You run your own show with a whole hive behind you.</p>
-          </div>
-        </div>
-
-        <!-- The Short Answer (plain-English summary for skimmers) -->
-        <div class="hg-short-band">
-          <h2 class="hg-h2">The short answer<span class="hg-dot">.</span></h2>
-          <p class="hg-body-xl">
-            ClaimHive is one simple workspace built with working public adjusters. It reads claim emails in your Gmail
-            and writes draft replies that only send when you click approve. Every claim keeps its files, tasks,
-            timeline, and state deadlines in one place so nothing slips. You also get a lead form for your website and
-            an owner dashboard to track carrier checks and commissions, with full AI claim teams coming soon.
-          </p>
-        </div>
-      </div>
-    </section>
-
-    <!-- ===================================================================
-         CHAPTER 6: WHAT YOU GET IN THE BETA (Hairline Matrix)
-         =================================================================== -->
-    <section class="hg-sec" id="beta" aria-labelledby="beta-title">
-      <div class="hg-wrap">
-        <h2 id="beta-title" class="hg-h2">What you get in the beta<span class="hg-dot">.</span></h2>
-
-        <ul class="hg-matrix">
-          <li class="hg-matrix__item">
-            <div class="hg-matrix__top"><svg class="hg-matrix__icon" aria-hidden="true">
-                <use href="#i-chat" />
-              </svg></div>
-            <p class="hg-matrix__name">Chip, your claim assistant</p>
-            <p class="hg-matrix__desc">Ask Chip anything about a claim. He suggests next steps and updates, and nothing
-              changes until you approve it.</p>
-          </li>
-          <li class="hg-matrix__item">
-            <div class="hg-matrix__top"><svg class="hg-matrix__icon" aria-hidden="true">
-                <use href="#i-mail" />
-              </svg></div>
-            <p class="hg-matrix__name">Drafted replies</p>
-            <p class="hg-matrix__desc">ClaimHive reads incoming claim emails in your Gmail and writes a reply for you.
-              Nothing sends until you click approve.</p>
-          </li>
-          <li class="hg-matrix__item">
-            <div class="hg-matrix__top"><svg class="hg-matrix__icon" aria-hidden="true">
-                <use href="#i-inbox" />
-              </svg></div>
-            <p class="hg-matrix__name">Claims from your inbox</p>
-            <p class="hg-matrix__desc">Connect Gmail and ClaimHive finds active claims in your inbox for you. Review
-              the list and click to add them.</p>
-          </li>
-          <li class="hg-matrix__item">
-            <div class="hg-matrix__top"><svg class="hg-matrix__icon" aria-hidden="true">
-                <use href="#i-folder" />
-              </svg></div>
-            <p class="hg-matrix__name">One file per claim</p>
-            <p class="hg-matrix__desc">Every file, task, deadline, and update lives in one claim folder. Your claims
-              list shows where every job stands at a glance.</p>
-          </li>
-          <li class="hg-matrix__item">
-            <div class="hg-matrix__top"><svg class="hg-matrix__icon" aria-hidden="true">
-                <use href="#i-calendar" />
-              </svg></div>
-            <p class="hg-matrix__name">State deadlines</p>
-            <p class="hg-matrix__desc">Key deadlines, including proof of loss, sit right on the claim so nothing sneaks
-              up on you. Just double-check the dates for your state.</p>
-          </li>
-          <li class="hg-matrix__item">
-            <div class="hg-matrix__top"><svg class="hg-matrix__icon" aria-hidden="true">
-                <use href="#i-person-plus" />
-              </svg></div>
-            <p class="hg-matrix__name">Leads</p>
-            <p class="hg-matrix__desc">Put a lead form right on your own website. AI reviews new inquiries as they come
-              in and drops them straight into your leads list.</p>
-          </li>
-          <li class="hg-matrix__item">
-            <div class="hg-matrix__top"><svg class="hg-matrix__icon" aria-hidden="true">
-                <use href="#i-doc" />
-              </svg></div>
-            <p class="hg-matrix__name">Templates</p>
-            <p class="hg-matrix__desc">Stop rewriting the same letters from scratch. Upload your own templates and
-              generate claim documents in seconds.</p>
-          </li>
-          <li class="hg-matrix__item">
-            <div class="hg-matrix__top"><svg class="hg-matrix__icon" aria-hidden="true">
-                <use href="#i-chart" />
-              </svg></div>
-            <p class="hg-matrix__name">Firm back office</p>
-            <p class="hg-matrix__desc">Built-in owner dashboard to track carrier checks, adjuster commissions, and firm
-              revenue in one place.</p>
-          </li>
-          <li class="hg-matrix__item">
-            <div class="hg-matrix__top"><svg class="hg-matrix__icon" aria-hidden="true">
-                <use href="#i-lock" />
-              </svg></div>
-            <p class="hg-matrix__name">Secure sign-in</p>
-            <p class="hg-matrix__desc">Log in fast with Google. Extra two-step verification protects owner and admin
-              accounts so client files stay locked down.</p>
-          </li>
-        </ul>
-
-        <h3 class="hg-soon-head">Coming soon</h3>
-        <ul class="hg-matrix hg-matrix--4">
-          <li class="hg-matrix__item">
-            <div class="hg-matrix__top"><svg class="hg-matrix__icon" aria-hidden="true">
-                <use href="#i-storm" />
-              </svg></div>
-            <p class="hg-matrix__name">Storm search</p>
-            <p class="hg-matrix__desc">Search past storms by area and date to spot where severe weather hit and verify
-              claim dates fast.</p>
-          </li>
-          <li class="hg-matrix__item">
-            <div class="hg-matrix__top"><svg class="hg-matrix__icon" aria-hidden="true">
-                <use href="#i-roof" />
-              </svg></div>
-            <p class="hg-matrix__name">Roof measurements</p>
-            <p class="hg-matrix__desc">Pull roof measurements straight onto the claim file instead of chasing reports
-              across other sites.</p>
-          </li>
-          <li class="hg-matrix__item">
-            <div class="hg-matrix__top"><svg class="hg-matrix__icon" aria-hidden="true">
-                <use href="#i-camera" />
-              </svg></div>
-            <p class="hg-matrix__name">AI-assisted inspections</p>
-            <p class="hg-matrix__desc">Snap inspection photos and notes on site, and have them organized onto the right
-              claim automatically.</p>
-          </li>
-          <li class="hg-matrix__item">
-            <div class="hg-matrix__top"><svg class="hg-matrix__icon" aria-hidden="true">
-                <use href="#i-weather" />
-              </svg></div>
-            <p class="hg-matrix__name">Historical weather</p>
-            <p class="hg-matrix__desc">Pull past weather reports for the exact property and date of loss right onto the
-              claim file.</p>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- REAL INTERACTIVE PARALLEL CLAIM TEAM BOARD (#chs — exact IDs for js/claim-run.js) -->
-    <section class="chs" id="chs" data-variant="start" data-surface="dark"
-      aria-labelledby="preview-title">
-      <div class="chs-wrap">
-        <div class="chs-head">
-          <div>
-            <div class="chs-top"><span class="chs-eyebrow">For public adjusting firms · Coming soon</span></div>
-            <h2 id="preview-title" class="chs-h1">Your whole claim team, working at once.<em>Nothing leaves without your
-                yes.</em></h2>
-            <p class="chs-sub">One claim comes in. Specialist agents read the policy, screen for red flags, draft the
-              paperwork and build the proof of loss, in parallel. Then it lands on your desk, ready to approve.</p>
-          </div>
-          <div class="chs-foot">
-            <button type="button" class="chs-btn out" id="chxReplay">Replay</button>
-          </div>
-        </div>
-        <div class="chs-main">
-          <div class="chs-board">
-            <div class="chs-prog"><b id="chsProg"></b></div>
-            <div class="chs-stagebox" id="chsBox">
-              <div class="chs-stage" id="chsStage"><svg class="chs-svg" id="chsSvg" viewBox="0 0 1000 620"></svg></div>
-            </div>
-            <div class="chs-pay" id="chsPay">
-              <div class="chs-pc">
-                <div class="chs-ring">✓</div>
-                <div class="chs-pt" id="chsPt">Claim package ready.<em>Approved by the PA.</em></div>
-                <div class="chs-ps" id="chsPs">Built by the agents. Nothing went to the carrier until a person said yes.
-                </div>
-                <div class="chs-pk"><span>PA Agreement</span><span>Letter of Representation</span><span>Proof of
-                    loss</span><span>Carrier reply</span><span>Check route</span></div>
-              </div>
-            </div>
-          </div>
-          <aside class="chs-side">
-            <div class="chs-panel chs-split" aria-label="Who did the work on this example claim">
-              <div class="chs-row"><span class="chs-mark chip" aria-hidden="true"><svg viewBox="0 0 24 24">
-                    <path d="M12 3 L14.6 9.4 L21 12 L14.6 14.6 L12 21 L9.4 14.6 L3 12 L9.4 9.4 Z" fill="#D9A21B" />
-                  </svg></span>
-                <div class="chs-rt"><span class="chs-who">Chip <em>· AI agents</em></span><span class="chs-what"><b
-                      class="chs-n1" id="chsCount">0</b> decisions handled</span></div>
-              </div>
-              <div class="chs-row"><span class="chs-mark pa" aria-hidden="true"><svg viewBox="0 0 24 24">
-                    <circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="1.8" />
-                    <path d="M4.5 20c0-4 3.4-6 7.5-6s7.5 2 7.5 6" fill="none" stroke="currentColor" stroke-width="1.8"
-                      stroke-linecap="round" />
-                  </svg><i>✓</i></span>
-                <div class="chs-rt"><span class="chs-who">Your PA <em>· human</em></span><span class="chs-what"><b
-                      class="chs-n2" id="chsApp">0</b> approvals given</span></div>
-              </div>
-              <p class="chs-take"><span id="chsT1">0</span> done for you. <span id="chsT2">0</span> taps from
-                you.<small>On this example claim</small></p>
-            </div>
-            <div class="chs-panel">
-              <div class="chs-lab">Agents working</div>
-              <div class="chs-dots" id="chsDots"></div>
-              <div class="chs-hu" style="font-size:18px"><span id="chsWork">0</span><small>right now · <span
-                    id="chsDone">0</span> finished</small></div>
-            </div>
-            <div class="chs-panel">
-              <div class="chs-lab">Agent log <span class="chs-live">LIVE</span></div>
-              <ol class="chs-log" id="chsLog"></ol>
-            </div>
-          </aside>
-        </div>
-        <p class="st-preview-note">Preview of a feature coming soon. Example values are fictional.</p>
-      </div>
-    </section>
-
-    <!-- ===================================================================
-         CHAPTER 7: ENTERPRISE STANDARD + PROVEN AT SCALE + SEPARATE TEAM QUOTES
-         =================================================================== -->
-    <section class="hg-sec" id="compare"
-      aria-labelledby="compare-title">
-      <div class="hg-wrap">
-        <div class="hg-approval-head">
-          <h2 id="compare-title" class="hg-h2">Enterprise-level CRM. <span class="hg-h2__muted">Built for public
-              adjusters<span class="hg-dot">.</span></span></h2>
-          <p class="hg-body">Engineered from the ground up by experienced software developers and shaped side-by-side
-            with working public adjusters. Built to carry real claim volume, real deadlines, and real client data
-            without breaking a sweat.</p>
-        </div>
-
-        <div class="hg-compare-grid">
-          <div class="hg-compare-col" id="cmp-crm">
-            <h3 class="hg-h3">Built for claims, not sales contacts</h3>
-            <p class="hg-body">A sales tool only tracks names and phone numbers. ClaimHive runs the entire claim from
-              intake to final check: state deadlines, carrier emails, documents, tasks, and full claim history in one
-              place.</p>
-          </div>
-          <div class="hg-compare-col" id="cmp-stack">
-            <h3 class="hg-h3">One platform from intake to payout</h3>
-            <p class="hg-body">Replace the tangle of email, Drive folders, spreadsheets, and task apps with a single
-              system built to work together. Fewer handoffs mean fewer mistakes and faster answers for your clients.</p>
-          </div>
-          <div class="hg-compare-col" id="cmp-diy">
-            <h3 class="hg-h3">Engineered for real firms and real data</h3>
-            <p class="hg-body">Dedicated software engineers, strict data security, and workflows tested on live claims
-              every day. When your firm's reputation and client files are on the line, your software has to hold up.</p>
-          </div>
-        </div>
-
-        <!-- Proven at Scale (origin firm unnamed) -->
-        <div class="hg-scale-block">
-          <h2 id="scale-title" class="hg-h2">Grow without the growing pains<span class="hg-dot">.</span></h2>
-          <div style="display:flex;flex-direction:column;gap:14px;">
-            <p class="hg-body hg-punch">The public adjusting firm in our alpha test has been scaling across more states
-              without the usual headaches.</p>
-            <p class="hg-body">Add adjusters, expand into new states, and take on bigger files without losing track of
-              a single claim. One platform. One login. Proven in the field on real claims every day.</p>
-          </div>
-        </div>
-
-        <!-- User quote, verbatim -->
-        <div class="hg-team-block" aria-labelledby="team-title">
-          <h2 id="team-title" class="hg-h3">From real users<span class="hg-dot">.</span></h2>
-          <div class="hg-quotes">
-            <blockquote class="hg-quote">
-              <p>“This is the only software that will allow us to scale.”</p>
-              <footer>Jon, Alpha Tester</footer>
-            </blockquote>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- FULL-BLEED SOLID HONEY GOLD STATEMENT SLAB (Huge Magenta Moment) -->
-    <section class="hg-sec hg-sec--gold" aria-labelledby="gap-title">
-      <div class="hg-wrap hg-gap-grid">
-        <h2 id="gap-title" class="hg-h2">The gap is opening. Fast.</h2>
-        <p class="hg-body">
-          Every claim you work by hand is one that a ClaimHive firm worked by approval click. They're answering carriers
-          faster, tracking every deadline and generating their own leads. Your first 60 days are free. Your price stays locked as long as you stay subscribed. From June 1, 2027, new subscribers pay $80 per seat per month plus AI usage.
-        </p>
-      </div>
-    </section>
-
-    <!-- ===================================================================
-         CHAPTER 8: THE OFFER & HAIRLINE ACCORDION FAQ
-         =================================================================== -->
-    <section class="hg-sec hg-sec--white" id="offer" aria-labelledby="offer-title">
-      <div class="hg-wrap">
-        <div class="hg-offer__head">
-          <div>
-            <h2 id="offer-title" class="hg-offer__big">Free for 60 days<span class="hg-dot">.</span>
-            </h2>
-            <p class="hg-offer__then">Then $60 per seat per month plus AI usage.</p>
-          </div>
-          <div>
-            <a href="https://ops.claimhive.app/login" class="hg-btn hg-btn--gold hg-btn--full"
-              data-cta-location="ads_start_free_price">
-              <span>Start free</span>
-              <span class="hg-btn__arrow" aria-hidden="true">&rarr;</span>
-            </a>
-          </div>
-        </div>
-
-        <div class="hg-offer__facts">
-          <p class="hg-offer__fact">
-            <span class="hg-offer__fact-num">Getting started</span>
-            Connect Gmail, confirm the claims ClaimHive proposes, and approve each drafted reply.
-          </p>
-          <p class="hg-offer__fact">
-            <span class="hg-offer__fact-num">AI usage estimate</span>
-            We estimate AI usage at about $50 per seat per month for a typical seat. It is an estimate, not a guarantee.
-          </p>
-          <p class="hg-offer__fact">
-            <span class="hg-offer__fact-num">Price lock</span>
-            Your price stays locked as long as you stay subscribed. From June 1, 2027, new subscribers pay $80 per seat per month plus AI usage.
-          </p>
-          <p class="hg-offer__fact">
-            <span class="hg-offer__fact-num">Marketing program</span>
-            $1 per seat per month plus AI usage for firms approved into our marketing program. Applications open soon.
-          </p>
-          <p class="hg-offer__fact">
-            <span class="hg-offer__fact-num">Card verification</span>
-            A $1 authorization checks your card and is voided right away. Your first charge comes after 60 days, and you'll see the exact date at signup.
-          </p>
-          <p class="hg-offer__fact">
-            <span class="hg-offer__fact-num">Setup help</span>
-            Want help getting started? <a href="mailto:josh@claimhive.app?subject=Setup%20call">Ask for an optional 15-minute setup call</a> with Josh.
-          </p>
-        </div>
-
-        <!-- FAQ (All 11 exact questions, native details, zero JS dependency) -->
-        <div class="hg-faq-grid" id="faq">
-          <h2 id="faq-title" class="hg-h2">FAQ<span class="hg-dot">.</span></h2>
-          <div class="hg-faq-list">
-            <details class="hg-faq-item">
-              <summary><span>Is my client data used to train public AI?</span><span class="hg-faq-plus"
-                  aria-hidden="true"></span></summary>
-              <p>No. ClaimHive does not use customer claim documents, estimates, photos, or messages to train public AI
-                models or models shared across firms, and we never sell adjuster or client data.</p>
-              <ul class="hg-faq-sublist">
-                <li>When ClaimHive's AI sorts email, reads a document, or drafts a reply, that content goes to a
-                  third-party AI provider that processes it under its own terms (we do not make a retention guarantee on
-                  its behalf). AI requests and responses may also be logged for debugging by our observability provider.
-                </li>
-                <li>Google OAuth tokens are encrypted with AES-256-GCM, all data is encrypted in transit (TLS), and firm
-                  owners and admins must use two-step sign-in.</li>
-                <li>Read more in our <a href="/privacy">privacy policy</a> and on our <a
-                    href="/security">security page</a>.</li>
+        <div class="ch-tab-panel" role="tabpanel" data-ba-panel="after" hidden>
+          <div class="ch-grid ch-grid-center">
+            <div class="col-5">
+              <h3>Every email, photo, task and deadline in one claim record.</h3>
+              <ul class="ch-check-list" style="margin-top:16px;">
+                <li>Gmail threads sync straight into the claim timeline</li>
+                <li>Documents and photos filed once under the right loss</li>
+                <li>State proof-of-loss deadlines tracked alongside tasks (you confirm the dates)</li>
+                <li>Carrier checks and firm commissions tracked in the same system</li>
               </ul>
-            </details>
-            <details class="hg-faq-item">
-              <summary><span>Will it replace my CRM?</span><span class="hg-faq-plus" aria-hidden="true"></span>
-              </summary>
-              <p>It's built to. Claims, contacts, documents, tasks, deadlines and leads live in one place. The client
-                portal is Coming soon. ClaimHive is claim management for public adjusters, with a leads list and a lead
-                form for your website. Each claim has its documents, tasks, deadlines and timeline in one file.</p>
-            </details>
-            <details class="hg-faq-item">
-              <summary><span>Do I lose control?</span><span class="hg-faq-plus" aria-hidden="true"></span></summary>
-              <p>No. ClaimHive drafts the reply. You approve every reply. Nothing goes out until you approve it.</p>
-            </details>
-            <details class="hg-faq-item">
-              <summary><span>How much does ClaimHive cost?</span><span class="hg-faq-plus" aria-hidden="true"></span>
-              </summary>
-              <p>Free for 60 days. Then $60 per seat per month plus AI usage. We estimate AI usage at
-                about $50 per seat per month for a typical seat. It is an estimate, not a guarantee.</p>
-            </details>
-            <details class="hg-faq-item">
-              <summary><span>What does the claim team preview show?</span><span class="hg-faq-plus"
-                  aria-hidden="true"></span></summary>
-              <p>A preview of specialist agents working one claim at the same time, with you approving what leaves. It
-                is coming soon and is not in the beta today.</p>
-            </details>
-            <details class="hg-faq-item">
-              <summary><span>What software do public adjusters use to manage claims?</span><span class="hg-faq-plus"
-                  aria-hidden="true"></span></summary>
-              <p>Public adjusters often spread a claim across email, folders, spreadsheets and notes. ClaimHive is claim
-                management built for that work. It drafts replies to your claim emails and keeps each claim's documents,
-                tasks, deadlines and timeline in one file.</p>
-            </details>
-            <details class="hg-faq-item">
-              <summary><span>Which email does ClaimHive work with?</span><span class="hg-faq-plus"
-                  aria-hidden="true"></span></summary>
-              <p>Your Gmail. You connect it during setup.</p>
-            </details>
-            <details class="hg-faq-item">
-              <summary><span>How does ClaimHive track state deadlines?</span><span class="hg-faq-plus"
-                  aria-hidden="true"></span></summary>
-              <p>ClaimHive tracks state deadlines on the claim, including proof of loss. You confirm the dates for your
-                states.</p>
-            </details>
-            <details class="hg-faq-item">
-              <summary><span>Can I get leads from my own website?</span><span class="hg-faq-plus"
-                  aria-hidden="true"></span></summary>
-              <p>Yes. ClaimHive has a lead form you can put on your own website, and a leads list with AI review.</p>
-            </details>
-            <details class="hg-faq-item">
-              <summary><span>Can I use my own templates for letters and documents?</span><span class="hg-faq-plus"
-                  aria-hidden="true"></span></summary>
-              <p>Yes. ClaimHive builds letters and documents from your own templates.</p>
-            </details>
-            <details class="hg-faq-item">
-              <summary><span>Can I track carrier checks and commissions?</span><span class="hg-faq-plus"
-                  aria-hidden="true"></span></summary>
-              <p>Yes, for admin roles. ClaimHive has a CFO view, commissions and carrier check tracking.</p>
-            </details>
+            </div>
+            <div class="col-7">
+              <div class="ch-sample-frame">
+                <div class="ch-frame-bar">
+                  <span class="ch-frame-url">ops.claimhive.app/claims/sample</span>
+                  <span class="ch-badge">Sample claim</span>
+                </div>
+                <div class="ch-frame-media">
+                  <img src="assets/start/claims-list-poster.webp" alt="ClaimHive unified claims workspace" width="1280" height="720">
+                </div>
+              </div>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ===================================================================
-         CHAPTER 9: FINAL CALL (Carbon Dark)
-         =================================================================== -->
-    <section class="hg-sec hg-sec--dark hg-dark" data-surface="dark"
-      aria-labelledby="final-title">
-      <div class="hg-wrap">
-        <div class="hg-final">
-          <div>
-            <h2 id="final-title" class="hg-final__title">Run more claims. <span class="hg-h2__muted">Without the
-                chaos<span class="hg-dot">.</span></span></h2>
-            <p class="hg-body" style="margin-top:20px;">Keep every email, file, and deadline in one login, with carrier
-              replies drafted and ready for your approval. Set up in minutes and start running real claims today.</p>
-          </div>
-          <div class="hg-final__right">
-            <a href="https://ops.claimhive.app/login" class="hg-btn hg-btn--gold hg-btn--full"
-              data-cta-location="ads_start_free_final">
-              <span>Start free</span>
-              <span class="hg-btn__arrow" aria-hidden="true">&rarr;</span>
-            </a>
-            <div class="hg-final__offer">
-              <p>Free for 60 days.</p>
-              <p>A $1 authorization checks your card and is voided right away. Your first charge comes after 60 days, and you'll see the exact date at signup.</p>
-              <p class="hg-final__founder">Want help getting started? <a href="mailto:josh@claimhive.app?subject=Setup%20call">Ask for an optional 15-minute setup call</a> with Josh.</p>
-            </div>
-            <p class="hg-final__founder">Josh Read, founder. <a href="mailto:josh@claimhive.app">josh@claimhive.app</a>
+    <section class="ch-section" id="approval">
+      <div class="ch-container">
+        <div class="ch-grid ch-grid-center">
+          <div class="col-5">
+            <span class="ch-eyebrow">Human-in-the-loop approval</span>
+            <h2>Replies drafted while you work the next file.</h2>
+            <p style="margin-top:12px;">
+              A carrier or policyholder email comes in. ClaimHive drafts the reply. You approve it, and only then it goes out.
             </p>
+            <p class="ch-small ch-muted" style="margin-top:10px;">
+              You stay in charge of every word sent under your firm&rsquo;s name.
+            </p>
+          </div>
+          <div class="col-7">
+            <div class="ch-card">
+              <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; padding-bottom:12px; border-bottom:1px solid var(--ch-border);">
+                <strong>Approval queue &mdash; Carrier reply</strong>
+                <span class="ch-badge">Sample claim</span>
+              </div>
+              <p class="ch-small ch-muted" style="margin-top:12px;"><strong>Incoming:</strong> Carrier requested supplemental roof photos and contractor invoice.</p>
+              <div style="margin-top:12px; padding:16px; background:var(--ch-canvas); border:1px solid var(--ch-border); border-radius:8px;">
+                <p class="ch-small" style="font-weight:600; color:var(--ch-ink); margin-bottom:6px;">Chip&rsquo;s proposed draft:</p>
+                <p class="ch-small">Thank you for the update. We have attached the labeled inspection photos and supporting documentation from the claim file. Please confirm receipt and advise on the supplemental review date.</p>
+              </div>
+              <div style="display:flex; flex-wrap:wrap; gap:10px; margin-top:14px;">
+                <span class="ch-badge ch-badge-green">Approve &amp; send</span>
+                <span class="ch-badge ch-badge-neutral">Revise before sending</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ch-section ch-section-alt" id="properties" data-tabs="properties">
+      <div class="ch-container">
+        <span class="ch-eyebrow">Built for every loss type</span>
+        <h2>A CRM tracks contacts. ClaimHive runs claims.</h2>
+        <p style="margin-top:10px; max-width:60ch;">Select a property type to see how one claim file keeps complex losses organized.</p>
+
+        <div class="ch-tab-list" role="tablist" aria-label="Property types" style="margin-top:24px;">
+          <button type="button" class="ch-tab-btn is-active" role="tab" aria-selected="true" data-prop-tab="commercial">Commercial high-rise</button>
+          <button type="button" class="ch-tab-btn" role="tab" aria-selected="false" data-prop-tab="apartment">Apartment mid-rise</button>
+          <button type="button" class="ch-tab-btn" role="tab" aria-selected="false" data-prop-tab="industrial">Industrial warehouse</button>
+          <button type="button" class="ch-tab-btn" role="tab" aria-selected="false" data-prop-tab="residential">Residential property</button>
+        </div>
+
+        <div class="ch-tab-panel is-active" role="tabpanel" data-prop-panel="commercial">
+          <div class="ch-grid ch-grid-center">
+            <div class="col-6"><img src="assets/start/arch-commercial-highrise.jpg" alt="Commercial high-rise property" class="ch-prop-photo" width="1200" height="750"></div>
+            <div class="col-6">
+              <h3>Commercial high-rise</h3>
+              <p style="margin-top:10px;">Keep multi-layer policies, endorsements, engineering reports and carrier correspondence tied to one claim timeline.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="ch-tab-panel" role="tabpanel" data-prop-panel="apartment" hidden>
+          <div class="ch-grid ch-grid-center">
+            <div class="col-6"><img src="assets/start/arch-apartment-midrise.jpg" alt="Apartment mid-rise property" class="ch-prop-photo" width="1200" height="750"></div>
+            <div class="col-6">
+              <h3>Apartment mid-rise</h3>
+              <p style="margin-top:10px;">Track unit-level photos, damage scans, policyholder updates and proof-of-loss deadlines in one place.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="ch-tab-panel" role="tabpanel" data-prop-panel="industrial" hidden>
+          <div class="ch-grid ch-grid-center">
+            <div class="col-6"><img src="assets/start/arch-industrial-warehouse.jpg" alt="Industrial warehouse property" class="ch-prop-photo" width="1200" height="750"></div>
+            <div class="col-6">
+              <h3>Industrial warehouse</h3>
+              <p style="margin-top:10px;">Organize large roof and structural photo sets, carrier checks and firm commission splits without losing a document.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="ch-tab-panel" role="tabpanel" data-prop-panel="residential" hidden>
+          <div class="ch-grid ch-grid-center">
+            <div class="col-6"><img src="assets/start/arch-modern-villas.jpg" alt="Residential property" class="ch-prop-photo" width="1200" height="750"></div>
+            <div class="col-6">
+              <h3>Residential property</h3>
+              <p style="margin-top:10px;">Move policyholders smoothly from first intake through inspection, carrier follow-ups and final check disbursement.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="ch-section">
+      <div class="ch-container">
+        <span class="ch-eyebrow">What ships today</span>
+        <h2>Six essentials inside every seat.</h2>
+        <div class="ch-grid" style="margin-top:28px;">
+          <div class="col-4"><div class="ch-card" style="height:100%;"><h3>Gmail claim drafts</h3><p class="ch-small" style="margin-top:8px;">Reads claim emails in your connected Gmail and drafts replies for your approval.</p></div></div>
+          <div class="col-4"><div class="ch-card" style="height:100%;"><h3>Inbox claim proposals</h3><p class="ch-small" style="margin-top:8px;">Scans your connected inbox and proposes claims you confirm before creating.</p></div></div>
+          <div class="col-4"><div class="ch-card" style="height:100%;"><h3>State deadline tracker</h3><p class="ch-small" style="margin-top:8px;">Tracks proof of loss and key milestones; you confirm the dates for your states.</p></div></div>
+          <div class="col-4"><div class="ch-card" style="height:100%;"><h3>Chip AI assistant</h3><p class="ch-small" style="margin-top:8px;">Answers questions about your claims and suggests changes for your approval.</p></div></div>
+          <div class="col-4"><div class="ch-card" style="height:100%;"><h3>Document templates &amp; photo scan</h3><p class="ch-small" style="margin-top:8px;">Build letters from your templates and run damage scans on claim photos.</p></div></div>
+          <div class="col-4"><div class="ch-card" style="height:100%;"><h3>Firm back office</h3><p class="ch-small" style="margin-top:8px;">CFO view, commissions and carrier check tracking for firm admins.</p></div></div>
+        </div>
+        <div style="margin-top:24px;">
+          <a href="/product" class="ch-link-quiet">See the full feature matrix on the Product page &rarr;</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="ch-section ch-section-alt">
+      <div class="ch-container ch-container-narrow">
+        <span class="ch-eyebrow">From real users</span>
+        <blockquote class="ch-quote" style="margin-top:12px;">
+          <p>&ldquo;This is the only software that will allow us to scale.&rdquo;</p>
+          <cite>Jon, Alpha Tester</cite>
+        </blockquote>
+      </div>
+    </section>
+
+    <section class="ch-section ch-section-dark">
+      <div class="ch-container">
+        <div class="ch-grid ch-grid-center">
+          <div class="col-7">
+            <span class="ch-eyebrow">Free for 60 days</span>
+            <h2>Run more claims. Without the chaos.</h2>
+            <p style="margin-top:10px;">
+              Free for 60 days, then $60 per seat per month plus AI usage. Your price stays locked as long as you stay subscribed.
+            </p>
+          </div>
+          <div class="col-5">
+            <div class="ch-actions" style="margin-top:0;">
+              <a href="https://ops.claimhive.app/login" class="ch-btn ch-btn-primary" data-cta-location="start_footer_cta">Start free for 60 days</a>
+              <a href="/pricing" class="ch-link-quiet">See pricing</a>
+            </div>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="hg-footer" data-surface="dark">
-    <div class="hg-wrap hg-footer__inner">
-      <nav aria-label="Legal">
-        <a href="/">Home</a>
-        <a href="/blog">Blog</a>
-        <a href="/hail-map">Hail map</a>
-        <a href="/privacy">Privacy</a>
-        <a href="/terms">Terms</a>
-        <a href="/security">Security</a>
-      </nav>
-      <p>&copy; 2026 ClaimHive Inc.</p>
+  <footer class="ch-footer">
+    <div class="ch-container">
+      <div class="ch-grid">
+        <div class="col-4">
+          <a href="/" class="ch-brand" aria-label="ClaimHive Home">
+            <img src="assets/claim-hive-horizontal.svg" alt="ClaimHive" width="136" height="28">
+          </a>
+          <p class="ch-small ch-muted" style="margin-top:14px; max-width:32ch;">
+            The AI command center built with working public adjusters. You approve every message before it leaves.
+          </p>
+          <p class="ch-small" style="margin-top:12px;">
+            <a href="mailto:hello@claimhive.app">hello@claimhive.app</a>
+          </p>
+        </div>
+
+        <div class="col-3 ch-footer-col">
+          <h4>Product</h4>
+          <ul class="ch-footer-links">
+            <li><a href="/product">Product overview</a></li>
+            <li><a href="/pricing">Pricing</a></li>
+            <li><a href="/start">How it works</a></li>
+            <li><a href="/hail-map">Hail map</a></li>
+          </ul>
+        </div>
+
+        <div class="col-3 ch-footer-col">
+          <h4>Company</h4>
+          <ul class="ch-footer-links">
+            <li><a href="/about">About</a></li>
+            <li><a href="/blog">Blog</a></li>
+            <li><a href="/request?cohort=beta">Request beta access</a></li>
+            <li><a href="https://ops.claimhive.app/login">Sign in</a></li>
+          </ul>
+        </div>
+
+        <div class="col-2 ch-footer-col">
+          <h4>Trust &amp; Legal</h4>
+          <ul class="ch-footer-links">
+            <li><a href="/security">Security &amp; Trust</a></li>
+            <li><a href="/privacy">Privacy Policy</a></li>
+            <li><a href="/terms">Terms of Service</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="ch-footer-bottom">
+        <span>&copy; 2026 ClaimHive Inc. Built for licensed public adjusters across the United States.</span>
+        <span>ClaimHive does not use customer claim files to train public AI models.</span>
+      </div>
     </div>
   </footer>
 </body>
-
 </html>
