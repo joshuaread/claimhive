@@ -493,7 +493,7 @@ html.scenes .st-offer__then.st-reveal { transition-delay: 80ms; }
 
 /* ==========================================================================
    4a. WHAT YOU GET IN THE BETA (light): features grid of ul/li tiles (icon + title + one line).
-   Phone: one column, compact row. 600px: two columns. 1024px: three (live) / four (coming before GA).
+   Phone: one column, compact row. 600px: two columns. 1024px: three (live) / four (coming soon).
    ========================================================================== */
 .st-beta { padding: clamp(4rem, 8vw, 6rem) 0 clamp(4rem, 8vw, 6.5rem); }
 .st-beta__title { font-size: var(--st-fs-h2); max-width: 20ch; }
@@ -526,7 +526,7 @@ html.scenes .st-offer__then.st-reveal { transition-delay: 80ms; }
 }
 
 /* ==========================================================================
-   4a-2. COMING BEFORE GA (dark): the homepage claim-run board (css/claim-run.css, js/claim-run.js).
+   4a-2. COMING SOON (dark): the homepage claim-run board (css/claim-run.css, js/claim-run.js).
    It is not a [data-scene]: the board runs its own IntersectionObserver clock, and it stays out of
    content-visibility because the script reads the board's width on load and on resize.
    ========================================================================== */
