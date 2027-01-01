@@ -270,9 +270,8 @@ a {
   font-size: 1.0625rem;
 }
 
-.mobile-menu-drawer .drawer-secondary {
-  margin-top: 1.25rem;
-  display: inline-block;
+.mobile-menu-drawer .btn-primary {
+  margin-top: var(--hive-space-4, 1rem);
 }
 
 /* ==========================================================================
@@ -1755,9 +1754,10 @@ a {
     transform: translate3d(0, 14px, 0);
   }
 
+  /* Phones have narrow gutters, so side reveals move vertically like other cards. */
   html.has-js-reveal .js-reveal.js-reveal--left,
   html.has-js-reveal .js-reveal.js-reveal--right {
-    transform: translate3d(calc(var(--reveal-x) * 0.4), 0, 0);
+    transform: translate3d(0, 14px, 0);
   }
 
   html.has-js-reveal .js-reveal.is-visible,

@@ -349,8 +349,8 @@ document.addEventListener('DOMContentLoaded', () => {
       if (seatTotalDisplay) seatTotalDisplay.textContent = `${seats} seat${seats > 1 ? 's' : ''} at $60 per seat per month plus AI usage`;
       if (enterpriseNotice) enterpriseNotice.style.display = 'none';
       if (seatCtaBtn) {
-        seatCtaBtn.innerHTML = `<span>Request beta access</span> <span class="hive-star-icon">✦</span>`;
-        seatCtaBtn.setAttribute('href', 'request.html?cohort=beta');
+        seatCtaBtn.textContent = 'Start free for 60 days';
+        seatCtaBtn.setAttribute('href', '/request');
       }
     } else {
       if (seatPriceDisplay) seatPriceDisplay.textContent = "Custom";
