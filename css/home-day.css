@@ -4,6 +4,7 @@
    ========================================================================== */
 
 :root {
+  color-scheme: only light;
   --day-paper: #FAF9F6;
   --day-parchment: #F2EDE3;
   --day-surface: #FFFFFF;
