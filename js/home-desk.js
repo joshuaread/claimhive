@@ -17,13 +17,13 @@
 
   function startsFor(mobile) {
     return mobile ? [
-      {x: -8, y: 8, r: -5},
-      {x: 8, y: 8, r: 5},
-      {x: -24, y: 28, r: -6},
-      {x: 24, y: 28, r: 7},
-      {x: -22, y: 8, r: -5},
-      {x: 0, y: 36, r: 3},
-      {x: 22, y: 8, r: 6}
+      {x: 0, y: 0, r: -3},
+      {x: 0, y: 0, r: 3},
+      {x: 0, y: 0, r: -3},
+      {x: 0, y: 0, r: 3},
+      {x: 0, y: 0, r: -2},
+      {x: 0, y: 0, r: 2},
+      {x: 0, y: 0, r: 3}
     ] : [
       {x: -36, y: -28, r: -8},
       {x: 40, y: -32, r: 7},
@@ -73,10 +73,15 @@
     var liftAmount = smooth(clamp((p - 0.38) / 0.14));
     copy.style.opacity = '1';
     var lift = liftAmount * (isMobile ? 0 : -210);
-    copy.style.transform = 'translate(-50%, calc(-50% + ' + lift.toFixed(1) + 'px))';
+    if (isMobile) {
+      copy.style.transform = 'translate(-50%, 0)';
+    } else {
+      copy.style.transform = 'translate(-50%, calc(-50% + ' + lift.toFixed(1) + 'px))';
+    }
     var headline = copy.getBoundingClientRect();
 
-    settled.style.transform = 'translate(-50%, -50%)';
+    var shortPhone = isMobile && window.innerHeight <= 760;
+    settled.style.transform = shortPhone ? 'translate(-50%, 0)' : 'translate(-50%, -50%)';
     var target = settled.getBoundingClientRect();
     var cx = target.left + target.width / 2;
     var cy = target.top + target.height / 2;
@@ -101,9 +106,11 @@
         var endX = cx + (i - (pieces.length - 1) / 2) * target.width * 0.07;
         var endY = cy + ((i % 3) - 1) * target.height * 0.12;
         if (isMobile) {
-          sc = lerp(1, 0.48, inward);
-          tx = lerp(0, endX - bx, inward);
-          ty = lerp(0, endY - by, inward);
+          /* Stay in the two-column layout. Moving every card toward the
+             settled-card center is what made the cards cover each other. */
+          sc = 1;
+          tx = 0;
+          ty = 0;
         } else {
           sc = lerp(lerp(1, 0.6, down), 0.42, inward);
           var finalHeadlineBottom = headline.bottom - 210 - lift;
@@ -125,13 +132,21 @@
         var transition = smooth(clamp((p - 0.38) / 0.05));
         op = lerp(distance <= 0 ? 0 : 1, op, transition);
       }
+      if (isMobile) {
+        /* Fade the scattered cards out before the settled card appears. */
+        op = 1 - smooth(clamp((p - 0.46) / 0.18));
+      }
       el.style.opacity = op.toFixed(3);
       el.style.transform = 'translate(' + tx.toFixed(1) + 'px,' + ty.toFixed(1) + 'px) rotate(' + rot.toFixed(2) + 'deg) scale(' + sc.toFixed(3) + ')';
     });
 
     var card = p < 0.68 ? 0 : ease(clamp((p - 0.68) / 0.24));
     settled.style.opacity = card.toFixed(3);
-    settled.style.transform = 'translate(-50%, calc(-50% + ' + lerp(18, 0, card).toFixed(1) + 'px))';
+    if (shortPhone) {
+      settled.style.transform = 'translate(-50%, ' + lerp(18, 0, card).toFixed(1) + 'px)';
+    } else {
+      settled.style.transform = 'translate(-50%, calc(-50% + ' + lerp(18, 0, card).toFixed(1) + 'px))';
+    }
   }
 
   var ticking = false;
