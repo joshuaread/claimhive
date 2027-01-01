@@ -3969,3 +3969,10 @@
   flex-grow: 1 !important;
   width: auto !important;
 }
+
+/* Narrow phones: keep the header CTA clear of the wordmark (matches start-huge.css narrow-screen pattern) */
+@media (max-width: 360px) {
+  .site-header .nav-bar { gap: var(--hive-space-2, .5rem); }
+  .site-header .brand-logo-img { width: 124px; height: auto; }
+  .site-header .nav-actions .btn-gold { padding-inline: var(--hive-space-3, .75rem); font-size: 0.8125rem; }
+}
