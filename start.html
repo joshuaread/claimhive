@@ -64,6 +64,7 @@
   <!-- Inertial smooth scrolling (Lenis) + Unified Analytics + Parallel Agent Board + Page Engine -->
   <script src="https://unpkg.com/lenis@1.1.9/dist/lenis.min.js" defer></script>
   <script src="js/analytics.js" defer></script>
+  <script src="js/site.js?v=2026-12-30" defer></script>
   <script src="js/claim-run.js" defer></script>
   <script src="js/start-huge.js" defer></script>
 
@@ -217,11 +218,13 @@
   ]
 }
   </script>
-  <link rel="stylesheet" href="css/launch-banner.css">
+  <link rel="stylesheet" href="css/home-day.css">
+  <link rel="stylesheet" href="css/pages-day.css">
+  <link rel="stylesheet" href="css/legacy-day.css">
 </head>
 
-<body class="has-launch-banner">
-  <a class="hg-skip" href="#main">Skip to content</a>
+<body class="home-day page-day start-day">
+  <a class="skip-link" href="#main">Skip to content</a>
 
   <div class="announce-bar" role="region" aria-label="Launch announcement">
     <div class="announce-inner">
@@ -282,27 +285,35 @@
   </svg>
 
   <!-- ARCHITECTURAL MASTHEAD -->
-  <header class="hg-header" id="hgHeader">
-    <div class="hg-wrap hg-header__inner">
-      <a href="#top" class="hg-brand">
-        <img src="assets/claim-hive-icon.svg" alt="" width="26" height="24">
-        <span>ClaimHive</span>
-      </a>
-      <nav aria-label="Page chapters">
-        <ul class="hg-nav">
-          <li><a href="#one-file">One File</a></li>
-          <li><a href="#approval">Approval</a></li>
-          <li><a href="#properties">Properties</a></li>
-          <li><a href="#beta">Features</a></li>
-          <li><a href="#offer">Offer</a></li>
-          <li><a href="#faq">FAQ</a></li>
+  <header class="site-header">
+    <div class="day-wrap">
+      <nav class="nav-bar" aria-label="Primary">
+        <a href="/" class="brand-logo-link" aria-label="ClaimHive Home">
+          <img src="assets/claim-hive-horizontal.svg" alt="ClaimHive" class="brand-logo-img" width="155" height="38">
+        </a>
+
+        <ul class="nav-links">
+          <li><a href="/" class="nav-link">Home</a></li>
+          <li><a href="/product" class="nav-link">Product</a></li>
+          <li><a href="/pricing" class="nav-link">Pricing</a></li>
+          <li><a href="/about" class="nav-link">About Us</a></li>
         </ul>
+
+        <div class="nav-actions">
+          <a href="/request" class="btn-primary btn-nav" data-cta-location="nav">Start free for 60 days</a>
+          <button class="mobile-toggle" type="button" aria-label="Toggle Navigation" aria-controls="mobile-navigation" aria-expanded="false">☰</button>
+        </div>
       </nav>
-      <a href="/request" class="hg-btn hg-btn--soft-gold hg-btn--sm"
-        data-cta-location="ads_start_free_header"><span>Start free for 60 days</span><span class="hg-btn__arrow" aria-hidden="true">&rarr;</span></a>
     </div>
-    <div class="hg-progress" id="hgProgress" aria-hidden="true"></div>
   </header>
+
+  <nav class="mobile-menu-drawer" id="mobile-navigation" aria-label="Mobile navigation">
+    <a href="/" class="nav-link">Home</a>
+    <a href="/product" class="nav-link">Product</a>
+    <a href="/pricing" class="nav-link">Pricing ($60 + AI usage)</a>
+    <a href="/about" class="nav-link">About Us</a>
+    <a href="/request" class="btn-primary" data-cta-location="mobile_nav">Start free for 60 days</a>
+  </nav>
 
   <main id="main">
 
@@ -313,8 +324,8 @@
       <div class="hg-wrap">
         <div class="hg-hero__title-row">
           <h1 id="hero-title" class="hg-h1">
-            <span class="hg-h1__line"><span>Double your production<span class="hg-dot">.</span></span></span>
-            <span class="hg-h1__line"><span class="hg-h1__muted">Not your hours<span
+            <span class="hg-h1__line"><span>Every reply drafted<span class="hg-dot">.</span></span></span>
+            <span class="hg-h1__line"><span class="hg-h1__muted">Nothing leaves without your yes<span
                   class="hg-dot">.</span></span></span>
           </h1>
         </div>
@@ -322,9 +333,9 @@
         <div class="hg-hero__meta-grid">
           <div class="hg-hero__pitch">
             <p class="hg-hero__lead">
-              <strong>Built for public adjusters. Not adapted for them.</strong> ClaimHive puts your whole job in one
-              login: private AI agents, one file per claim, a lead engine, and a client portal. Work twice as many
-              claims and keep more profit without adding a single hour to your week.
+              <strong>Built with working public adjusters.</strong> ClaimHive reads the claim emails in your connected
+              Gmail and drafts the reply. Nothing goes out until you approve it. One place for each claim: documents,
+              tasks, deadlines and a timeline.
             </p>
             <div>
               <a href="#approval" class="hg-link">See the sample claim <span aria-hidden="true">&darr;</span></a>
@@ -337,8 +348,8 @@
               <p class="hg-hero__rate">Then $60 per seat per month plus AI usage.</p>
             </div>
             <div class="hg-hero__actions">
-              <a href="/request" class="hg-btn hg-btn--gold hg-btn--full"
-                data-cta-location="ads_start_free_hero"><span>Start free for 60 days</span><span class="hg-btn__arrow" aria-hidden="true">&rarr;</span></a>
+              <a href="/request" class="btn-primary"
+                data-cta-location="ads_start_free_hero">Start free for 60 days</a>
               <div class="hg-hero__terms hg-btn--full">
                 <p class="hg-hero__rate">ClaimHive scans your Gmail and can create claims automatically. Other claims it finds are proposed for you to confirm or dismiss. You approve each drafted reply.</p>
                 <p class="hg-hero__rate">Your price stays locked as long as you stay subscribed. From June 1, 2027, new subscribers pay $80 per seat per month plus AI usage.</p>
@@ -977,11 +988,11 @@
     </section>
 
     <!-- ===================================================================
-         CHAPTER 6: WHAT YOU GET IN THE BETA (Hairline Matrix)
+         CHAPTER 6: WHAT YOU GET (Hairline Matrix)
          =================================================================== -->
-    <section class="hg-sec" id="beta" aria-labelledby="beta-title">
+    <section class="hg-sec" id="features" aria-labelledby="features-title">
       <div class="hg-wrap">
-        <h2 id="beta-title" class="hg-h2">What you get<span class="hg-dot">.</span></h2>
+        <h2 id="features-title" class="hg-h2">What you get<span class="hg-dot">.</span></h2>
 
         <ul class="hg-matrix">
           <li class="hg-matrix__item">
@@ -1171,11 +1182,9 @@
       aria-labelledby="compare-title">
       <div class="hg-wrap">
         <div class="hg-approval-head">
-          <h2 id="compare-title" class="hg-h2">Enterprise-level CRM. <span class="hg-h2__muted">Built for public
-              adjusters<span class="hg-dot">.</span></span></h2>
-          <p class="hg-body">Engineered from the ground up by experienced software developers and shaped side-by-side
-            with working public adjusters. Built to carry real claim volume, real deadlines, and real client data
-            without breaking a sweat.</p>
+          <h2 id="compare-title" class="hg-h2">Built with working public
+              adjusters<span class="hg-dot">.</span></h2>
+          <p class="hg-body">ClaimHive is the AI command center built with working public adjusters.</p>
         </div>
 
         <div class="hg-compare-grid">
@@ -1199,12 +1208,9 @@
 
         <!-- Proven at Scale (origin firm unnamed) -->
         <div class="hg-scale-block">
-          <h2 id="scale-title" class="hg-h2">Grow without the growing pains<span class="hg-dot">.</span></h2>
+          <h2 id="scale-title" class="hg-h2">One place for each claim<span class="hg-dot">.</span></h2>
           <div style="display:flex;flex-direction:column;gap:14px;">
-            <p class="hg-body hg-punch">The public adjusting firm in our alpha test has been scaling across more states
-              without the usual headaches.</p>
-            <p class="hg-body">Add adjusters, expand into new states, and take on bigger files without losing track of
-              a single claim. One platform. One login. Proven in the field on real claims every day.</p>
+            <p class="hg-body">One place for each claim: documents, tasks, deadlines and a timeline.</p>
           </div>
         </div>
 
@@ -1224,10 +1230,9 @@
     <!-- FULL-BLEED SOLID HONEY GOLD STATEMENT SLAB (Huge Magenta Moment) -->
     <section class="hg-sec hg-sec--gold" aria-labelledby="gap-title">
       <div class="hg-wrap hg-gap-grid">
-        <h2 id="gap-title" class="hg-h2">The gap is opening. Fast.</h2>
+        <h2 id="gap-title" class="hg-h2">Nothing leaves without your yes.</h2>
         <p class="hg-body">
-          Every claim you work by hand is one that a ClaimHive firm worked by approval click. They're answering carriers
-          faster, tracking every deadline and generating their own leads. Your first 60 days are free. Your price stays locked as long as you stay subscribed. From June 1, 2027, new subscribers pay $80 per seat per month plus AI usage.
+          ClaimHive reads the claim emails in your connected Gmail and drafts the reply. Nothing goes out until you approve it. Your first 60 days are free. Your price stays locked as long as you stay subscribed. From June 1, 2027, new subscribers pay $80 per seat per month plus AI usage.
         </p>
       </div>
     </section>
@@ -1244,8 +1249,8 @@
             <p class="hg-offer__then">Then $60 per seat per month plus AI usage.</p>
           </div>
           <div>
-            <a href="/request" class="hg-btn hg-btn--gold hg-btn--full"
-              data-cta-location="ads_start_free_price"><span>Start free for 60 days</span><span class="hg-btn__arrow" aria-hidden="true">&rarr;</span></a>
+            <a href="/request" class="btn-primary"
+              data-cta-location="ads_start_free_price">Start free for 60 days</a>
           </div>
         </div>
 
@@ -1371,8 +1376,8 @@
               replies drafted and ready for your approval. Set up in minutes and start running real claims today.</p>
           </div>
           <div class="hg-final__right">
-            <a href="/request" class="hg-btn hg-btn--gold hg-btn--full"
-              data-cta-location="ads_start_free_final"><span>Start free for 60 days</span><span class="hg-btn__arrow" aria-hidden="true">&rarr;</span></a>
+            <a href="/request" class="btn-primary"
+              data-cta-location="ads_start_free_final">Start free for 60 days</a>
             <div class="hg-final__offer">
               <p>Free for 60 days.</p>
               <p>A $1 authorization checks your card and is voided right away. Your first charge comes after 60 days, and you'll see the exact date at signup.</p>
@@ -1386,17 +1391,59 @@
     </section>
   </main>
 
-  <footer class="hg-footer" data-surface="dark">
-    <div class="hg-wrap hg-footer__inner">
-      <nav aria-label="Legal">
-        <a href="/">Home</a>
-        <a href="/blog">Blog</a>
-        <a href="/hail-map">Hail map</a>
-        <a href="/privacy">Privacy</a>
-        <a href="/terms">Terms</a>
-        <a href="/security">Security</a>
-      </nav>
-      <p>&copy; 2026 ClaimHive Inc.</p>
+  <footer class="site-footer">
+    <div class="day-wrap">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="assets/claim-hive-horizontal.svg" alt="ClaimHive" class="footer-logo-img" width="155" height="38" loading="lazy" decoding="async">
+          <p class="footer-desc">
+            The AI-powered command center built with working public adjusters.
+          </p>
+          <div class="footer-social">
+            <a href="https://www.linkedin.com/company/claimhive/" class="footer-social-link" aria-label="ClaimHive on LinkedIn" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.42v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
+            </a>
+            <a href="https://x.com/ClaimHiveApp" class="footer-social-link" aria-label="ClaimHive on X" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.97 6.82H1.67l7.73-8.84L1.25 2.25h6.83l4.71 6.23 5.45-6.23zm-1.16 17.52h1.83L7.08 4.13H5.12l11.96 15.64z"/></svg>
+            </a>
+            <a href="https://www.youtube.com/@ClaimHive" class="footer-social-link" aria-label="ClaimHive on YouTube" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor" aria-hidden="true" focusable="false"><path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19 31.6 31.6 0 0 0 0 12a31.6 31.6 0 0 0 .5 5.81 3.02 3.02 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14A31.6 31.6 0 0 0 24 12a31.6 31.6 0 0 0-.5-5.81zM9.55 15.57V8.43L15.82 12l-6.27 3.57z"/></svg>
+            </a>
+            <a href="https://www.tiktok.com/@claimhive" class="footer-social-link" aria-label="ClaimHive on TikTok" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" width="16" height="16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-nav-col">
+          <div class="footer-nav-title">Navigation</div>
+          <a href="/" class="footer-nav-link">Home</a>
+          <a href="/product" class="footer-nav-link">Product</a>
+          <a href="/pricing" class="footer-nav-link">Pricing</a>
+          <a href="/about" class="footer-nav-link">About Us</a>
+          <a href="/blog" class="footer-nav-link">Blog</a>
+          <a href="/hail-map" class="footer-nav-link">Hail map</a>
+          <a href="/start" class="footer-nav-link">Start</a>
+        </div>
+
+        <div class="footer-nav-col">
+          <div class="footer-nav-title">Trust &amp; Legal</div>
+          <a href="/security" class="footer-nav-link">Security &amp; Trust</a>
+          <a href="/privacy" class="footer-nav-link">Privacy Policy</a>
+          <a href="/terms" class="footer-nav-link">Terms of Service</a>
+          <a href="mailto:hello@claimhive.app" class="footer-nav-link">hello@claimhive.app</a>
+        </div>
+
+        <div class="footer-nav-col">
+          <div class="footer-nav-title">Release dates</div>
+          <span>Now open</span>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <div>&copy; 2027 ClaimHive Inc. Built for licensed public adjusters across the United States.</div>
+        <div>No Public Model Training</div>
+      </div>
     </div>
   </footer>
 </body>
