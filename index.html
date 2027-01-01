@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>ClaimHive — Every deadline watched. Every reply drafted.</title>
-  <meta name="description" content="ClaimHive reads the claim emails in your connected Gmail, watches your state deadlines, and drafts the replies. Nothing leaves without your yes. Free for 60 days.">
+  <title>ClaimHive — Software for Public Adjusters</title>
+  <meta name="description" content="ClaimHive helps public adjusters track claim deadlines and draft replies to claim emails in Gmail. Nothing leaves without your yes. Free for 60 days.">
 
   <link rel="canonical" href="https://claimhive.app/">
   <meta name="twitter:url" content="https://claimhive.app/">
@@ -13,13 +13,13 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="ClaimHive">
   <meta property="og:url" content="https://claimhive.app/">
-  <meta property="og:title" content="ClaimHive — Every deadline watched. Every reply drafted.">
-  <meta property="og:description" content="ClaimHive reads the claim emails in your connected Gmail, watches your state deadlines, and drafts the replies. Nothing leaves without your yes. Free for 60 days.">
+  <meta property="og:title" content="ClaimHive — Software for Public Adjusters">
+  <meta property="og:description" content="ClaimHive helps public adjusters track claim deadlines and draft replies to claim emails in Gmail. Nothing leaves without your yes. Free for 60 days.">
   <meta property="og:image" content="https://claimhive.app/assets/og-image.png">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@ClaimHiveApp">
-  <meta name="twitter:title" content="ClaimHive — Every deadline watched. Every reply drafted.">
-  <meta name="twitter:description" content="ClaimHive reads the claim emails in your connected Gmail, watches your state deadlines, and drafts the replies. Nothing leaves without your yes. Free for 60 days.">
+  <meta name="twitter:title" content="ClaimHive — Software for Public Adjusters">
+  <meta name="twitter:description" content="ClaimHive helps public adjusters track claim deadlines and draft replies to claim emails in Gmail. Nothing leaves without your yes. Free for 60 days.">
   <meta name="twitter:image" content="https://claimhive.app/assets/og-image.png">
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -80,8 +80,8 @@
       "@type": "WebPage",
       "@id": "https://claimhive.app/#webpage",
       "url": "https://claimhive.app/",
-      "name": "ClaimHive — Every deadline watched. Every reply drafted.",
-      "description": "ClaimHive reads the claim emails in your connected Gmail, watches your state deadlines, and drafts the replies. Nothing leaves without your yes. Free for 60 days.",
+      "name": "ClaimHive — Software for Public Adjusters",
+      "description": "ClaimHive helps public adjusters track claim deadlines and draft replies to claim emails in Gmail. Nothing leaves without your yes. Free for 60 days.",
       "isPartOf": {
         "@id": "https://claimhive.app/#organization"
       },
@@ -126,14 +126,14 @@
           <a href="https://ops.claimhive.app/login" class="btn-primary btn-nav" data-cta-location="nav">
             Start free for 60 days
           </a>
-          <button class="mobile-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+          <button class="mobile-toggle" type="button" aria-label="Toggle navigation" aria-controls="mobile-navigation" aria-expanded="false">☰</button>
         </div>
       </nav>
     </div>
   </header>
 
   <!-- Mobile Menu Drawer -->
-  <div class="mobile-menu-drawer" aria-label="Mobile navigation">
+  <nav class="mobile-menu-drawer" id="mobile-navigation" aria-label="Mobile navigation">
     <a href="/" class="nav-link active">Home</a>
     <a href="/product" class="nav-link">Product</a>
     <a href="/pricing" class="nav-link">Pricing</a>
@@ -141,127 +141,131 @@
     <a href="/request?cohort=beta" class="text-link drawer-secondary" data-cta-location="mobile_nav_request">
       Prefer to talk first? Request access
     </a>
-  </div>
+  </nav>
 
   <main id="main-content">
-    <!-- =================================================================
-         HERO: Relief and control on the first screen
-         ================================================================= -->
     <section class="hero-section">
       <div class="day-wrap">
         <div class="hero-grid">
           <div class="hero-copy">
             <h1 class="hero-title">
               Every deadline watched. Every reply drafted.
-              <span class="hero-promise">Nothing leaves without your yes.</span>
+              <span class="hero-promise"><span class="hero-promise-text">Nothing leaves without your yes.</span></span>
             </h1>
-
-            <p class="hero-lead">
-              You spend your days on roofs and on the phone with policyholders. Then you come home to carrier emails and a proof-of-loss clock you cannot miss. ClaimHive reads the claim emails in your connected Gmail and drafts the replies, while watching your state deadlines. You decide what goes out.
-            </p>
-
+            <p class="hero-lead">ClaimHive drafts your carrier replies and tracks deadlines while you work your claims.</p>
             <div class="hero-cta-row">
-              <a href="https://ops.claimhive.app/login" class="btn-primary" data-cta-location="hero_start_free">
-                Start free for 60 days
-              </a>
-              <a href="/request?cohort=beta" class="text-link" data-cta-location="hero_request">
-                Prefer to talk first? Request access
-              </a>
+              <a href="https://ops.claimhive.app/login" class="btn-primary" data-cta-location="hero_start_free">Start free for 60 days</a>
+              <a href="/request?cohort=beta" class="text-link" data-cta-location="hero_request">Request access</a>
             </div>
           </div>
 
-          <!-- Hero Product Moment: Carrier draft waiting on your yes -->
-          <div class="moment-card" aria-label="Sample claim: carrier email and drafted reply">
+          <div class="moment-card" role="group" aria-label="Sample claim: carrier email and drafted reply">
             <div class="moment-head">
               <span class="moment-sample-tag">Sample claim</span>
-              <span class="moment-meta">7:42 AM · Claim #CH-2041</span>
+              <span class="moment-meta">Mon, Jan 4 · 8:15 AM</span>
             </div>
             <div class="moment-body">
               <div class="email-incoming">
-                <p class="email-from"><strong>Carrier desk adjuster</strong> · desk.adjuster@carrier-example.com</p>
-                <p class="email-subject">Re: Policyholder R. Alvarez: Roof &amp; interior photos</p>
-                <p class="email-snippet">
-                  "We need the signed proof of loss and the inspection photos by Friday to keep this file moving."
-                </p>
+                <p class="email-from"><strong>Carrier adjuster</strong> · Claim #CH&#8209;2041</p>
+                <p class="email-snippet">"Please send the 18 inspection photos and the signed proof of loss."</p>
               </div>
-
               <div class="draft-box">
                 <div class="draft-status-row">
                   <span>Drafted reply</span>
-                  <span class="status-pill status-pill--wait" id="hero-draft-status">Waiting on your yes</span>
+                  <span class="status-pill status-pill--wait" id="hero-draft-status" role="status">Waiting on your yes</span>
                 </div>
-                <p class="draft-text">
-                  "Attached are the 18 roof and interior photos from Tuesday's inspection. The signed proof of loss will follow before Thursday at 5 PM. Please confirm receipt."
-                </p>
+                <p class="draft-text">"Attached are the 18 photos from December 29. I'll send the signed proof of loss by Friday, January 15."</p>
                 <div class="draft-actions">
-                  <button type="button" class="mock-btn mock-btn--approve" id="hero-approve-btn">
-                    Approve &amp; send
-                  </button>
-                  <button type="button" class="mock-btn mock-btn--ghost" id="hero-edit-btn">
-                    Edit draft
-                  </button>
-                  <span class="draft-guard-note" id="hero-guard-note">Nothing leaves without your yes.</span>
+                  <button type="button" class="mock-btn mock-btn--approve" id="hero-approve-btn">Send Email</button>
                 </div>
               </div>
             </div>
           </div>
         </div>
+        <p class="hero-privacy">ClaimHive does not use customer claim documents, estimates, photos, or messages to train public AI models or models shared across firms.</p>
       </div>
     </section>
 
-    <!-- =================================================================
-         CHAPTER 1: Morning — Inbox scan and one organized file
-         ================================================================= -->
-    <section class="day-chapter">
+    <section class="day-chapter step-file">
+      <div class="day-wrap">
+        <div class="step-center chapter-copy js-reveal">
+          <p class="chapter-time">Mon, Jan 4 · 9:00 AM</p>
+          <h2 class="chapter-heading">The whole claim, in one place.</h2>
+          <p class="chapter-body">ClaimHive scans your Gmail and can create claims automatically. Other claims it finds are proposed for you to confirm or dismiss.</p>
+        </div>
+        <div class="moment-card file-panorama js-reveal" role="group" aria-label="Sample claim: Alvarez claim file">
+          <div class="moment-head">
+            <span class="moment-sample-tag">Sample claim</span>
+            <span class="moment-meta">Mon, Jan 4 · 9:00 AM</span>
+          </div>
+          <div class="file-panorama-inner">
+            <div class="file-identity">
+              <p class="file-number">Claim #CH&#8209;2041</p>
+              <p class="file-name">R.&nbsp;Alvarez</p>
+              <p class="file-kind">Hail and wind damage</p>
+            </div>
+            <ul class="timeline-list">
+              <li><span class="timeline-date">Dec 29</span><div><strong>18 inspection photos</strong></div></li>
+              <li><span class="timeline-date">Jan 4</span><div><strong>Carrier email received</strong></div></li>
+              <li><span class="timeline-date">Jan 15</span><div><strong>Proof of loss due</strong></div></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="statement-band" aria-label="Your approval">
+      <div class="day-wrap">
+        <p>Nothing leaves without your yes.</p>
+      </div>
+    </section>
+
+    <section class="day-chapter step-deadline">
+      <div class="day-wrap">
+        <div class="split-7-5 js-reveal">
+          <div class="moment-card deadline-card" role="group" aria-label="Sample claim: proof-of-loss deadline">
+            <div class="moment-head">
+              <span class="moment-sample-tag">Sample claim</span>
+              <span class="moment-meta">Mon, Jan 4 · 12:30 PM</span>
+            </div>
+            <div class="deadline-body">
+              <p class="deadline-name">Proof of loss · Claim #CH&#8209;2041</p>
+              <p class="deadline-count"><span>11</span> days left</p>
+              <p class="deadline-date">Due Friday, January 15</p>
+              <p class="deadline-confirmed">Date confirmed by you</p>
+            </div>
+          </div>
+          <div class="chapter-copy">
+            <p class="chapter-time">Mon, Jan 4 · 12:30 PM</p>
+            <h2 class="chapter-heading">Know what's due next.</h2>
+            <p class="chapter-body">Keep proof-of-loss and other state deadlines in view. You confirm the dates for your states.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="day-chapter step-chip">
       <div class="day-wrap">
         <div class="split-5-7 js-reveal">
           <div class="chapter-copy">
-            <p class="chapter-time">8:15 AM · Before the first inspection</p>
-            <h2 class="chapter-heading">New claim emails turn into one organized file.</h2>
-            <p class="chapter-body">
-              Connect Gmail and ClaimHive scans your inbox, then proposes new claims for you to confirm. Nothing becomes a claim without your click.
-            </p>
-            <p class="chapter-body">
-              Once you confirm it, documents, tasks, deadlines, and the full claim timeline live in one place instead of scattered across your inbox and folders.
-            </p>
+            <p class="chapter-time">Mon, Jan 4 · 3:45 PM</p>
+            <h2 class="chapter-heading">Ask Chip.</h2>
+            <p class="chapter-body">Chip answers questions about your claims. You approve any change it suggests.</p>
           </div>
-
-          <div class="moment-card" aria-label="Sample claim: proposed claim from Gmail">
+          <div class="moment-card chip-card" role="group" aria-label="Sample claim: Chip assistant">
             <div class="moment-head">
               <span class="moment-sample-tag">Sample claim</span>
-              <span class="moment-meta">Gmail inbox scan</span>
+              <span class="moment-meta">Mon, Jan 4 · 3:45 PM</span>
             </div>
             <div class="moment-body">
-              <p class="email-subject" style="margin-bottom: 0.25rem;">Proposed claim from Gmail · Policy #HO-88412</p>
-              <p class="email-from" style="margin-bottom: 0.5rem;">Policyholder: R. Alvarez · Hail &amp; wind loss</p>
-
-              <div class="file-row-list">
-                <div class="file-row">
-                  <div>
-                    <strong>Declarations page (PDF)</strong>
-                    <span class="file-row-sub">Found in carrier attachment</span>
-                  </div>
-                  <span class="status-pill status-pill--ok">Ready to file</span>
+              <p class="chip-user">"What's still missing, Chip?"</p>
+              <p class="chip-reply">The signed proof of loss is due Friday, January 15, in 11 days.</p>
+              <div class="chip-suggestion">
+                <div>
+                  <p class="chip-suggestion-label">Suggested task</p>
+                  <p class="chip-suggestion-title">Send signed proof of loss</p>
                 </div>
-                <div class="file-row">
-                  <div>
-                    <strong>Carrier acknowledgment email</strong>
-                    <span class="file-row-sub">Linked to claim timeline</span>
-                  </div>
-                  <span class="status-pill status-pill--ok">Matched</span>
-                </div>
-                <div class="file-row">
-                  <div>
-                    <strong>2 follow-up tasks</strong>
-                    <span class="file-row-sub">Inspection upload · Signed proof of loss</span>
-                  </div>
-                  <span class="status-pill status-pill--wait">Pending confirm</span>
-                </div>
-              </div>
-
-              <div class="draft-actions">
-                <span class="mock-btn mock-btn--approve" aria-hidden="true">Confirm claim</span>
-                <span class="mock-btn mock-btn--ghost" aria-hidden="true">Dismiss</span>
+                <span class="mock-btn mock-btn--approve" aria-hidden="true">Approve change</span>
               </div>
             </div>
           </div>
@@ -269,236 +273,62 @@
       </div>
     </section>
 
-    <!-- =================================================================
-         CHAPTER 2: Midday — Deadlines watched, photos scanned
-         ================================================================= -->
-    <section class="day-chapter day-chapter--parchment">
-      <div class="day-wrap">
-        <div class="split-7-5 js-reveal">
-          <div class="moment-card" aria-label="Sample claim: state deadlines and photo damage scan">
-            <div class="moment-head">
-              <span class="moment-sample-tag">Sample claim</span>
-              <span class="moment-meta">Deadlines &amp; inspection photos</span>
-            </div>
-            <div class="moment-body">
-              <div class="file-row-list" style="margin-top: 0;">
-                <div class="file-row">
-                  <div>
-                    <strong>Proof of loss</strong>
-                    <span class="file-row-sub">State deadline · Confirmed by you</span>
-                  </div>
-                  <span class="status-pill status-pill--warn">11 days left</span>
-                </div>
-                <div class="file-row">
-                  <div>
-                    <strong>Carrier response window</strong>
-                    <span class="file-row-sub">State deadline · Confirmed by you</span>
-                  </div>
-                  <span class="status-pill status-pill--ok">4 days left</span>
-                </div>
-              </div>
-
-              <p class="moment-footnote">You confirm the dates for your states.</p>
-
-              <div class="photo-scan-strip">
-                <div class="photo-scan-head">
-                  <strong>Photo damage scan</strong>
-                  <span class="moment-meta">14 claim photos uploaded</span>
-                </div>
-                <p class="photo-scan-note">
-                  Shingle lift and interior ceiling stain flagged for your review inside the claim file.
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <div class="chapter-copy">
-            <p class="chapter-time">12:30 PM · Between inspections</p>
-            <h2 class="chapter-heading">Deadlines watched. Photos scanned.</h2>
-            <p class="chapter-body">
-              Proof-of-loss dates and state deadlines stay visible on every open claim, so nothing slips while you are in the field. You confirm the dates for your states.
-            </p>
-            <p class="chapter-body">
-              Upload your claim photos from the inspection to run a photo damage scan right inside the file.
-            </p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- =================================================================
-         CHAPTER 3: Afternoon — Chip and your own templates
-         ================================================================= -->
-    <section class="day-chapter">
+    <section class="day-chapter step-paid">
       <div class="day-wrap">
         <div class="js-reveal">
-          <div class="chapter-wide-intro">
-            <p class="chapter-time">3:45 PM · Back at the desk</p>
-            <h2 class="chapter-heading">Ask Chip about any file. Build letters from your own templates.</h2>
-            <p class="chapter-body">
-              Chip, the built-in assistant, answers questions about your claims and suggests changes. You approve each change before it is made. When you need a status letter or document, build it from your firm's own templates instead of starting from a blank page.
-            </p>
+          <div class="step-center chapter-copy">
+            <p class="chapter-time">Tue, Jan 19 · 5:30 PM</p>
+            <h2 class="chapter-heading">You helped get them paid.</h2>
+            <p class="chapter-body">The Alvarez claim is settled, and repairs can begin.</p>
           </div>
-
-          <div class="moment-card" aria-label="Sample claim: Chip assistant and template letter">
+          <div class="moment-card thanks-card" role="group" aria-label="Sample claim: email from the policyholder">
             <div class="moment-head">
               <span class="moment-sample-tag">Sample claim</span>
-              <span class="moment-meta">Chip assistant · Claim #CH-2041</span>
+              <span class="moment-meta">Tue, Jan 19 · 5:30 PM</span>
             </div>
-            <div class="moment-body">
-              <div class="chip-grid">
-                <div>
-                  <div class="chip-q">
-                    <span class="chip-q-label">You asked</span>
-                    "What is still missing on the Alvarez file before Friday?"
-                  </div>
-                  <div class="chip-a">
-                    <span class="chip-a-label">Chip</span>
-                    "Signed proof of loss is due in 11 days. The carrier requested roof photos this morning, and a reply is drafted for your review. Want me to build your Status Update letter from your firm template?"
-                  </div>
-                </div>
-
-                <div class="chip-pending">
-                  <div class="draft-status-row" style="margin-bottom: 0.5rem;">
-                    <span>Suggested change</span>
-                    <span class="status-pill status-pill--wait">Needs approval</span>
-                  </div>
-                  <p class="chip-pending-title">Create Status Update letter</p>
-                  <p class="chip-pending-desc">
-                    Uses your firm's saved Status Update template with Policyholder R. Alvarez and Claim #CH-2041 filled in.
-                  </p>
-                  <div class="draft-actions">
-                    <span class="mock-btn mock-btn--approve" aria-hidden="true">Approve change</span>
-                    <span class="mock-btn mock-btn--ghost" aria-hidden="true">Not now</span>
-                  </div>
-                </div>
-              </div>
+            <div class="thanks-body">
+              <p class="thanks-text">"The carrier's payment arrived today. Thank you for staying with us through this."</p>
+              <p class="thanks-from">R.&nbsp;Alvarez · Claim #CH&#8209;2041</p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- =================================================================
-         CHAPTER 4: Evening — Policyholder paid, laptop closed
-         ================================================================= -->
-    <section class="day-chapter day-chapter--parchment">
-      <div class="day-wrap">
-        <div class="split-6-6 js-reveal">
-          <div class="chapter-copy">
-            <p class="chapter-time">5:30 PM · Policyholder paid</p>
-            <h2 class="chapter-heading">Follow the check home, and close your laptop on time.</h2>
-            <p class="chapter-body">
-              When the carrier settles, firm admins can track the carrier check, commissions, and the CFO view in the back office.
-            </p>
-            <p class="chapter-body">
-              Your policyholder gets paid, and you close your laptop at 5:30 instead of answering carrier emails at 9 PM.
-            </p>
-          </div>
-
-          <div class="moment-card" aria-label="Sample claim: carrier check and policyholder payout">
-            <div class="moment-head">
-              <span class="moment-sample-tag">Sample claim</span>
-              <span class="moment-meta">Back office · Admin view</span>
-            </div>
-            <div class="moment-body">
-              <div class="file-row-list" style="margin: 0;">
-                <div class="file-row">
-                  <div>
-                    <strong>Carrier check #4821</strong>
-                    <span class="file-row-sub">Claim #CH-2041 · R. Alvarez</span>
-                  </div>
-                  <span class="status-pill status-pill--ok">Received &amp; logged</span>
-                </div>
-                <div class="file-row">
-                  <div>
-                    <strong>Policyholder payout</strong>
-                    <span class="file-row-sub">Settlement recorded on file</span>
-                  </div>
-                  <span class="status-pill status-pill--ok">Paid</span>
-                </div>
-                <div class="file-row">
-                  <div>
-                    <strong>Commissions &amp; CFO view</strong>
-                    <span class="file-row-sub">Firm back office updated</span>
-                  </div>
-                  <span class="status-pill status-pill--ok">Recorded</span>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- =================================================================
-         PROOF: 10 to 18 (with required caveat) + Jon quote (no left rule)
-         ================================================================= -->
     <section class="proof-section">
-      <div class="day-wrap">
-        <div class="proof-grid js-reveal">
+      <div class="day-wrap proof-stack js-reveal">
+        <blockquote class="proof-quote">
+          <p>“This is the only software that will allow us to scale.”</p>
+          <footer>Jon, Alpha Tester</footer>
+        </blockquote>
+        <div class="proof-result">
+          <p class="proof-stat-figure">10 &rarr; 18 <span>claims a month</span></p>
           <div>
-            <h2 class="chapter-heading" style="margin-bottom: 0.75rem;">What happens when the paperwork stops piling up.</h2>
-            <p class="proof-stat-figure">10 &rarr; 18</p>
-            <p class="proof-stat-unit">claims a month</p>
-            <p class="proof-stat-note">
-              In one working firm, adjusters went from an average of 10 to 18 claims a month. <strong>One firm's result. Results vary.</strong>
-            </p>
-          </div>
-
-          <div class="proof-quote-wrap">
-            <div class="proof-quote-mark" aria-hidden="true">&ldquo;</div>
-            <blockquote class="proof-quote">
-              <p>This is the only software that will allow us to scale.</p>
-              <footer>Jon, Alpha Tester</footer>
-            </blockquote>
+            <p class="proof-stat-note">In one working firm, adjusters went from an average of 10 to 18 claims a month.</p>
+            <p class="proof-caveat">One firm's result. Results vary.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- =================================================================
-         PRICING, PRIVACY & FINAL ACTION (Warm canvas, no navy CTA band)
-         ================================================================= -->
     <section class="offer-section">
       <div class="day-wrap">
-        <div class="offer-grid js-reveal">
-          <div>
-            <p class="offer-price-line">
-              $60 <span>per seat per month plus AI usage</span>
-            </p>
-            <p class="offer-details">
-              Free for 60 days, then $60 per seat per month plus AI usage. Your price stays locked as long as you stay subscribed. From June 1, 2027, new subscribers pay $80 per seat per month plus AI usage. Cancel any time.
-            </p>
-            <p class="offer-meta">
-              Approved marketing-program members pay $1 per seat per month plus AI usage.
-            </p>
-            <a href="/pricing" class="text-link">See full pricing details</a>
-          </div>
-
-          <div class="privacy-panel">
-            <h2 class="privacy-heading">Your claim files stay yours.</h2>
-            <p class="privacy-text">
-              ClaimHive does not use customer claim documents, estimates, photos, or messages to train public AI models or models shared across firms.
-            </p>
-            <p class="privacy-text">
-              Sign in with Google. Firm owners and admins must use two-step sign-in (MFA).
-            </p>
-          </div>
+        <div class="offer-single js-reveal">
+          <h2 class="offer-title">Free for 60 days</h2>
+          <p class="offer-price-line">Then $60 per seat per month plus AI usage</p>
+          <p class="offer-details">Your price stays locked as long as you stay subscribed.</p>
+          <p class="offer-details">From June 1, 2027, new subscribers pay $80 per seat per month plus AI usage. Cancel any time.</p>
+          <p class="offer-meta">Approved marketing-program members pay $1 per seat per month plus AI usage. Applications open soon.</p>
+          <a href="/pricing" class="text-link">See full pricing details</a>
         </div>
 
         <div class="closing-cta js-reveal">
           <div>
             <h2 class="closing-heading">Keep your evenings. Keep the final say.</h2>
-            <p class="closing-sub">Guided setup takes you from your firm and Gmail to your first claim.</p>
           </div>
           <div class="closing-actions">
-            <a href="https://ops.claimhive.app/login" class="btn-primary" data-cta-location="footer_start_free">
-              Start free for 60 days
-            </a>
-            <a href="/request?cohort=beta" class="text-link" data-cta-location="footer_request">
-              Request access
-            </a>
+            <a href="https://ops.claimhive.app/login" class="btn-primary" data-cta-location="footer_start_free">Start free for 60 days</a>
+            <a href="/request?cohort=beta" class="text-link" data-cta-location="footer_request">Request access</a>
           </div>
         </div>
       </div>
@@ -512,7 +342,7 @@
         <div class="footer-brand">
           <img src="assets/claim-hive-horizontal.svg" alt="ClaimHive" class="footer-logo-img" width="130" height="30" loading="lazy" decoding="async">
           <p class="footer-desc">
-            Built with working public adjusters across the United States.
+            Built with working public adjusters.
           </p>
           <div class="footer-social">
             <a href="https://www.linkedin.com/company/claimhive/" class="footer-social-link" aria-label="ClaimHive on LinkedIn" target="_blank" rel="noopener">
@@ -559,36 +389,16 @@
 
   <script>
     (function () {
-      // Interactive preview on the hero Sample claim card
+      // Interactive preview on the hero Sample claim card; no email is sent.
       var approveBtn = document.getElementById('hero-approve-btn');
-      var editBtn = document.getElementById('hero-edit-btn');
       var statusPill = document.getElementById('hero-draft-status');
-      var guardNote = document.getElementById('hero-guard-note');
 
-      if (approveBtn && statusPill && guardNote) {
+      if (approveBtn && statusPill) {
         approveBtn.addEventListener('click', function () {
-          var approved = approveBtn.classList.toggle('is-approved');
-          if (approved) {
-            approveBtn.textContent = 'Approved to send';
-            statusPill.textContent = 'Approved by you';
-            statusPill.className = 'status-pill status-pill--ok';
-            guardNote.textContent = 'Sent only after your click.';
-          } else {
-            approveBtn.textContent = 'Approve & send';
-            statusPill.textContent = 'Waiting on your yes';
-            statusPill.className = 'status-pill status-pill--wait';
-            guardNote.textContent = 'Nothing leaves without your yes.';
-          }
-        });
-      }
-
-      if (editBtn && statusPill && guardNote && approveBtn) {
-        editBtn.addEventListener('click', function () {
-          approveBtn.classList.remove('is-approved');
-          approveBtn.textContent = 'Approve & send';
-          statusPill.textContent = 'Editing draft';
-          statusPill.className = 'status-pill status-pill--wait';
-          guardNote.textContent = 'Nothing leaves without your yes.';
+          var sent = approveBtn.classList.toggle('is-approved');
+          approveBtn.textContent = sent ? 'Reset sample' : 'Send Email';
+          statusPill.textContent = sent ? 'Sample sent' : 'Waiting on your yes';
+          statusPill.className = sent ? 'status-pill status-pill--ok' : 'status-pill status-pill--wait';
         });
       }
 
