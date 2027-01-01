@@ -29,7 +29,7 @@
 @media (min-width: 724px) { .hero-section--desk .hero-title { min-height: calc(3lh + 0.35rem); } }
 @media (min-width: 768px) { .hero-section--desk .hero-title { min-height: calc(2lh + 0.35rem); } }
 @media (min-width: 888px) { .hero-section--desk .hero-title { min-height: calc(3lh + 0.35rem); } }
-@media (min-width: 1200px) { .hero-section--desk .hero-title { min-height: calc(4lh + 0.35rem); } }
+@media (min-width: 1200px) { .hero-section--desk .hero-title { min-height: calc(3lh + 0.35rem); } }
 
 .hero-section--desk .hero-lead {
   margin-left: auto;
@@ -568,4 +568,18 @@
   .mess-track.mess-motion .settled .settled-grid { gap: 6px 8px; }
   .mess-track.mess-motion .settled p { font-size: 0.74rem; line-height: 1.25; }
   .mess-track.mess-motion .settled .settled-photos img { width: 46px; height: 34px; }
+}
+
+/* Keep "Nothing leaves without your yes." on one line from tablet up.
+   The headline measure grows; the type size stays the same. */
+@media (min-width: 768px) {
+  .hero-section--desk .hero-promise {
+    width: max-content;
+    max-width: none;
+    margin-left: 50%;
+    transform: translateX(-50%);
+  }
+  .hero-section--desk .hero-promise-text {
+    white-space: nowrap;
+  }
 }
