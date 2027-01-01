@@ -31,6 +31,7 @@
 
   <link rel="stylesheet" href="css/home-day.css">
   <link rel="stylesheet" href="css/home-graphics.css">
+  <link rel="stylesheet" href="css/home-desk.css">
 
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
@@ -40,6 +41,7 @@
   <script src="js/analytics.js" defer></script>
   <script src="js/site.js?v=2026-12-30" defer></script>
   <script src="js/home-graphics.js" defer></script>
+  <script src="js/home-desk.js" defer></script>
 
   <script type="application/ld+json">
 {
@@ -144,43 +146,38 @@
   </nav>
 
   <main id="main-content">
-    <section class="hero-section">
+    <section class="hero-section hero-section--desk">
       <div class="day-wrap">
-        <div class="hero-grid">
-          <div class="hero-copy">
-            <h1 class="hero-title">
-              Every deadline watched. Every reply drafted.
-              <span class="hero-promise"><span class="hero-promise-text">Nothing leaves without your yes.</span></span>
-            </h1>
-            <p class="hero-lead">ClaimHive drafts your carrier replies and tracks deadlines while you work your claims.</p>
-            <div class="hero-cta-row">
-              <a href="/request" class="btn-primary" data-cta-location="hero_start_free">Start free for 60 days</a>
-            </div>
-          </div>
-
-          <div class="moment-card" role="group" aria-label="Sample claim: carrier email and drafted reply">
-            <div class="moment-head">
-              <span class="moment-sample-tag">Sample claim</span>
-              <span class="moment-meta">Mon, Jan 4 · 8:15 AM</span>
-            </div>
-            <div class="moment-body">
-              <div class="email-incoming">
-                <p class="email-from"><strong>Carrier adjuster</strong> · Claim #CH&#8209;2041</p>
-                <p class="email-snippet">"Please send the 18 inspection photos and the signed proof of loss."</p>
-              </div>
-              <div class="draft-box">
-                <div class="draft-status-row">
-                  <span>Drafted reply</span>
-                  <span class="status-pill status-pill--wait" id="hero-draft-status" role="status">Waiting on your yes</span>
-                </div>
-                <p class="draft-text">"Attached are the 18 photos from December 29. I'll send the signed proof of loss by Friday, January 15."</p>
-                <div class="draft-actions">
-                  <button type="button" class="mock-btn mock-btn--approve" id="hero-approve-btn">Send Email</button>
-                </div>
-              </div>
-            </div>
+        <div class="hero-copy">
+          <h1 class="hero-title">
+            Every deadline watched. Every reply drafted.
+            <span class="hero-promise"><span class="hero-promise-text">Nothing leaves without your yes.</span></span>
+          </h1>
+          <p class="hero-lead">ClaimHive drafts your carrier replies and tracks deadlines while you work your claims.</p>
+          <div class="hero-cta-row">
+            <a href="/request" class="btn-primary" data-cta-location="hero_start_free">Start free for 60 days</a>
           </div>
         </div>
+      </div>
+      <div class="desk-stage" role="img" aria-label="A desk with a monitor showing the ClaimHive claims list with sample claims.">
+        <div class="desk-scene">
+          <div class="desk-photo-layer">
+            <div class="desk-screen-slot">
+              <picture>
+                <source media="(max-width: 600px)" type="image/webp" srcset="/assets/home/desk-claims-1280.webp" sizes="250vw" width="1280" height="724">
+                <source media="(max-width: 720px)" type="image/webp" srcset="/assets/home/desk-claims-480.webp 480w, /assets/home/desk-claims-640.webp 640w" sizes="45vw" width="640" height="362">
+                <img class="desk-claims-screen" src="/assets/home/desk-claims-1280.webp" srcset="/assets/home/desk-claims-960.webp 960w, /assets/home/desk-claims-1280.webp 1280w" sizes="45vw" width="1280" height="724" alt="" decoding="async">
+              </picture>
+              <div class="desk-screen-glare" aria-hidden="true"></div>
+            </div>
+            <picture>
+              <source media="(max-width: 720px)" type="image/webp" srcset="/assets/home/desk-scene-640.webp 640w, /assets/home/desk-scene-1280.webp 1280w" sizes="200vw" width="640" height="360">
+              <img class="desk-photo" src="/assets/home/desk-scene-1280.webp" srcset="/assets/home/desk-scene-960.webp 960w, /assets/home/desk-scene-1280.webp 1280w" sizes="100vw" width="1280" height="720" alt="" decoding="async" fetchpriority="high">
+            </picture>
+          </div>
+        </div>
+      </div>
+      <div class="day-wrap">
         <p class="hero-privacy">ClaimHive does not use customer claim documents, estimates, photos, or messages to train public AI models or models shared across firms.</p>
       </div>
       <div class="photo-slot photo-slot--hero photo-slot--wide" data-photo-slot="hero" data-intended-shot="A woman in a navy jacket walks toward a low commercial building with a damaged flat roof">
@@ -191,17 +188,134 @@
       </div>
     </section>
 
+    <section class="mess-section" aria-label="One claim, one place">
+      <div class="mess-track" id="mess-track">
+        <div class="mess-pin">
+          <div class="mess-copy">
+            <p>One claim. Twelve emails, two PDFs, eighteen photos and a&nbsp;spreadsheet.</p>
+            <p><span class="hero-promise">ClaimHive gives each claim one&nbsp;place.</span></p>
+          </div>
+
+          <div class="scatter" aria-hidden="true">
+            <article class="piece email-card" data-piece>
+              <div class="mail-top"><span class="avatar">CA</span><div><b>Carrier adjuster</b><span>to Brindlewick Shop</span></div><time>8:15 AM</time></div>
+              <div class="mail-sub">Claim #CH-2041 <span class="unread">Unread</span></div>
+              <p>"Please send the 18 inspection photos and the signed proof of loss."</p>
+              <div class="mail-foot">12 unread in this thread</div>
+            </article>
+
+            <article class="piece sheet-card" data-piece>
+              <div class="file-bar"><span class="fico">XLS</span> claims-tracker.xlsx</div>
+              <table>
+                <thead><tr><th></th><th>A</th><th>B</th><th>C</th></tr></thead>
+                <tbody>
+                  <tr><th>1</th><td>Claim</td><td>Insured</td><td>Due</td></tr>
+                  <tr><th>2</th><td>CH-2041</td><td>Brindlewick Shop</td><td data-sample-offset="11" data-sample-format="short">Jan 15</td></tr>
+                  <tr><th>3</th><td>CH-2042</td><td>R. Alvarez</td><td data-sample-offset="15" data-sample-format="short">Jan 19</td></tr>
+                  <tr><th>4</th><td>CH-2043</td><td>R. Alvarez</td><td data-sample-offset="18" data-sample-format="short">Jan 22</td></tr>
+                </tbody>
+              </table>
+            </article>
+
+            <article class="piece pdf-card pol" data-piece>
+              <div class="file-bar"><span class="fico">PDF</span> proof-of-loss.pdf</div>
+              <div class="page">
+                <div class="doc-kicker">Sworn statement</div>
+                <h3>Proof of Loss</h3>
+                <dl>
+                  <div><dt>Claim</dt><dd>CH-2041</dd></div>
+                  <div><dt>Insured</dt><dd>Brindlewick Shop</dd></div>
+                  <div><dt>Date of loss</dt><dd data-sample-offset="-7" data-sample-format="full">Dec 28, 2026</dd></div>
+                  <div><dt>Amount claimed</dt><dd>See estimate</dd></div>
+                </dl>
+                <div class="sig">Insured signature</div>
+              </div>
+            </article>
+
+            <article class="piece pdf-card est" data-piece>
+              <div class="file-bar"><span class="fico">PDF</span> carrier-estimate.pdf</div>
+              <div class="page">
+                <div class="doc-kicker">Estimate</div>
+                <h3>Carrier estimate</h3>
+                <dl>
+                  <div><dt>Claim</dt><dd>CH-2041</dd></div>
+                  <div><dt>Insured</dt><dd>Brindlewick Shop</dd></div>
+                  <div><dt>Roof</dt><dd>Repair</dd></div>
+                  <div><dt>Interior</dt><dd>Repair</dd></div>
+                </dl>
+                <div class="sig">Prepared for the claim file</div>
+              </div>
+            </article>
+
+            <article class="piece bubble-card" data-piece>
+              <div class="phone-top">Brindlewick Shop</div>
+              <div class="bubble">Any update from the carrier?</div>
+              <div class="bubble-time">Yesterday 4:42 PM</div>
+            </article>
+
+            <article class="piece photo-card" data-piece>
+              <figure><img src="/assets/home/mess-photo-house-380.webp" srcset="/assets/home/mess-photo-house-190.webp 190w, /assets/home/mess-photo-house-380.webp 380w" sizes="142px" alt="" width="380" height="282" loading="lazy" decoding="async"></figure>
+              <figure><img src="/assets/home/mess-photo-roof-380.webp" srcset="/assets/home/mess-photo-roof-190.webp 190w, /assets/home/mess-photo-roof-380.webp 380w" sizes="142px" alt="" width="380" height="280" loading="lazy" decoding="async"></figure>
+              <span class="photo-cap">18 inspection photos</span>
+            </article>
+
+            <article class="piece reminder-card" data-piece>
+              <div class="rem-kicker">Reminder · Claim #CH-2041</div>
+              <div class="rem-title"><span class="sample-due-text">Proof of loss due <span data-sample-offset="11" data-sample-format="weekday">Friday</span></span></div>
+              <span class="mess-tag mess-tag-rust">Missed deadline</span>
+            </article>
+          </div>
+
+          <article class="settled" aria-label="Claim CH-2041, with its emails, documents, photos and deadline in one place">
+            <header class="settled-head">
+              <div>
+                <div class="settled-kicker">Claim</div>
+                <h3>CH-2041 · Brindlewick Shop</h3>
+              </div>
+              <span class="mess-tag mess-tag-green">Open</span>
+            </header>
+            <div class="settled-grid">
+              <section>
+                <h4>Emails</h4>
+                <p>Carrier adjuster: "Please send the 18 inspection photos and the signed proof of loss."</p>
+                <p class="muted">12 unread in this thread</p>
+              </section>
+              <section>
+                <h4>Documents</h4>
+                <p>proof-of-loss.pdf</p>
+                <p>carrier-estimate.pdf</p>
+                <p>claims-tracker.xlsx</p>
+              </section>
+              <section>
+                <h4>Photos</h4>
+                <div class="settled-photos">
+                  <img src="/assets/home/mess-photo-house-380.webp" srcset="/assets/home/mess-photo-house-190.webp 190w, /assets/home/mess-photo-house-380.webp 380w" sizes="92px" alt="Sample claim photo of a house." width="380" height="282" loading="lazy" decoding="async">
+                  <img src="/assets/home/mess-photo-roof-380.webp" srcset="/assets/home/mess-photo-roof-190.webp 190w, /assets/home/mess-photo-roof-380.webp 380w" sizes="92px" alt="Sample claim photo of roof damage." width="380" height="280" loading="lazy" decoding="async">
+                </div>
+                <p class="muted">18 inspection photos</p>
+              </section>
+              <section>
+                <h4>Deadline</h4>
+                <p><span class="sample-due-text">Proof of loss due <span data-sample-offset="11" data-sample-format="weekday">Friday</span></span></p>
+                <span class="mess-tag mess-tag-rust">Missed deadline</span>
+              </section>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
     <section class="day-chapter step-file">
       <div class="day-wrap">
         <div class="step-center chapter-copy js-reveal">
-          <p class="chapter-time">Mon, Jan 4 · 9:00 AM</p>
+          <p class="chapter-time" data-sample-offset="0" data-sample-format="stamp" data-sample-time="9:00 AM">Mon, Jan 4 · 9:00 AM</p>
           <h2 class="chapter-heading">The whole claim, in one place.</h2>
           <p class="chapter-body">ClaimHive scans your Gmail and can create claims automatically. Other claims it finds are proposed for you to confirm or dismiss.</p>
         </div>
         <div class="moment-card file-panorama js-reveal js-reveal--right" role="group" aria-label="Sample claim: Brindlewick Shop claim file">
           <div class="moment-head">
             <span class="moment-sample-tag">Sample claim</span>
-            <span class="moment-meta">Mon, Jan 4 · 9:00 AM</span>
+            <span class="moment-meta" data-sample-offset="0" data-sample-format="stamp" data-sample-time="9:00 AM">Mon, Jan 4 · 9:00 AM</span>
           </div>
           <div class="file-panorama-inner">
             <div class="file-identity">
@@ -210,9 +324,9 @@
               <p class="file-kind">Hail and wind damage</p>
             </div>
             <ul class="timeline-list">
-              <li><span class="timeline-date">Dec 29</span><div><strong>18 inspection photos</strong></div></li>
-              <li><span class="timeline-date">Jan 4</span><div><strong>Carrier email received</strong></div></li>
-              <li><span class="timeline-date">Jan 15</span><div><strong>Proof of loss due</strong></div></li>
+              <li><span class="timeline-date" data-sample-offset="-6" data-sample-format="short">Dec 29</span><div><strong>18 inspection photos</strong></div></li>
+              <li><span class="timeline-date" data-sample-offset="0" data-sample-format="short">Jan 4</span><div><strong>Carrier email received</strong></div></li>
+              <li><span class="timeline-date" data-sample-offset="11" data-sample-format="short">Jan 15</span><div><strong>Proof of loss due</strong></div></li>
             </ul>
           </div>
         </div>
@@ -416,17 +530,17 @@
           <div class="moment-card deadline-card js-reveal js-reveal--left" role="group" aria-label="Sample claim: proof-of-loss deadline">
             <div class="moment-head">
               <span class="moment-sample-tag">Sample claim</span>
-              <span class="moment-meta">Mon, Jan 4 · 12:30 PM</span>
+              <span class="moment-meta" data-sample-offset="0" data-sample-format="header">Mon, Jan 4 · 12:30 PM</span>
             </div>
             <div class="deadline-body">
               <p class="deadline-name">Proof of loss · Claim #CH&#8209;2041</p>
               <p class="deadline-count"><span>11</span> days left</p>
-              <p class="deadline-date">Due Friday, January 15</p>
+              <p class="deadline-date" data-sample-offset="11" data-sample-format="due">Due Friday, January 15</p>
               <p class="deadline-confirmed">Date confirmed by you</p>
             </div>
           </div>
           <div class="chapter-copy js-reveal">
-            <p class="chapter-time">Mon, Jan 4 · 12:30 PM</p>
+            <p class="chapter-time" data-sample-offset="0" data-sample-format="stamp" data-sample-time="12:30 PM">Mon, Jan 4 · 12:30 PM</p>
             <h2 class="chapter-heading">Know what's due next.</h2>
             <p class="chapter-body">Keep proof-of-loss and other state deadlines in view. You confirm the dates for your states.</p>
           </div>
@@ -438,18 +552,18 @@
       <div class="day-wrap">
         <div class="split-5-7">
           <div class="chapter-copy js-reveal">
-            <p class="chapter-time">Mon, Jan 4 · 3:45 PM</p>
+            <p class="chapter-time" data-sample-offset="0" data-sample-format="stamp" data-sample-time="3:45 PM">Mon, Jan 4 · 3:45 PM</p>
             <h2 class="chapter-heading">Ask Chip.</h2>
             <p class="chapter-body">Chip answers questions about your claims. You approve any change it suggests.</p>
           </div>
           <div class="moment-card chip-card js-reveal js-reveal--right" role="group" aria-label="Sample claim: Chip assistant">
             <div class="moment-head">
               <span class="moment-sample-tag">Sample claim</span>
-              <span class="moment-meta">Mon, Jan 4 · 3:45 PM</span>
+              <span class="moment-meta" data-sample-offset="0" data-sample-format="stamp" data-sample-time="3:45 PM">Mon, Jan 4 · 3:45 PM</span>
             </div>
             <div class="moment-body">
               <p class="chip-user">"What's still missing, Chip?"</p>
-              <p class="chip-reply">The signed proof of loss is due Friday, January 15, in 11 days.</p>
+              <p class="chip-reply" data-sample-offset="11" data-sample-format="chip">The signed proof of loss is due Friday, January 15, in 11 days.</p>
               <div class="chip-suggestion">
                 <div>
                   <p class="chip-suggestion-label">Suggested task</p>
@@ -593,7 +707,7 @@
       <div class="day-wrap">
         <div>
           <div class="step-center chapter-copy js-reveal">
-            <p class="chapter-time">Tue, Jan 19 · 5:30 PM</p>
+            <p class="chapter-time" data-sample-offset="15" data-sample-format="stamp" data-sample-time="5:30 PM">Tue, Jan 19 · 5:30 PM</p>
             <h2 class="chapter-heading">You helped get them paid.</h2>
             <p class="chapter-body">The Brindlewick Shop claim is settled, and repairs can begin.</p>
           </div>
@@ -606,7 +720,7 @@
           <div class="moment-card thanks-card js-reveal js-reveal--left" role="group" aria-label="Sample claim: email from the policyholder">
             <div class="moment-head">
               <span class="moment-sample-tag">Sample claim</span>
-              <span class="moment-meta">Tue, Jan 19 · 5:30 PM</span>
+              <span class="moment-meta" data-sample-offset="15" data-sample-format="stamp" data-sample-time="5:30 PM">Tue, Jan 19 · 5:30 PM</span>
             </div>
             <div class="thanks-body">
               <p class="thanks-text">"The carrier's payment arrived today. Thank you for staying with us through this."</p>
@@ -799,5 +913,6 @@
       }
     })();
   </script>
+  <script src="js/home-dates.js"></script>
 </body>
 </html>

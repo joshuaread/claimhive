@@ -115,7 +115,7 @@
       [18.0, 'carrier', 'work', 'reading carrier estimate', 'Carrier Pushback|carrier letter classified'], [19.0, 'carrier', 'done', 'gap found', 'Carrier Pushback|estimate comparison → gap found'],
       [19.4, 'fu', 'work', 'drafting reply'], [20.2, 'fu', 'done', 'reply drafted', 'Follow-up Writer|reply drafted'],
       [20.6, 'gate', 'wait', 'holds for PA', 'Approval gate|holds for PA'], [22.0, 'gate', 'hum', 'approved · sent', 'PA|approved + sent', 1], [22.0, 'dl', 'done', 'PA confirmed date'],
-      [22.6, 'chk', 'work', 'check received'], [23.2, 'chk', 'work', 'matched by claim #', 'Check Router|check matched to claim'], [23.8, 'chk', 'done', 'lender_endorsement', 'Check Router|route → lender_endorsement'],
+      [22.6, 'chk', 'work', 'check received'], [23.2, 'chk', 'work', 'matched by claim #', 'Check Router|check matched to claim'], [23.8, 'chk', 'done', 'routed to lender', 'Check Router|route → lender_endorsement'],
       [24.2, 'inv', 'work', 'tracking'], [24.8, 'inv', 'done', 'invoice not_due', 'Invoice Tracker|invoice → not_due'],
       [25.6, 'gate', 'wait', 'package ready', 'Approval gate|claim package → ready for PA'], [26.9, 'gate', 'hum', 'PA approved ✓', 'PA|claim package approved', 1]
     ];
