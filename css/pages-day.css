@@ -488,3 +488,36 @@ body.page-day {
 .page-hero h1 + .page-cta-row {
   margin-top: 1.35rem;
 }
+
+/* Security: plain stacked sections, one column at every width. */
+.security-plain .day-wrap {
+  max-width: 46rem;
+}
+.security-block {
+  padding: clamp(1.5rem, 3vw, 2rem) 0;
+  border-top: 1px solid var(--day-rule);
+}
+.security-block:first-child {
+  border-top: 0;
+  padding-top: 0;
+}
+.security-block h2 {
+  margin: 0 0 0.6rem;
+}
+.security-block p {
+  margin: 0 0 0.6rem;
+  max-width: 40rem;
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  color: var(--day-ink-soft);
+  overflow-wrap: break-word;
+}
+.security-block p:last-child {
+  margin-bottom: 0;
+}
+.security-block a {
+  color: var(--day-ink);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
