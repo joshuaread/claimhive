@@ -414,8 +414,15 @@
               io.unobserve(entry.target);
             }
           });
-        }, { threshold: 0.12, rootMargin: '0px 0px -30px 0px' });
-        els.forEach(function (el) { io.observe(el); });
+        }, { threshold: 0 });
+        els.forEach(function (el) {
+          // Keep content that is already on screen or above it visible.
+          if (el.getBoundingClientRect().top < window.innerHeight) {
+            el.classList.add('is-visible');
+          } else {
+            io.observe(el);
+          }
+        });
       }
     })();
   </script>
