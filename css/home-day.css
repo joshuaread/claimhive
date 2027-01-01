@@ -1690,11 +1690,6 @@ a {
   border-radius: 0;
 }
 
-.photo-slot--paid {
-  margin-top: 0;
-  margin-bottom: clamp(2rem, 4vw, 3.5rem);
-}
-
 .hero-section:has(> .photo-slot--hero > picture > img[src]:not([src=""])) {
   padding-bottom: 0;
 }
@@ -1739,7 +1734,6 @@ a {
     animation-play-state: paused;
   }
 
-  .photo-slot--morning.photo-started img,
   .photo-slot--closing.photo-started img {
     animation-name: day-photo-drift-reverse;
   }
