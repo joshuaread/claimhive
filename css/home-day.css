@@ -1,0 +1,1142 @@
+/* ==========================================================================
+   ClaimHive Homepage — One Adjuster's Day (Scoped to index.html only)
+   Printed case-file editorial aesthetic. Does not affect any other page.
+   ========================================================================== */
+
+:root {
+  --day-paper: #FAF9F6;
+  --day-parchment: #F2EDE3;
+  --day-surface: #FFFFFF;
+  --day-ink: #14192E;
+  --day-ink-soft: #43495E;
+  --day-ink-muted: #666C80;
+  --day-rule: #DFD8CB;
+  --day-rule-strong: #C6BCAA;
+  --day-gold: #D9A21B;
+  --day-gold-hover: #BF8C11;
+  --day-gold-text: #845D06;
+  --day-gold-wash: #FBF4E2;
+  --day-green: #0E7047;
+  --day-green-bg: #EBF7F1;
+  --day-green-border: #B7E1CC;
+  --day-rust: #A93226;
+  --day-rust-bg: #FDF2F1;
+  --day-rust-border: #F2C3BE;
+  --day-serif: 'Merriweather', Georgia, 'Times New Roman', serif;
+  --day-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --day-max: 1180px;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+}
+
+body.home-day {
+  margin: 0;
+  background: var(--day-paper);
+  color: var(--day-ink);
+  font-family: var(--day-sans);
+  font-size: 16px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: inherit;
+}
+
+/* Skip link */
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  background: var(--day-ink);
+  color: #FFFFFF;
+  padding: 0.6rem 1rem;
+  font-weight: 600;
+  z-index: 1000;
+}
+.skip-link:focus {
+  left: 0.75rem;
+  top: 0.75rem;
+}
+
+/* Container */
+.day-wrap {
+  width: 100%;
+  max-width: var(--day-max);
+  margin: 0 auto;
+  padding: 0 clamp(1.125rem, 3.5vw, 2.5rem);
+}
+
+/* ==========================================================================
+   Announcement Bar — Single line on 390px phone and 1440px desktop
+   ========================================================================== */
+.announce-bar {
+  background: var(--day-ink);
+  color: #F6F3EC;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.announce-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  padding: 0.4rem 0.75rem;
+  font-size: 0.8125rem;
+  line-height: 1.25;
+  letter-spacing: 0.005em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.announce-dot {
+  display: inline-block;
+  margin: 0 0.5rem;
+  color: var(--day-gold);
+}
+
+.announce-strong {
+  color: #F7D473;
+  font-weight: 600;
+}
+
+/* ==========================================================================
+   Sticky Header
+   ========================================================================== */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: rgba(250, 249, 246, 0.95);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--day-rule);
+}
+
+.nav-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  height: 70px;
+}
+
+.brand-logo-link {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+  flex-shrink: 0;
+}
+
+.brand-logo-img {
+  height: 30px;
+  width: auto;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 2rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-link {
+  text-decoration: none;
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--day-ink-soft);
+  transition: color 0.15s ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: var(--day-ink);
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.625rem;
+  flex-shrink: 0;
+}
+
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  background: var(--day-gold);
+  color: #14192E;
+  font-family: var(--day-sans);
+  font-weight: 600;
+  font-size: 0.9375rem;
+  line-height: 1.1;
+  padding: 0.85rem 1.5rem;
+  border-radius: 6px;
+  border: 1px solid #C28E12;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background-color 0.16s ease, transform 0.16s ease;
+  white-space: nowrap;
+}
+
+.btn-primary:hover {
+  background: var(--day-gold-hover);
+}
+
+.btn-primary:focus-visible {
+  outline: 2px solid var(--day-ink);
+  outline-offset: 2px;
+}
+
+.btn-nav {
+  font-size: 0.875rem;
+  padding: 0.58rem 1.1rem;
+}
+
+.text-link {
+  color: var(--day-ink);
+  font-weight: 500;
+  font-size: 0.9375rem;
+  text-decoration: underline;
+  text-decoration-color: var(--day-rule-strong);
+  text-underline-offset: 4px;
+  transition: text-decoration-color 0.15s ease, color 0.15s ease;
+}
+
+.text-link:hover {
+  text-decoration-color: var(--day-ink);
+}
+
+.mobile-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border: 1px solid var(--day-rule-strong);
+  border-radius: 6px;
+  background: transparent;
+  color: var(--day-ink);
+  font-size: 1.125rem;
+  cursor: pointer;
+}
+
+.mobile-menu-drawer {
+  display: none;
+  position: fixed;
+  left: 0;
+  right: 0;
+  background: var(--day-paper);
+  border-bottom: 1px solid var(--day-rule);
+  padding: 1.25rem 1.25rem 2rem;
+  z-index: 95;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.mobile-menu-drawer.open {
+  display: flex;
+}
+
+.mobile-menu-drawer .nav-link {
+  padding: 0.85rem 0;
+  border-bottom: 1px solid var(--day-rule);
+  font-size: 1.0625rem;
+}
+
+.mobile-menu-drawer .drawer-secondary {
+  margin-top: 1.25rem;
+  display: inline-block;
+}
+
+/* ==========================================================================
+   Hero — Asymmetric Editorial Split
+   ========================================================================== */
+.hero-section {
+  padding: clamp(2.5rem, 5.5vw, 4.75rem) 0 clamp(3rem, 6vw, 5.25rem);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.02fr) minmax(0, 1.08fr);
+  gap: clamp(2rem, 4.5vw, 4.25rem);
+  align-items: start;
+}
+
+.hero-copy {
+  padding-top: 0.5rem;
+}
+
+.hero-title {
+  font-family: var(--day-serif);
+  font-weight: 700;
+  font-size: clamp(2.15rem, 4vw, 3.35rem);
+  line-height: 1.16;
+  letter-spacing: -0.024em;
+  margin: 0 0 1.4rem;
+  color: var(--day-ink);
+}
+
+.hero-promise {
+  display: block;
+  margin-top: 0.35rem;
+  color: var(--day-ink);
+  text-decoration: underline;
+  text-decoration-color: var(--day-gold);
+  text-decoration-thickness: 4px;
+  text-underline-offset: 6px;
+}
+
+.hero-lead {
+  font-size: clamp(1.0625rem, 1.4vw, 1.15625rem);
+  line-height: 1.68;
+  color: var(--day-ink-soft);
+  margin: 0 0 1.85rem;
+  max-width: 54ch;
+}
+
+.hero-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.5rem;
+}
+
+.hero-subnote {
+  margin: 1rem 0 0;
+  font-size: 0.875rem;
+  color: var(--day-ink-muted);
+}
+
+/* ==========================================================================
+   Sample Claim Product Moments (Real HTML/CSS, no fake browser chrome)
+   ========================================================================== */
+.moment-card {
+  background: var(--day-surface);
+  border: 1px solid var(--day-rule);
+  border-radius: 10px;
+  box-shadow: 0 14px 36px rgba(20, 25, 46, 0.06), 0 1px 3px rgba(20, 25, 46, 0.04);
+  overflow: hidden;
+}
+
+.moment-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.85rem 1.25rem;
+  background: #FBF9F4;
+  border-bottom: 1px solid var(--day-rule);
+  font-size: 0.875rem;
+}
+
+.moment-sample-tag {
+  font-weight: 600;
+  color: var(--day-gold-text);
+}
+
+.moment-meta {
+  color: var(--day-ink-muted);
+  font-size: 0.8125rem;
+}
+
+.moment-body {
+  padding: 1.25rem;
+}
+
+.email-incoming {
+  padding-bottom: 1rem;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid var(--day-rule);
+}
+
+.email-from {
+  font-size: 0.875rem;
+  color: var(--day-ink-muted);
+  margin: 0 0 0.35rem;
+}
+
+.email-from strong {
+  color: var(--day-ink);
+  font-weight: 600;
+}
+
+.email-subject {
+  font-weight: 600;
+  font-size: 0.9375rem;
+  color: var(--day-ink);
+  margin: 0 0 0.4rem;
+}
+
+.email-snippet {
+  font-size: 0.9375rem;
+  line-height: 1.55;
+  color: var(--day-ink-soft);
+  margin: 0;
+}
+
+.draft-box {
+  background: #FDFBF5;
+  border: 1px solid #EBD7A0;
+  border-radius: 8px;
+  padding: 1rem 1.1rem;
+}
+
+.draft-status-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.5rem;
+  margin-bottom: 0.6rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--day-gold-text);
+}
+
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  line-height: 1.3;
+  white-space: nowrap;
+}
+
+.status-pill--wait {
+  background: var(--day-gold-wash);
+  color: var(--day-gold-text);
+  border: 1px solid #E8D08F;
+}
+
+.status-pill--ok {
+  background: var(--day-green-bg);
+  color: var(--day-green);
+  border: 1px solid var(--day-green-border);
+}
+
+.status-pill--warn {
+  background: var(--day-rust-bg);
+  color: var(--day-rust);
+  border: 1px solid var(--day-rust-border);
+}
+
+.draft-text {
+  font-size: 0.9375rem;
+  line-height: 1.58;
+  color: var(--day-ink);
+  margin: 0 0 1rem;
+}
+
+.draft-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1rem;
+}
+
+.mock-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.6rem 1.1rem;
+  border-radius: 6px;
+  font-family: var(--day-sans);
+  font-size: 0.875rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.15s ease, color 0.15s ease, border-color 0.15s ease;
+}
+
+.mock-btn--approve {
+  background: var(--day-ink);
+  color: #FFFFFF;
+  border: 1px solid var(--day-ink);
+}
+
+.mock-btn--approve:hover {
+  background: #232B4D;
+}
+
+.mock-btn--approve.is-approved {
+  background: var(--day-green);
+  border-color: var(--day-green);
+}
+
+.mock-btn--ghost {
+  background: transparent;
+  color: var(--day-ink-soft);
+  border: 1px solid var(--day-rule-strong);
+}
+
+.mock-btn--ghost:hover {
+  color: var(--day-ink);
+  border-color: var(--day-ink);
+}
+
+.draft-guard-note {
+  flex-basis: 100%;
+  margin-left: 0;
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: var(--day-ink-muted);
+}
+
+/* ==========================================================================
+   The Adjuster's Day — Story Chapters
+   ========================================================================== */
+.day-chapter {
+  padding: clamp(3rem, 6.5vw, 5.5rem) 0;
+  border-top: 1px solid var(--day-rule);
+}
+
+.day-chapter--parchment {
+  background: var(--day-parchment);
+}
+
+.chapter-time {
+  font-family: var(--day-serif);
+  font-style: italic;
+  font-size: 1rem;
+  color: var(--day-gold-text);
+  margin: 0 0 0.75rem;
+}
+
+.chapter-heading {
+  font-family: var(--day-serif);
+  font-weight: 700;
+  font-size: clamp(1.6rem, 2.8vw, 2.25rem);
+  line-height: 1.24;
+  letter-spacing: -0.02em;
+  color: var(--day-ink);
+  margin: 0 0 1rem;
+}
+
+.chapter-body {
+  font-size: 1.03125rem;
+  line-height: 1.7;
+  color: var(--day-ink-soft);
+  margin: 0;
+  max-width: 52ch;
+}
+
+.chapter-body + .chapter-body {
+  margin-top: 0.9rem;
+}
+
+/* Layout A: Text left (5), Moment right (7) */
+.split-5-7 {
+  display: grid;
+  grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  gap: clamp(2rem, 4.5vw, 4.5rem);
+  align-items: center;
+}
+
+/* Layout B: Moment left (7), Text right (5) */
+.split-7-5 {
+  display: grid;
+  grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  gap: clamp(2rem, 4.5vw, 4.5rem);
+  align-items: center;
+}
+
+/* Layout C: Wide editorial intro + generous full-measure product moment */
+.chapter-wide-intro {
+  max-width: 680px;
+  margin-bottom: clamp(1.75rem, 3.5vw, 2.5rem);
+}
+
+.chapter-wide-intro .chapter-body {
+  max-width: 60ch;
+}
+
+/* Layout D: Balanced 6/6 closing beat of the day */
+.split-6-6 {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: clamp(2rem, 4.5vw, 4.5rem);
+  align-items: center;
+}
+
+/* Proposed claim & structured rows inside moments */
+.file-row-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  margin: 1rem 0 1.25rem;
+}
+
+.file-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.85rem 1rem;
+  background: #FAF9F6;
+  border: 1px solid var(--day-rule);
+  border-radius: 7px;
+  font-size: 0.9375rem;
+}
+
+.file-row strong {
+  color: var(--day-ink);
+  font-weight: 600;
+}
+
+.file-row-sub {
+  display: block;
+  font-size: 0.875rem;
+  color: var(--day-ink-muted);
+  margin-top: 0.15rem;
+}
+
+.moment-footnote {
+  margin: 0.85rem 0 0;
+  font-size: 0.875rem;
+  color: var(--day-ink-muted);
+}
+
+/* Photo scan block inside Midday moment */
+.photo-scan-strip {
+  margin-top: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--day-rule);
+}
+
+.photo-scan-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 0.75rem;
+  margin-bottom: 0.5rem;
+  font-size: 0.9375rem;
+}
+
+.photo-scan-head strong {
+  color: var(--day-ink);
+}
+
+.photo-scan-note {
+  font-size: 0.9375rem;
+  color: var(--day-ink-soft);
+  margin: 0;
+}
+
+/* Chip conversation inside Afternoon moment */
+.chip-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.chip-q {
+  padding: 0.95rem 1.1rem;
+  background: #FAF9F6;
+  border: 1px solid var(--day-rule);
+  border-radius: 8px;
+  font-size: 0.9375rem;
+  color: var(--day-ink);
+  margin-bottom: 0.85rem;
+}
+
+.chip-q-label,
+.chip-a-label {
+  display: block;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  color: var(--day-ink-muted);
+  margin-bottom: 0.25rem;
+}
+
+.chip-a {
+  padding: 1rem 1.1rem;
+  background: #FFFFFF;
+  border: 1px solid var(--day-rule-strong);
+  border-radius: 8px;
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: var(--day-ink);
+}
+
+.chip-pending {
+  padding: 1.1rem;
+  background: #FDFBF5;
+  border: 1px solid #EBD7A0;
+  border-radius: 8px;
+}
+
+.chip-pending-title {
+  font-weight: 600;
+  font-size: 0.9375rem;
+  color: var(--day-ink);
+  margin: 0 0 0.35rem;
+}
+
+.chip-pending-desc {
+  font-size: 0.875rem;
+  color: var(--day-ink-soft);
+  margin: 0 0 1rem;
+  line-height: 1.55;
+}
+
+/* ==========================================================================
+   Proof Section — Moved down from hero; no 3 equal cards, no left-rule quote
+   ========================================================================== */
+.proof-section {
+  padding: clamp(3.5rem, 7vw, 6rem) 0;
+  border-top: 1px solid var(--day-rule);
+  background: var(--day-paper);
+}
+
+.proof-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: clamp(2.5rem, 5vw, 5rem);
+  align-items: start;
+}
+
+.proof-stat-figure {
+  font-family: var(--day-serif);
+  font-weight: 700;
+  font-size: clamp(2.75rem, 5.5vw, 4.25rem);
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  color: var(--day-ink);
+  margin: 0.5rem 0 0.35rem;
+}
+
+.proof-stat-unit {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--day-gold-text);
+  margin: 0 0 1rem;
+}
+
+.proof-stat-note {
+  font-size: 1rem;
+  line-height: 1.65;
+  color: var(--day-ink-soft);
+  margin: 0;
+  max-width: 46ch;
+}
+
+.proof-quote-wrap {
+  padding-top: 0.5rem;
+}
+
+.proof-quote-mark {
+  font-family: var(--day-serif);
+  font-size: 3.5rem;
+  line-height: 0.7;
+  color: var(--day-gold);
+  margin-bottom: 0.65rem;
+  user-select: none;
+}
+
+.proof-quote {
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+.proof-quote p {
+  font-family: var(--day-serif);
+  font-size: clamp(1.3rem, 2.2vw, 1.65rem);
+  line-height: 1.45;
+  color: var(--day-ink);
+  margin: 0 0 1rem;
+}
+
+.proof-quote footer {
+  font-family: var(--day-sans);
+  font-size: 0.9375rem;
+  font-weight: 500;
+  color: var(--day-ink-muted);
+}
+
+/* ==========================================================================
+   Offer, Privacy & Closing CTA (Warm paper canvas, no navy CTA band)
+   ========================================================================== */
+.offer-section {
+  padding: clamp(3.5rem, 7vw, 6rem) 0 clamp(4rem, 7vw, 6.25rem);
+  border-top: 1px solid var(--day-rule);
+}
+
+.offer-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr);
+  gap: clamp(2rem, 5vw, 4.5rem);
+  align-items: start;
+  padding-bottom: clamp(2.5rem, 5vw, 4rem);
+  border-bottom: 1px solid var(--day-rule);
+}
+
+.offer-price-line {
+  font-family: var(--day-serif);
+  font-weight: 700;
+  font-size: clamp(1.9rem, 3.2vw, 2.65rem);
+  line-height: 1.2;
+  color: var(--day-ink);
+  margin: 0 0 1rem;
+}
+
+.offer-price-line span {
+  font-size: 0.56em;
+  font-weight: 400;
+  color: var(--day-ink-soft);
+}
+
+.offer-details {
+  font-size: 1rem;
+  line-height: 1.68;
+  color: var(--day-ink-soft);
+  margin: 0 0 0.85rem;
+  max-width: 52ch;
+}
+
+.offer-meta {
+  font-size: 0.9375rem;
+  color: var(--day-ink-muted);
+  margin: 0 0 1.15rem;
+}
+
+.privacy-panel {
+  padding: 1.5rem 1.6rem;
+  background: var(--day-surface);
+  border: 1px solid var(--day-rule);
+  border-radius: 10px;
+}
+
+.privacy-heading {
+  font-family: var(--day-serif);
+  font-weight: 700;
+  font-size: 1.125rem;
+  color: var(--day-ink);
+  margin: 0 0 0.75rem;
+}
+
+.privacy-text {
+  font-size: 0.9375rem;
+  line-height: 1.65;
+  color: var(--day-ink-soft);
+  margin: 0 0 0.9rem;
+}
+
+.privacy-text:last-child {
+  margin-bottom: 0;
+}
+
+.closing-cta {
+  padding-top: clamp(2.5rem, 5vw, 3.75rem);
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem 2.5rem;
+}
+
+.closing-heading {
+  font-family: var(--day-serif);
+  font-weight: 700;
+  font-size: clamp(1.55rem, 2.8vw, 2.2rem);
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+  margin: 0 0 0.35rem;
+  color: var(--day-ink);
+}
+
+.closing-sub {
+  font-size: 1rem;
+  color: var(--day-ink-soft);
+  margin: 0;
+}
+
+.closing-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.5rem;
+}
+
+/* ==========================================================================
+   Editorial Footer
+   ========================================================================== */
+.site-footer {
+  background: var(--day-parchment);
+  border-top: 1px solid var(--day-rule);
+  padding: 3.25rem 0 2.5rem;
+  color: var(--day-ink-soft);
+}
+
+.footer-top {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) repeat(2, minmax(0, 0.8fr));
+  gap: 2.5rem;
+  padding-bottom: 2.25rem;
+  border-bottom: 1px solid var(--day-rule);
+}
+
+.footer-logo-img {
+  height: 30px;
+  width: auto;
+  margin-bottom: 0.85rem;
+}
+
+.footer-desc {
+  font-size: 0.9375rem;
+  line-height: 1.6;
+  color: var(--day-ink-soft);
+  margin: 0 0 1.1rem;
+  max-width: 34ch;
+}
+
+.footer-social {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+}
+
+.footer-social-link {
+  color: var(--day-ink-muted);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border: 1px solid var(--day-rule-strong);
+  border-radius: 6px;
+  transition: color 0.15s ease, border-color 0.15s ease;
+}
+
+.footer-social-link:hover {
+  color: var(--day-ink);
+  border-color: var(--day-ink);
+}
+
+.footer-nav-col {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.footer-nav-title {
+  font-weight: 600;
+  font-size: 0.875rem;
+  color: var(--day-ink);
+  margin-bottom: 0.25rem;
+}
+
+.footer-nav-link {
+  text-decoration: none;
+  font-size: 0.9375rem;
+  color: var(--day-ink-soft);
+  width: fit-content;
+}
+
+.footer-nav-link:hover {
+  color: var(--day-ink);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.footer-bottom {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+  padding-top: 1.5rem;
+  font-size: 0.875rem;
+  color: var(--day-ink-muted);
+}
+
+/* ==========================================================================
+   Subtle Motion (added last, respects prefers-reduced-motion)
+   ========================================================================== */
+.js-reveal {
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.45s ease, transform 0.45s ease;
+}
+
+.js-reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .js-reveal,
+  .js-reveal.is-visible {
+    opacity: 1;
+    transform: none;
+    transition: none;
+  }
+  .btn-primary,
+  .mock-btn {
+    transition: none;
+  }
+}
+
+/* ==========================================================================
+   Dedicated Phone & Tablet Layout (390px designed on its own terms)
+   ========================================================================== */
+@media (max-width: 960px) {
+  .hero-grid,
+  .split-5-7,
+  .split-7-5,
+  .split-6-6,
+  .chip-grid,
+  .proof-grid,
+  .offer-grid {
+    grid-template-columns: 1fr;
+  }
+
+  /* On phone/tablet, put the story text before the product moment in reversed chapters */
+  .split-7-5 .chapter-copy {
+    order: -1;
+  }
+
+  .footer-top {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .footer-brand {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 720px) {
+  .nav-links {
+    display: none;
+  }
+
+  .mobile-toggle {
+    display: inline-flex;
+  }
+
+  .nav-bar {
+    height: 62px;
+    gap: 0.5rem;
+  }
+
+  .brand-logo-img {
+    height: 24px;
+  }
+
+  .btn-nav {
+    font-size: 0.78rem;
+    padding: 0.5rem 0.75rem;
+  }
+
+  .announce-inner {
+    font-size: 0.72rem;
+    min-height: 34px;
+    padding: 0.35rem 0.5rem;
+  }
+
+  .announce-dot {
+    margin: 0 0.32rem;
+  }
+
+  .hero-section {
+    padding: 1.75rem 0 2.75rem;
+  }
+
+  .hero-title {
+    font-size: 1.95rem;
+    line-height: 1.18;
+    margin-bottom: 1rem;
+  }
+
+  .hero-promise {
+    text-decoration-thickness: 3px;
+    text-underline-offset: 4px;
+  }
+
+  .hero-lead {
+    font-size: 1rem;
+    margin-bottom: 1.35rem;
+  }
+
+  .hero-cta-row {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0.85rem;
+  }
+
+  .hero-cta-row .btn-primary {
+    width: 100%;
+    padding: 0.9rem 1.25rem;
+  }
+
+  .hero-cta-row .text-link {
+    text-align: center;
+  }
+
+  .moment-head {
+    padding: 0.75rem 1rem;
+    flex-wrap: wrap;
+  }
+
+  .moment-body {
+    padding: 1rem;
+  }
+
+  .draft-actions {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .draft-guard-note {
+    margin-left: 0;
+    text-align: center;
+  }
+
+  .file-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 0.45rem;
+  }
+
+  .closing-actions {
+    width: 100%;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .closing-actions .btn-primary {
+    width: 100%;
+  }
+
+  .closing-actions .text-link {
+    text-align: center;
+  }
+
+  .footer-top {
+    grid-template-columns: 1fr;
+    gap: 1.75rem;
+  }
+}
