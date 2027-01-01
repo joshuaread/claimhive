@@ -92,3 +92,13 @@ body.has-launch-banner .hg-pile-sticky {
     top: calc(var(--hg-nav-h) + 34px);
   }
 }
+
+html:has(body.has-launch-banner) {
+  scroll-padding-top: calc(var(--hg-nav-h) + 36px + 20px);
+}
+
+@media (max-width: 720px) {
+  html:has(body.has-launch-banner) {
+    scroll-padding-top: calc(var(--hg-nav-h) + 34px + 20px);
+  }
+}
