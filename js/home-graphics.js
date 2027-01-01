@@ -174,13 +174,6 @@
       prog.style.width = Math.min(100, t / END * 100) + '%';
     }
 
-    /* Scale the fixed 1000x620 stage to the board width; phones use the vertical flow instead. */
-    var phone = window.matchMedia('(max-width: 720px)');
-    function fit() { stage.style.transform = phone.matches ? '' : 'scale(' + (box.clientWidth / 1000) + ') translateY(-12px)'; }
-    addEventListener('resize', fit);
-    if (window.ResizeObserver) new ResizeObserver(fit).observe(box);
-    fit();
-
     /* Playback clock that can pause off screen and resume where it stopped. */
     var raf = null, t0 = 0, elapsed = 0, playing = false, started = false, finished = false, inView = false;
     function tick(ts) {
@@ -201,7 +194,6 @@
     }
     function play() { pause(); elapsed = 0; started = true; finished = false; resume(); }
     function showFinal() { pause(); started = true; finished = true; setAt(99); }
-    window.__chsSeek = function (t) { pause(); started = true; finished = t >= END; elapsed = t; setAt(t); };
 
     function sync() {
       if (reduced()) { showFinal(); return; }
@@ -223,20 +215,28 @@
       else if (reduceQuery.addListener) reduceQuery.addListener(onPref);
     }
 
-    /* Video modal, as on the previous homepage: the video loads only when asked for. */
+    /* Video modal: the video loads only when asked for. Without JavaScript,
+       the Watch link opens the video file directly. */
     var modal = document.getElementById('chxModal'), vid = document.getElementById('chxVid'),
       watchBtn = document.getElementById('chxWatch'), xbtn = document.getElementById('chxClose'), opener;
-    if (modal && vid && watchBtn && xbtn) {
+    if (modal && vid && watchBtn && xbtn && typeof modal.showModal === 'function') {
+      watchBtn.setAttribute('aria-haspopup', 'dialog');
       watchBtn.addEventListener('click', function (e) {
+        if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+        e.preventDefault();
         opener = e.currentTarget;
         if (!vid.getAttribute('src')) vid.src = vid.getAttribute('data-src');
-        modal.classList.add('open'); xbtn.focus();
+        if (!modal.open) modal.showModal();
+        xbtn.focus();
         if (vid.play) vid.play().catch(function () {});
       });
-      var close = function () { modal.classList.remove('open'); vid.pause(); if (opener) opener.focus(); };
+      var close = function () { if (modal.open) modal.close(); };
       xbtn.addEventListener('click', close);
       modal.addEventListener('click', function (e) { if (e.target === modal) close(); });
-      addEventListener('keydown', function (e) { if (e.key === 'Escape' && modal.classList.contains('open')) close(); });
+      modal.addEventListener('close', function () {
+        vid.pause();
+        if (opener) opener.focus();
+      });
     }
   })();
 })();
