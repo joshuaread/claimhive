@@ -217,10 +217,21 @@
   ]
 }
   </script>
+  <link rel="stylesheet" href="css/launch-banner.css">
 </head>
 
-<body>
+<body class="has-launch-banner">
   <a class="hg-skip" href="#main">Skip to content</a>
+
+  <div class="announce-bar" role="region" aria-label="Launch announcement">
+    <div class="announce-inner">
+      <span>Now open</span>
+      <span class="announce-dot" aria-hidden="true">·</span>
+      <span>Launched Jan 1, 2027</span>
+      <span class="announce-dot" aria-hidden="true">·</span>
+      <span class="announce-strong">Free for 60 days</span>
+    </div>
+  </div>
 
   <!-- Stroke icon sprite (consistent 1.75px line weight, currentColor) -->
   <svg class="hg-sprite" aria-hidden="true" focusable="false">
@@ -335,7 +346,7 @@
                 <span class="hg-btn__arrow" aria-hidden="true">&rarr;</span>
               </a>
               <div class="hg-hero__terms hg-btn--full">
-                <p class="hg-hero__rate">Connect Gmail, confirm the claims ClaimHive proposes, and approve each drafted reply.</p>
+                <p class="hg-hero__rate">ClaimHive scans your Gmail and can create claims automatically. Other claims it finds are proposed for you to confirm or dismiss. You approve each drafted reply.</p>
                 <p class="hg-hero__rate">Your price stays locked as long as you stay subscribed. From June 1, 2027, new subscribers pay $80 per seat per month plus AI usage.</p>
               </div>
             </div>
@@ -1000,8 +1011,8 @@
                 <use href="#i-inbox" />
               </svg></div>
             <p class="hg-matrix__name">Claims from your inbox</p>
-            <p class="hg-matrix__desc">Connect Gmail and ClaimHive finds active claims in your inbox for you. Review
-              the list and click to add them.</p>
+            <p class="hg-matrix__desc">Connect Gmail and ClaimHive can create claims automatically. Other claims it
+              finds are proposed for you to confirm or dismiss.</p>
           </li>
           <li class="hg-matrix__item">
             <div class="hg-matrix__top"><svg class="hg-matrix__icon" aria-hidden="true">
@@ -1250,7 +1261,7 @@
         <div class="hg-offer__facts">
           <p class="hg-offer__fact">
             <span class="hg-offer__fact-num">Getting started</span>
-            Connect Gmail, confirm the claims ClaimHive proposes, and approve each drafted reply.
+            ClaimHive scans your Gmail and can create claims automatically. Other claims it finds are proposed for you to confirm or dismiss. You approve each drafted reply.
           </p>
           <p class="hg-offer__fact">
             <span class="hg-offer__fact-num">AI usage estimate</span>
