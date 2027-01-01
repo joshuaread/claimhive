@@ -51,7 +51,24 @@
 .hg-hive text {
   font-family: var(--day-sans);
 }
-.hg-hive .hg-soon-split { display: none; }
+.hg-hive .hg-text-soft { fill: var(--day-ink-soft); }
+.hg-hive .hg-text-gold { fill: var(--day-gold-text); }
+
+/* Availability labels use two lines inside the three coming-soon hexagons.
+   Move their icons and titles up to leave room for both lines. */
+.hg-hive text[font-size="9"],
+.hg-hive text[font-size="9.5"],
+.hg-hive text[font-size="10"] { font-size: 11px; }
+.hg-hive #node-growth circle, .hg-hive #node-growth path,
+.hg-hive #node-weather circle, .hg-hive #node-weather polygon:not(.hex-outline), .hg-hive #node-weather path,
+.hg-hive #node-portal circle, .hg-hive #node-portal path,
+.hg-hive #node-growth text[font-size="13.5"],
+.hg-hive #node-weather text[font-size="13.5"],
+.hg-hive #node-portal text[font-size="13.5"],
+.hg-hive #node-growth text[font-size="9"],
+.hg-hive #node-weather text[font-size="9"],
+.hg-hive #node-portal text[font-size="9"] { transform: translateY(-20px); }
+.hg-hive .hg-soon { font-size: 12px; letter-spacing: 0; }
 .hg-hive .plane-bg { opacity: 0.85; }
 .hg-hive .plane-tier1 { filter: drop-shadow(0 8px 20px rgba(20, 25, 46, 0.07)); }
 .hg-hive .plane-tier2 { filter: drop-shadow(0 12px 28px rgba(20, 25, 46, 0.09)); }
@@ -113,16 +130,20 @@
   .hg-hive text[font-size="10"] { display: none; }
   .hg-hive text[font-size="13.5"],
   .hg-hive text[font-size="14.5"] { font-size: 19px; }
+  /* Phones: trim the empty margins around the diagram so its labels render larger. */
+  .hg-hive .hero-hub-stage { aspect-ratio: 448 / 508; overflow: hidden; }
+  .hg-hive .hub-3d-plane {
+    left: -14.732143%;
+    top: -3.149606%;
+    right: auto;
+    bottom: auto;
+    width: 129.464286%;
+    height: 106.299213%;
+  }
   /* "Coming soon" on phones: two stacked lines at a readable size. */
-  .hg-hive .hg-soon-full { display: none; }
-  .hg-hive .hg-soon-split { display: inline; font-size: 23px; letter-spacing: 0; }
-  .hg-hive #node-growth text[font-size="13.5"],
-  .hg-hive #node-weather text[font-size="13.5"],
-  .hg-hive #node-portal text[font-size="13.5"] { transform: translateY(-12px); }
-  .hg-hive #node-growth circle, .hg-hive #node-growth path,
-  .hg-hive #node-weather circle, .hg-hive #node-weather polygon, .hg-hive #node-weather path,
-  .hg-hive #node-portal circle, .hg-hive #node-portal path { transform: translateY(-8px); }
-  .hg-hive .hg-soon-split { transform: translateY(-8px); }
+  .hg-hive .hg-soon { font-size: 20px; letter-spacing: 0; transform: translateY(-10px); }
+  .hg-hive .hg-soon tspan:last-child { transform: translateY(7px); }
+  .hg-hive #node-backoffice text[font-size="15"] { font-size: 18px; }
   .hg-hive .hex-center text[font-size="14.5"] { transform: translateY(8px); }
   .hg-hive #node-chip text[font-size="14.5"] { transform: translateY(8px); }
   .hg-hive #node-backoffice text[font-size="13.5"],
@@ -198,6 +219,7 @@
   border-radius: 6px;
   border: 1px solid transparent;
   cursor: pointer;
+  text-decoration: none;
 }
 .chs-btn.gold { background: var(--day-gold); border-color: #C28E12; color: var(--day-ink); }
 .chs-btn.gold:hover { background: var(--day-gold-hover); }
@@ -213,8 +235,9 @@
 }
 .chs-prog { height: 2px; background: var(--chs-line); }
 .chs-prog b { display: block; height: 100%; width: 0; background: linear-gradient(90deg, var(--day-gold-hover), var(--day-gold)); }
-.chs-stagebox { position: relative; width: 100%; aspect-ratio: 1000 / 596; }
-.chs-stage { position: absolute; left: 0; top: 0; width: 1000px; height: 620px; transform-origin: 0 0; }
+.chs-stagebox { position: relative; width: 100%; aspect-ratio: 1000 / 617; container-type: inline-size; }
+/* Scale with or without JavaScript. Phones use the vertical flow below. */
+.chs-stage { position: absolute; left: 0; top: 0; width: 1000px; height: 620px; transform-origin: 0 0; transform: scale(calc(100cqw / 1000px)) translateY(-12px); }
 .chs-svg { position: absolute; inset: 0; width: 1000px; height: 620px; overflow: visible; }
 .chs-e { fill: none; stroke: var(--day-gold); stroke-opacity: 0.24; stroke-width: 1.4; transition: stroke-opacity 0.4s; }
 .chs-e.on { stroke-opacity: 0.85; stroke-width: 2; }
@@ -240,7 +263,7 @@
   text-transform: uppercase;
   padding: 5px 9px;
   background: rgba(217, 162, 27, 0.07);
-  color: var(--chs-mute);
+  color: var(--chs-body);
   border-bottom: 1px solid var(--chs-line);
   transition: background 0.35s, color 0.35s;
 }
@@ -356,8 +379,9 @@
 }
 
 /* Video modal */
-.chs-modal { position: fixed; inset: 0; background: rgba(15, 18, 31, 0.88); display: none; place-items: center; z-index: 2100; padding: 20px; }
-.chs-modal.open { display: grid; }
+.chs-modal { position: fixed; inset: 0; width: 100%; height: 100%; max-width: none; max-height: none; margin: 0; border: 0; color: inherit; background: rgba(15, 18, 31, 0.88); display: none; place-items: center; z-index: 2100; padding: 20px; }
+.chs-modal[open] { display: grid; }
+.chs-modal::backdrop { background: transparent; }
 .chs-modal video { width: min(1100px, 100%); border-radius: 10px; background: #000; }
 .chs-x { position: absolute; top: 14px; right: 20px; background: none; border: 0; color: #fff; font-size: 34px; cursor: pointer; }
 .chs-x:focus-visible { outline: 2px solid var(--day-gold); outline-offset: 2px; }
@@ -417,4 +441,24 @@
     animation: none !important;
     transition: none !important;
   }
+}
+
+/* Reduced motion: keep every completed node visible and put the summary below the board. */
+@media (prefers-reduced-motion: reduce) {
+  .chs-stagebox { display: flex; flex-direction: column; aspect-ratio: auto; }
+  .chs-stagebox::before { content: ""; display: block; flex: none; width: 100%; aspect-ratio: 1000 / 617; }
+  .chs-pay { display: none; }
+  .chs-pay.on {
+    position: static;
+    display: grid;
+    padding: 16px;
+    background: none;
+    border-top: 1px solid var(--chs-line);
+    opacity: 1;
+  }
+  .chs-pay.on .chs-pc { padding: 16px 20px; box-shadow: none; transform: none; }
+  .chs-pay .chs-ring { width: 36px; height: 36px; margin-bottom: 10px; font-size: 20px; }
+}
+@media (prefers-reduced-motion: reduce) and (max-width: 720px) {
+  .chs-stagebox::before { display: none; }
 }
