@@ -1655,7 +1655,7 @@ a {
 }
 
 
-/* Photo slots: hidden until a picture is inserted. CSS alone enables populated slots without JavaScript. */
+/* Photo slots: displayed when a picture is present, including without JavaScript. */
 .photo-slot {
   display: none;
   position: relative;
@@ -1690,10 +1690,6 @@ a {
   border-radius: 0;
 }
 
-.photo-slot--storm {
-  margin-top: 0;
-}
-
 .photo-slot--paid {
   margin-top: 0;
   margin-bottom: clamp(2rem, 4vw, 3.5rem);
@@ -1711,6 +1707,22 @@ a {
   .photo-slot:not(.photo-slot--wide) {
     border-radius: 8px;
   }
+}
+
+/* Quiet label identifying generated scenes as illustrations. */
+.photo-caption {
+  position: absolute;
+  right: 12px;
+  bottom: 12px;
+  z-index: 1;
+  padding: 3px 8px;
+  border-radius: 4px;
+  background: var(--day-paper);
+  color: var(--day-ink-soft);
+  font-family: var(--day-sans);
+  font-size: 0.75rem;
+  line-height: 1.4;
+  pointer-events: none;
 }
 
 /* Scroll motion: opacity and transforms only. */
@@ -1742,7 +1754,7 @@ a {
     animation-play-state: paused;
   }
 
-  .photo-slot--storm.photo-started img,
+  .photo-slot--morning.photo-started img,
   .photo-slot--closing.photo-started img {
     animation-name: day-photo-drift-reverse;
   }
