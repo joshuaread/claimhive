@@ -583,3 +583,21 @@
     white-space: nowrap;
   }
 }
+
+/* Keep the sample due date on the same number of lines as the fallback
+   when the visitor's date uses a longer weekday or month. */
+@media (min-width: 344px) and (max-width: 407px) {
+  .deadline-body {
+    padding-left: max(0px, calc((100% - 19.5rem) / 2));
+    padding-right: max(0px, calc((100% - 19.5rem) / 2));
+  }
+}
+@media (min-width: 322px) and (max-width: 343px) {
+  .deadline-body {
+    padding-left: 0;
+    padding-right: 0;
+  }
+  .deadline-date {
+    font-size: 1.125rem;
+  }
+}
