@@ -27,13 +27,12 @@
   <!-- Typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"></noscript>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap"></noscript>
 
   <!-- Core Stylesheets -->
-  <link rel="stylesheet" href="css/tokens.css">
-  <link rel="stylesheet" href="css/components.css">
-  <link rel="stylesheet" href="css/site.css">
+  <link rel="stylesheet" href="css/home-day.css">
+  <link rel="stylesheet" href="css/pages-day.css">
 
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
@@ -56,7 +55,7 @@
         "url": "https://claimhive.app/assets/claim-hive-logo.png"
       },
       "email": "hello@claimhive.app",
-      "description": "ClaimHive is an AI command center and CRM for licensed U.S. public adjusting firms. Beta is open.",
+      "description": "ClaimHive is an AI command center and CRM for licensed U.S. public adjusting firms. Now open.",
       "sameAs": [
         "https://www.linkedin.com/company/claimhive/",
         "https://x.com/ClaimHiveApp",
@@ -70,7 +69,7 @@
       "url": "https://claimhive.app",
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Web",
-      "description": "ClaimHive is the AI command center and CRM built with working public adjusters. Beta is open. ClaimHive costs $60 per seat per month plus AI usage. Your price stays locked as long as you stay subscribed. From June 1, 2027, new subscribers pay $80 per seat per month plus AI usage.",
+      "description": "ClaimHive is the AI command center and CRM built with working public adjusters. Now open. ClaimHive costs $60 per seat per month plus AI usage. Your price stays locked as long as you stay subscribed. From June 1, 2027, new subscribers pay $80 per seat per month plus AI usage.",
       "offers": {
         "@type": "Offer",
         "price": "60",
@@ -85,7 +84,7 @@
       "@type": "WebPage",
       "@id": "https://claimhive.app/pricing#webpage",
       "url": "https://claimhive.app/pricing",
-      "name": "Pricing \u2014 $60/Seat + AI Usage | ClaimHive",
+      "name": "Pricing — $60/Seat + AI Usage | ClaimHive",
       "description": "Simple, honest pricing for public adjusting firms. $60 per seat per month plus AI usage. Your price stays locked as long as you stay subscribed.",
       "isPartOf": {
         "@id": "https://claimhive.app/#organization"
@@ -103,15 +102,7 @@
           "name": "What counts as AI usage?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Tokens measure the compute work ClaimHive's AI does for your firm\u2014Chip drafting demands, reading carrier policies, parsing checks, and sorting storm photos. Light users use few; power users pay only for the volume they generate. Costs are fractions of a cent per action."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Will I see my usage clearly?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Live usage telemetry is visible in your settings by seat and by tool. You can set spend alerts or hard caps per adjuster so there is zero ambiguity."
+            "text": "AI usage is the compute work ClaimHive's AI does for your firm, such as Chip and drafted replies. It is billed as AI usage, on top of the $60 seat price."
           }
         },
         {
@@ -119,7 +110,7 @@
           "name": "Can my price change?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "ClaimHive is $60 per seat per month plus AI usage. Your price stays locked as long as you stay subscribed. From June 1, 2027, new subscribers pay $80 per seat per month plus AI usage. Firms in the Beta also get a starting balance of complimentary AI tokens."
+            "text": "ClaimHive is $60 per seat per month plus AI usage. Your price stays locked as long as you stay subscribed. From June 1, 2027, new subscribers pay $80 per seat per month plus AI usage."
           }
         },
         {
@@ -129,14 +120,6 @@
             "@type": "Answer",
             "text": "No. Billing is month to month. You can cancel at any time."
           }
-        },
-        {
-          "@type": "Question",
-          "name": "How does enterprise pricing work?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Firms with 11 or more seats receive custom pooled token allowances, dedicated data migration specialists, and custom integrations tailored to your caseload."
-          }
         }
       ]
     }
@@ -144,21 +127,22 @@
 }
   </script>
 </head>
+<body class="home-day page-day">
+  <a href="#main-content" class="skip-link">Skip to content</a>
 
-<body class="bg-serene">
-
-  <!-- TOP ASSURANCE / SCARCITY STRIP -->
-  <div class="top-assurance-bar">
-    <span class="hide-mobile">Beta: Open &nbsp;•&nbsp;</span>
-    <span>NOW OPEN / LAUNCHED JAN 1, 2027</span>
-    &nbsp;•&nbsp;
-    <span class="highlight">✦ CLAIM CRM, CHIP AND BACK OFFICE INCLUDED • NO PUBLIC MODEL TRAINING</span>
+  <div class="announce-bar" role="region" aria-label="Launch announcement">
+    <div class="announce-inner">
+      <span>Now open</span>
+      <span class="announce-dot" aria-hidden="true">·</span>
+      <span>Launched Jan 1, 2027</span>
+      <span class="announce-dot" aria-hidden="true">·</span>
+      <span class="announce-strong">Free for 60 days</span>
+    </div>
   </div>
 
-  <!-- STICKY SITE HEADER -->
   <header class="site-header">
-    <div class="container container-wide">
-      <nav class="nav-bar">
+    <div class="day-wrap">
+      <nav class="nav-bar" aria-label="Primary">
         <a href="/" class="brand-logo-link" aria-label="ClaimHive Home">
           <img src="assets/claim-hive-horizontal.svg" alt="ClaimHive" class="brand-logo-img" width="155" height="38">
         </a>
@@ -171,478 +155,95 @@
         </ul>
 
         <div class="nav-actions">
-          <a href="/request?cohort=beta" class="btn btn-sm btn-gold" data-cta-location="nav">
-            <span>Request beta access</span>
-            <span class="hive-star-icon">✦</span>
-          </a>
-          <button class="mobile-toggle" aria-label="Toggle Navigation">☰</button>
+          <a href="/request" class="btn-primary btn-nav" data-cta-location="nav">Start free for 60 days</a>
+          <button class="mobile-toggle" type="button" aria-label="Toggle Navigation" aria-controls="mobile-navigation" aria-expanded="false">☰</button>
         </div>
       </nav>
     </div>
   </header>
 
-  <!-- MOBILE MENU DRAWER -->
-  <div class="mobile-menu-drawer">
+  <nav class="mobile-menu-drawer" id="mobile-navigation" aria-label="Mobile navigation">
     <a href="/" class="nav-link">Home</a>
-    <a href="/product" class="nav-link">Product (Six Hubs)</a>
+    <a href="/product" class="nav-link">Product</a>
     <a href="/pricing" class="nav-link active">Pricing ($60 + AI usage)</a>
     <a href="/about" class="nav-link">About Us</a>
-    <div style="margin-top: 1.5rem;">
-      <a href="/request?cohort=beta" class="btn btn-lg btn-gold" style="width: 100%; text-align: center;" data-cta-location="mobile_nav">
-        Request beta access ✦
-      </a>
-    </div>
-  </div>
+    <a href="/request" class="btn-primary" data-cta-location="mobile_nav">Start free for 60 days</a>
+  </nav>
 
-  <!-- HERO SECTION -->
-  <section class="hero-spacious" style="padding-bottom: clamp(2.5rem, 5vw, 4.5rem); text-align: center;">
-    <div class="container container-narrow">
-      <h1 class="page-hero-title"
-        style="font-size: clamp(2.25rem, 4.5vw, 3.75rem); line-height: 1.15; color: var(--hive-ink); margin-bottom: 1.25rem; letter-spacing: -0.025em;">
-        Fair for everyone.<br>
-        <span class="font-editorial-italic" style="color: var(--hive-gold-deep); font-weight: 400;">Pay for what you
-          use.</span>
-      </h1>
-      <p class="page-hero-subtitle"
-        style="font-size: clamp(1.0625rem, 2vw, 1.25rem); color: var(--hive-text-secondary); max-width: 620px; margin: 0 auto 2rem; line-height: 1.65;">
-        One simple seat price, plus AI usage. No bloated plan tiers, no paying for features you never touch,
-        and zero fee surcharges.
-      </p>
-      <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 0.75rem;">
-        <a href="https://ops.claimhive.app/login" class="btn btn-lg btn-gold" data-cta-location="pricing_hero_start_free">
-          <span>Start free for 60 days</span>
-          <span class="hive-star-icon">✦</span>
-        </a>
-        <a href="/request?cohort=beta" class="btn btn-lg btn-outline" style="background: #FFFFFF; font-weight: 600; color: var(--hive-ink); border-color: var(--hive-border-strong);" data-cta-location="pricing_hero">
-          <span>Request beta access</span>
-        </a>
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="day-wrap">
+        <p class="page-kicker">Pricing</p>
+        <h1>Fair for everyone. <em>Pay for what you use.</em></h1>
+        <p class="page-lead">One simple seat price, plus AI usage.</p>
+        <div class="page-cta-row">
+          <a href="/request" class="btn-primary" data-cta-location="pricing_hero_start_free">Start free for 60 days</a>
+        </div>
+        <p class="page-note">Free for 60 days, then $60 per seat per month plus AI usage. Your price stays locked as long as you stay subscribed. From June 1, 2027, new subscribers pay $80 per seat per month plus AI usage.</p>
+        <p class="page-note">ClaimHive scans your Gmail and can create claims automatically. Other claims it finds are proposed for you to confirm or dismiss. You approve each drafted reply.</p>
+        <p class="page-note">Want help getting started? <a href="mailto:josh@claimhive.app?subject=Setup%20call">Ask for an optional 15-minute setup call</a> with Josh.</p>
       </div>
-      <p style="font-size: 0.8125rem; color: var(--hive-text-muted); margin: 0.875rem 0 0; line-height: 1.5;">Free for 60 days, then $60 per seat per month plus AI usage.</p>
-      <p style="font-size: 0.8125rem; color: var(--hive-text-muted); margin: 0.875rem 0 0; line-height: 1.5;">Your price stays locked as long as you stay subscribed. From June 1, 2027, new subscribers pay $80 per seat per month plus AI usage.</p>
-      <p style="font-size: 0.8125rem; color: var(--hive-text-muted); margin: 0.875rem 0 0; line-height: 1.5;">Connect Gmail, confirm the claims ClaimHive proposes, and approve each drafted reply.</p>
-      <p style="font-size: 0.8125rem; color: var(--hive-text-muted); margin: 0.875rem 0 0; line-height: 1.5;">Want help getting started? <a href="mailto:josh@claimhive.app?subject=Setup%20call">Ask for an optional 15-minute setup call</a> with Josh.</p>
-    </div>
-  </section>
+    </section>
 
-  <!-- TWO PRIMARY CARDS: PER SEAT & ESTIMATOR -->
-  <section class="section-spacious" style="padding-top: 0;">
-    <div class="container container-wide">
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 2rem;">
-
-        <!-- Card 1: Per Seat -->
-        <div
-          style="padding: clamp(2.5rem, 5vw, 3.5rem); border-radius: var(--hive-radius-2xl); background: #FFFFFF; border: 1.5px solid var(--hive-border-subtle); box-shadow: var(--hive-shadow-card); display: flex; flex-direction: column;">
-          <span
-            style="font-family: var(--hive-font-display); font-size: 0.8125rem; font-weight: 700; color: var(--hive-navy-900); text-transform: uppercase; letter-spacing: 0.06em; display: block; margin-bottom: 1rem;">
-            PER SEAT LICENSE
-          </span>
-          <div style="display: flex; align-items: baseline; gap: 0.75rem; margin-bottom: 0.25rem;">
-            <span
-              style="font-family: var(--hive-font-heading); font-size: clamp(3.5rem, 6vw, 4.75rem); font-weight: 700; color: var(--hive-navy-900); line-height: 1;">$60</span>
-            <span style="font-family: var(--hive-font-body); font-size: 1rem; color: var(--hive-text-secondary);">/ seat
-              / month</span>
+    <section class="section-day" style="padding-top: 0;">
+      <div class="day-wrap price-layout">
+        <div class="price-card js-reveal">
+          <p class="price-kicker">Per seat</p>
+          <p class="price-figure"><strong>$60</strong><span>/ seat / month</span></p>
+          <p class="price-plus">plus AI usage</p>
+          <ul>
+            <li>Included today: Claim CRM, leads CRM, Chip, Gmail reply drafts, document generation and Back Office (CFO hub, firm accounting, commissions, carrier checks).</li>
+            <li>Coming soon: Client Portal, Growth Hub.</li>
+            <li>Cancel any time.</li>
+          </ul>
+          <div class="price-actions">
+            <a href="/request" class="btn-primary" data-cta-location="pricing_card_start_free">Start free for 60 days</a>
           </div>
-          <p
-            style="font-family: var(--hive-font-display); font-size: 1.0625rem; color: var(--hive-gold-deep); font-weight: 700; margin-bottom: 2rem;">
-            plus AI usage
-          </p>
-          <div style="display: flex; flex-direction: column; gap: 1rem; margin-bottom: 2.5rem;">
-            <div style="display: flex; gap: 0.875rem; align-items: flex-start;"><svg width="20" height="18"
-                viewBox="0 0 34 30" style="flex-shrink: 0; margin-top: 3px" aria-hidden="true">
-                <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z" fill="var(--hive-gold-honey)"></path>
-              </svg><span
-                style="font-family: var(--hive-font-body); font-size: 0.9375rem; color: var(--hive-text-secondary); line-height: 1.55;"><strong>Included
-                  today:</strong> Claim CRM, leads CRM, Chip, Gmail reply drafts, document generation and Back
-                Office (CFO hub, firm accounting, commissions, carrier checks). Coming soon: Client Portal, Growth Hub.</span></div>
-            <div style="display: flex; gap: 0.875rem; align-items: flex-start;"><svg width="20" height="18"
-                viewBox="0 0 34 30" style="flex-shrink: 0; margin-top: 3px" aria-hidden="true">
-                <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z" fill="var(--hive-gold-honey)"></path>
-              </svg><span
-                style="font-family: var(--hive-font-body); font-size: 0.9375rem; color: var(--hive-text-secondary); line-height: 1.55;">Light
-                users pay less. Power users pay only for the AI workload they generate.</span></div>
-            <div style="display: flex; gap: 0.875rem; align-items: flex-start;"><svg width="20" height="18"
-                viewBox="0 0 34 30" style="flex-shrink: 0; margin-top: 3px" aria-hidden="true">
-                <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z" fill="var(--hive-gold-honey)"></path>
-              </svg><span
-                style="font-family: var(--hive-font-body); font-size: 0.9375rem; color: var(--hive-text-secondary); line-height: 1.55;">Usage
-                tracked live per seat and per tool—zero hidden surcharges or surprise bills.</span></div>
-          </div>
-          <div style="margin-top: auto; display: flex; flex-wrap: wrap; gap: 0.75rem;">
-            <a href="https://ops.claimhive.app/login" class="btn btn-navy btn-lg" style="flex: 1 1 14rem; text-align: center;" data-cta-location="pricing_card_start_free">
-              <span>Start free for 60 days</span>
-              <span class="hive-star-icon">✦</span>
-            </a>
-            <a href="/request?cohort=beta" class="btn btn-outline btn-lg" style="flex: 1 1 14rem; text-align: center; background: #FFFFFF; font-weight: 600; color: var(--hive-ink); border-color: var(--hive-border-strong);" data-cta-location="pricing_card">
-              <span>Request beta access</span>
-            </a>
-          </div>
-          <p style="font-size: 0.8125rem; color: var(--hive-text-muted); margin: 0.875rem 0 0; line-height: 1.5;">$1 per seat per month plus AI usage for firms approved into our marketing program. Applications open soon.</p>
+          <p class="program-line">$1 per seat per month plus AI usage for firms approved into our marketing program. Applications open soon.</p>
         </div>
-
-        <!-- Card 2: Interactive Seat & Usage Estimator -->
-        <div
-          style="padding: clamp(2.5rem, 5vw, 3.5rem); border-radius: var(--hive-radius-2xl); background: #FFFFFF; border: 1.5px solid var(--hive-border-subtle); box-shadow: var(--hive-shadow-card); display: flex; flex-direction: column;">
-          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 1.25rem;">
-            <span
-              style="font-family: var(--hive-font-display); font-size: 0.8125rem; font-weight: 700; color: var(--hive-navy-900); text-transform: uppercase; letter-spacing: 0.06em;">
-              TOTAL ESTIMATOR (SEATS + USAGE)
-            </span>
-            <span
-              style="font-size: 0.75rem; font-weight: 700; color: var(--hive-gold-deep); background: var(--hive-gold-50); border: 1px solid var(--hive-gold-200); padding: 0.25rem 0.65rem; border-radius: var(--hive-radius-pill);">
-              TRANSPARENT PASS-THROUGH
-            </span>
-          </div>
-
-          <!-- Step 1: Adjuster Seats -->
-          <div style="margin-bottom: 1.5rem;">
-            <label
-              style="display: block; font-family: var(--hive-font-display); font-size: 0.875rem; font-weight: 700; color: var(--hive-ink); margin-bottom: 0.5rem;">
-              1. Seats
-            </label>
-            <div style="display: flex; align-items: center; gap: 1rem;">
-              <button type="button" aria-label="Remove a seat" onclick="updateSeats(-1)" class="btn btn-outline"
-                style="width: 42px; height: 42px; padding: 0; border-radius: 50%; font-size: 1.25rem; line-height: 1; flex-shrink: 0; border-color: var(--hive-border-strong);">−</button>
-              <span id="seat-calc-count"
-                style="font-family: var(--hive-font-heading); font-size: 2.75rem; font-weight: 700; color: var(--hive-navy-900); min-width: 50px; text-align: center; font-variant-numeric: tabular-nums;">3</span>
-              <button type="button" aria-label="Add a seat" onclick="updateSeats(1)" class="btn btn-outline"
-                style="width: 42px; height: 42px; padding: 0; border-radius: 50%; font-size: 1.25rem; line-height: 1; flex-shrink: 0; border-color: var(--hive-border-strong);">+</button>
-              <span
-                style="font-family: var(--hive-font-display); font-size: 0.9375rem; font-weight: 600; color: var(--hive-text-secondary);">seats
-                ($60 each)</span>
-            </div>
-          </div>
-
-          <!-- Step 2: Caseload Intensity Selector -->
-          <div id="usage-intensity-section" style="margin-bottom: 1.75rem;">
-            <label
-              style="display: block; font-family: var(--hive-font-display); font-size: 0.875rem; font-weight: 700; color: var(--hive-ink); margin-bottom: 0.5rem;">
-              2. Expected AI Caseload Activity
-            </label>
-            <div
-              style="display: grid; grid-template-columns: repeat(3, 1fr); gap: 0.5rem; background: var(--hive-canvas); padding: 0.35rem; border-radius: var(--hive-radius-md); border: 1px solid var(--hive-border-subtle);">
-              <button type="button" class="usage-tier-btn active" data-tier="light" onclick="setUsageTier('light')"
-                style="border: none; background: #FFFFFF; color: var(--hive-navy-900); font-family: var(--hive-font-display); font-size: 0.8125rem; font-weight: 700; padding: 0.6rem 0.5rem; border-radius: var(--hive-radius-sm); cursor: pointer; box-shadow: 0 1px 3px rgba(0,0,0,0.08); transition: all 0.15s ease;">
-                Light<br><span
-                  style="font-size: 0.7rem; font-weight: 400; color: var(--hive-text-muted);">~$15/seat</span>
-              </button>
-              <button type="button" class="usage-tier-btn" data-tier="moderate" onclick="setUsageTier('moderate')"
-                style="border: none; background: transparent; color: var(--hive-text-secondary); font-family: var(--hive-font-display); font-size: 0.8125rem; font-weight: 600; padding: 0.6rem 0.5rem; border-radius: var(--hive-radius-sm); cursor: pointer; transition: all 0.15s ease;">
-                Active<br><span
-                  style="font-size: 0.7rem; font-weight: 400; color: var(--hive-text-muted);">~$28/seat</span>
-              </button>
-              <button type="button" class="usage-tier-btn" data-tier="heavy" onclick="setUsageTier('heavy')"
-                style="border: none; background: transparent; color: var(--hive-text-secondary); font-family: var(--hive-font-display); font-size: 0.8125rem; font-weight: 600; padding: 0.6rem 0.5rem; border-radius: var(--hive-radius-sm); cursor: pointer; transition: all 0.15s ease;">
-                High Cat<br><span
-                  style="font-size: 0.7rem; font-weight: 400; color: var(--hive-text-muted);">~$45/seat</span>
-              </button>
-            </div>
-            <div id="usage-tier-description"
-              style="margin-top: 0.5rem; font-size: 0.75rem; color: var(--hive-text-secondary); line-height: 1.45;">
-              5–10 active claims/month. Standard policy cross-referencing and claim status updates.
-            </div>
-          </div>
-
-          <!-- Total Calculation Display -->
-          <div id="seat-calc-standard"
-            style="background: var(--hive-gold-50); border: 1.5px solid var(--hive-gold-200); border-radius: var(--hive-radius-lg); padding: 1.25rem 1.5rem; margin-bottom: 1.5rem;">
-            <div
-              style="font-size: 0.75rem; font-weight: 700; color: var(--hive-gold-deep); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.25rem;">
-              ESTIMATED MONTHLY TOTAL
-            </div>
-            <div style="display: flex; align-items: baseline; gap: 0.5rem;">
-              <span id="calc-total-price"
-                style="font-family: var(--hive-font-heading); font-size: clamp(2.25rem, 4vw, 3rem); font-weight: 700; color: var(--hive-navy-900); line-height: 1;">$225</span>
-              <span
-                style="font-family: var(--hive-font-body); font-size: 0.9375rem; color: var(--hive-text-secondary);">/
-                month total</span>
-            </div>
-            <div
-              style="margin-top: 0.75rem; padding-top: 0.75rem; border-top: 1px dashed var(--hive-gold-300); font-size: 0.8125rem; color: var(--hive-ink); display: flex; justify-content: space-between;">
-              <span>Base Subscription (<span id="calc-breakdown-seats">3 seats × $60</span>):</span>
-              <strong id="calc-breakdown-base" style="color: var(--hive-navy-900);">$180/mo</strong>
-            </div>
-            <div
-              style="margin-top: 0.35rem; font-size: 0.8125rem; color: var(--hive-ink); display: flex; justify-content: space-between;">
-              <span>Estimated AI usage (<span id="calc-breakdown-usage-desc">3 seats × ~$15</span>):</span>
-              <strong id="calc-breakdown-usage" style="color: var(--hive-gold-deep);">~$45/mo</strong>
-            </div>
-          </div>
-
-          <div id="seat-calc-ent"
-            style="display: none; padding: 1.5rem; background: var(--hive-gold-50); border: 1px solid var(--hive-gold-300); border-radius: var(--hive-radius-lg); margin-bottom: 1.5rem;">
-            <p
-              style="font-family: var(--hive-font-heading); font-size: 1.5rem; font-weight: 700; color: var(--hive-navy-900); margin: 0 0 0.5rem;">
-              Enterprise: 11 or more seats.
-            </p>
-            <p style="font-size: 0.875rem; color: var(--hive-text-secondary); margin: 0; line-height: 1.55;">
-              Firms with 11 or more seats qualify for custom pooled token volume, dedicated onboarding, custom system
-              integrations, and volume discounts.
-            </p>
-          </div>
-
-          <div style="margin-top: auto;">
-            <a id="calc-cta-btn" href="/request?cohort=beta" class="btn btn-navy btn-lg" style="width: 100%; text-align: center;" data-cta-location="pricing_calc">
-              <span>Request beta access</span>
-              <span class="hive-star-icon">✦</span>
-            </a>
-          </div>
-        </div>
-
+        <div class="price-photo">
+      <div class="photo-slot js-reveal" data-photo-slot="approve">
+        <picture>
+          <source media="(max-width: 720px)" type="image/webp" srcset="/assets/pages/approve-phone-400-v2.webp 400w, /assets/pages/approve-phone-800-v2.webp 800w" sizes="calc(100vw - 36px)" width="800" height="1000">
+          <img src="/assets/pages/approve-desktop-1440-v2.webp" srcset="/assets/pages/approve-desktop-720-v2.webp 720w, /assets/pages/approve-desktop-1440-v2.webp 1440w" sizes="(min-width: 1180px) 1100px, 100vw" width="1440" height="810" alt="Hands hold a phone and tap the ClaimHive claims list on its screen." loading="lazy" decoding="async">
+        </picture>
       </div>
-    </div>
-
-    <script>
-      let seatVal = 3;
-      let activeTier = 'light';
-      const tierRates = {
-        light: { cost: 15, desc: '5–10 active claims/month per adjuster. Standard policy reviews, Chip brief drafting, and claim status emails.' },
-        moderate: { cost: 28, desc: '15–25 active claims/month per adjuster. Extensive line-item cross-checking, formal carrier demands, and carrier rebuttal letters.' },
-        heavy: { cost: 45, desc: '30+ claims/month or large storm deployment. High-volume OCR, full file deep synthesis, and round-the-clock Chip execution.' }
-      };
-
-      function updateSeats(delta) {
-        seatVal += delta;
-        if (seatVal < 1) seatVal = 1;
-        if (seatVal > 50) seatVal = 50;
-        document.getElementById('seat-calc-count').innerText = seatVal;
-        calculateEstimates();
-      }
-
-      function setUsageTier(tier) {
-        activeTier = tier;
-        document.querySelectorAll('.usage-tier-btn').forEach(btn => {
-          if (btn.getAttribute('data-tier') === tier) {
-            btn.style.background = '#FFFFFF';
-            btn.style.color = 'var(--hive-navy-900)';
-            btn.style.fontWeight = '700';
-            btn.style.boxShadow = '0 1px 3px rgba(0,0,0,0.08)';
-          } else {
-            btn.style.background = 'transparent';
-            btn.style.color = 'var(--hive-text-secondary)';
-            btn.style.fontWeight = '600';
-            btn.style.boxShadow = 'none';
-          }
-        });
-        document.getElementById('usage-tier-description').innerText = tierRates[tier].desc;
-        calculateEstimates();
-      }
-
-      function calculateEstimates() {
-        const standardBox = document.getElementById('seat-calc-standard');
-        const entBox = document.getElementById('seat-calc-ent');
-        const usageSection = document.getElementById('usage-intensity-section');
-        const ctaBtn = document.getElementById('calc-cta-btn');
-
-        if (seatVal > 10) {
-          standardBox.style.display = 'none';
-          usageSection.style.display = 'none';
-          entBox.style.display = 'block';
-          ctaBtn.innerText = 'Talk to us about 11+ seats';
-          ctaBtn.href = '/request?plan=enterprise';
-          ctaBtn.removeAttribute('data-open-modal');
-        } else {
-          standardBox.style.display = 'block';
-          usageSection.style.display = 'block';
-          entBox.style.display = 'none';
-          ctaBtn.innerHTML = '<span>Request beta access</span> <span class="hive-star-icon">✦</span>';
-          ctaBtn.href = '/request?cohort=beta';
-          ctaBtn.removeAttribute('data-open-modal');
-          if (!ctaBtn.getAttribute('data-cta-location')) {
-            ctaBtn.setAttribute('data-cta-location', 'pricing_calc');
-          }
-
-          const baseCost = seatVal * 60;
-          const usageRate = tierRates[activeTier].cost;
-          const usageCost = seatVal * usageRate;
-          const totalCost = baseCost + usageCost;
-
-          document.getElementById('calc-total-price').innerText = '$' + totalCost;
-          document.getElementById('calc-breakdown-seats').innerText = `${seatVal} ${seatVal === 1 ? 'seat' : 'seats'} × $60`;
-          document.getElementById('calc-breakdown-base').innerText = '$' + baseCost + '/mo';
-          document.getElementById('calc-breakdown-usage-desc').innerText = `${seatVal} ${seatVal === 1 ? 'seat' : 'seats'} × ~$${usageRate}`;
-          document.getElementById('calc-breakdown-usage').innerText = '~$' + usageCost + '/mo';
-        }
-      }
-    </script>
-  </section>
-
-  <!-- SIDE BY SIDE COMPETITOR COMPARISON -->
-  <section class="section-spacious" style="padding-top: 0;">
-    <div class="container container-wide">
-      <div style="text-align: center; max-width: 760px; margin: 0 auto 3.5rem;">
-        <span class="badge badge-gold" style="margin-bottom: 1.25rem;">✦ SIDE BY SIDE PRICING</span>
-        <h2
-          style="font-family: var(--hive-font-heading); font-size: clamp(2rem, 4vw, 3rem); font-weight: 700; color: var(--hive-navy-900); line-height: 1.2; letter-spacing: -0.02em; margin-bottom: 1rem;">
-          More platform. A fairer price.
-        </h2>
-        <p style="font-size: 1.125rem; color: var(--hive-text-secondary); line-height: 1.6; margin: 0;">
-          Other platforms sell AI as a costly add-on or cap it by plan tier. With ClaimHive, Chip and AI drafts come
-          with every seat.
-        </p>
-      </div>
-
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 1.25rem;">
-
-        <!-- ClaimHive Card -->
-        <div
-          style="padding: 2.25rem 1.75rem; border-radius: var(--hive-radius-2xl); border: 2.5px solid var(--hive-gold-honey); background: #FFFFFF; display: flex; flex-direction: column; gap: 0.875rem; box-shadow: var(--hive-shadow-card); position: relative;">
-          <p
-            style="font-family: var(--hive-font-display); font-size: 1.125rem; font-weight: 700; color: var(--hive-navy-900); margin: 0;">
-            ClaimHive</p>
-          <div
-            style="font-family: var(--hive-font-heading); font-size: 3rem; font-weight: 800; line-height: 1; color: var(--hive-navy-900);">
-            $60</div>
-          <p style="font-size: 0.8125rem; color: var(--hive-text-muted); margin: 0;">per seat per month plus AI usage</p>
-          <div
-            style="margin-top: 0.75rem; display: flex; flex-direction: column; gap: 0.625rem; font-size: 0.875rem; color: var(--hive-text-secondary); line-height: 1.5;">
-            <p style="margin: 0;"><strong style="color: var(--hive-navy-900);">56</strong> features listed (all 6 hubs)
-            </p>
-            <p style="margin: 0;">Chip, Gmail reply drafts and document generation included</p>
-            <p style="margin: 0;">Zero fee surcharges, month-to-month</p>
-          </div>
-        </div>
-
-        <!-- ClaimWizard -->
-        <div
-          style="padding: 2.25rem 1.75rem; border-radius: var(--hive-radius-2xl); border: 1px solid var(--hive-border-subtle); background: #FFFFFF; display: flex; flex-direction: column; gap: 0.875rem;">
-          <p
-            style="font-family: var(--hive-font-display); font-size: 1.125rem; font-weight: 600; color: var(--hive-navy-900); margin: 0;">
-            ClaimWizard</p>
-          <div
-            style="font-family: var(--hive-font-heading); font-size: 3rem; font-weight: 800; line-height: 1; color: var(--hive-text-muted);">
-            $99</div>
-          <p style="font-size: 0.8125rem; color: var(--hive-text-muted); margin: 0;">Solo — 1 PA, no staff</p>
-          <div
-            style="margin-top: 0.75rem; display: flex; flex-direction: column; gap: 0.625rem; font-size: 0.875rem; color: var(--hive-text-secondary); line-height: 1.5;">
-            <p style="margin: 0;">21 features listed</p>
-            <p style="margin: 0;">Business: $250/mo for 3, +$50 each</p>
-            <p style="margin: 0;">Enterprise by quote at 50+ users</p>
-          </div>
-        </div>
-
-        <!-- Brelly -->
-        <div
-          style="padding: 2.25rem 1.75rem; border-radius: var(--hive-radius-2xl); border: 1px solid var(--hive-border-subtle); background: #FFFFFF; display: flex; flex-direction: column; gap: 0.875rem;">
-          <p
-            style="font-family: var(--hive-font-display); font-size: 1.125rem; font-weight: 600; color: var(--hive-navy-900); margin: 0;">
-            Brelly</p>
-          <div
-            style="font-family: var(--hive-font-heading); font-size: 3rem; font-weight: 800; line-height: 1; color: var(--hive-text-muted);">
-            $125</div>
-          <p style="font-size: 0.8125rem; color: var(--hive-text-muted); margin: 0;">Solo — 1 seat / month</p>
-          <div
-            style="margin-top: 0.75rem; display: flex; flex-direction: column; gap: 0.625rem; font-size: 0.875rem; color: var(--hive-text-secondary); line-height: 1.5;">
-            <p style="margin: 0;">20 features listed</p>
-            <p style="margin: 0;">Teams: $600/mo for 2, +$85 each</p>
-            <p style="margin: 0;">Usage capped by plan tiers</p>
-          </div>
-        </div>
-
-        <!-- Drodat -->
-        <div
-          style="padding: 2.25rem 1.75rem; border-radius: var(--hive-radius-2xl); border: 1px solid var(--hive-border-subtle); background: #FFFFFF; display: flex; flex-direction: column; gap: 0.875rem;">
-          <p
-            style="font-family: var(--hive-font-display); font-size: 1.125rem; font-weight: 600; color: var(--hive-navy-900); margin: 0;">
-            Drodat</p>
-          <div
-            style="font-family: var(--hive-font-heading); font-size: 3rem; font-weight: 800; line-height: 1; color: var(--hive-text-muted);">
-            —</div>
-          <p style="font-size: 0.8125rem; color: var(--hive-text-muted); margin: 0;">Pricing not published</p>
-          <div
-            style="margin-top: 0.75rem; display: flex; flex-direction: column; gap: 0.625rem; font-size: 0.875rem; color: var(--hive-text-secondary); line-height: 1.5;">
-            <p style="margin: 0;">15 features listed</p>
-            <p style="margin: 0;">Free trial offered</p>
-            <p style="margin: 0;">Contact sales for quote</p>
-          </div>
-        </div>
-
-      </div>
-      <p style="margin: 2rem 0 0; font-size: 0.8125rem; color: var(--hive-text-muted); text-align: center;">Competitor
-        pricing and published features based on public website listings as of September 30, 2026. Subject to change by
-        respective vendors.</p>
-    </div>
-  </section>
-
-  <!-- FAQ SECTION -->
-  <section class="section-spacious" style="padding-top: 0;">
-    <div class="container container-reading">
-      <h2
-        style="font-family: var(--hive-font-heading); font-size: clamp(2rem, 4vw, 2.75rem); font-weight: 700; color: var(--hive-navy-900); margin-bottom: 2rem; letter-spacing: -0.02em;">
-        Questions, answered.</h2>
-      <div>
-        <div style="padding: 2rem 0; border-top: 1px solid var(--hive-border-subtle);">
-          <h3
-            style="font-family: var(--hive-font-display); font-size: 1.1875rem; font-weight: 700; color: var(--hive-navy-900); margin-bottom: 0.5rem;">
-            What counts as AI usage?</h3>
-          <p
-            style="font-family: var(--hive-font-body); font-size: 1rem; color: var(--hive-text-secondary); line-height: 1.65; margin: 0;">
-            Tokens measure the compute work ClaimHive's AI does for your firm—Chip drafting demands, reading carrier
-            policies, parsing checks, and sorting storm photos. Light users use few; power users pay only for the volume
-            they generate. Costs are fractions of a cent per action.</p>
-        </div>
-        <div style="padding: 2rem 0; border-top: 1px solid var(--hive-border-subtle);">
-          <h3
-            style="font-family: var(--hive-font-display); font-size: 1.1875rem; font-weight: 700; color: var(--hive-navy-900); margin-bottom: 0.5rem;">
-            Will I see my usage clearly?</h3>
-          <p
-            style="font-family: var(--hive-font-body); font-size: 1rem; color: var(--hive-text-secondary); line-height: 1.65; margin: 0;">
-            Yes. Live usage telemetry is visible in your settings by seat and by tool. You can set spend alerts or hard
-            caps per adjuster so there is zero ambiguity.</p>
-        </div>
-        <div style="padding: 2rem 0; border-top: 1px solid var(--hive-border-subtle);">
-          <h3
-            style="font-family: var(--hive-font-display); font-size: 1.1875rem; font-weight: 700; color: var(--hive-navy-900); margin-bottom: 0.5rem;">
-            Can my price change?</h3>
-          <p
-            style="font-family: var(--hive-font-body); font-size: 1rem; color: var(--hive-text-secondary); line-height: 1.65; margin: 0;">
-            ClaimHive is $60 per seat per month plus AI usage. Your price stays locked as long as you stay subscribed. From June 1, 2027, new subscribers pay $80 per seat per month plus AI usage.
-            Firms in the Beta also get a starting balance of complimentary AI tokens.</p>
-        </div>
-        <div style="padding: 2rem 0; border-top: 1px solid var(--hive-border-subtle);">
-          <h3
-            style="font-family: var(--hive-font-display); font-size: 1.1875rem; font-weight: 700; color: var(--hive-navy-900); margin-bottom: 0.5rem;">
-            Is there an annual contract?</h3>
-          <p
-            style="font-family: var(--hive-font-body); font-size: 1rem; color: var(--hive-text-secondary); line-height: 1.65; margin: 0;">
-            No. Billing is month to month. You can cancel at any time.</p>
-        </div>
-        <div style="padding: 2rem 0; border-top: 1px solid var(--hive-border-subtle);">
-          <h3
-            style="font-family: var(--hive-font-display); font-size: 1.1875rem; font-weight: 700; color: var(--hive-navy-900); margin-bottom: 0.5rem;">
-            How does enterprise pricing work?</h3>
-          <p
-            style="font-family: var(--hive-font-body); font-size: 1rem; color: var(--hive-text-secondary); line-height: 1.65; margin: 0;">
-            Firms with 11 or more seats receive custom pooled token allowances, dedicated data migration specialists, and
-            custom integrations tailored to your caseload.</p>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- FINAL SCARCITY CTA -->
-  <section class="section-spacious" style="text-align: center; padding-top: 2rem;">
-    <div class="container container-reading">
-      <svg width="46" height="40" viewBox="0 0 34 30" fill="none" stroke="var(--hive-gold-honey)" stroke-width="2"
-        aria-hidden="true">
-        <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z"></path>
-      </svg>
-      <h2
-        style="font-family: var(--hive-font-heading); font-size: clamp(2.25rem, 4.5vw, 3.5rem); font-weight: 700; line-height: 1.15; color: var(--hive-navy-900); margin: 1.25rem 0 0; letter-spacing: -0.02em;">
-        Beta is open.<br>
-        <span class="font-editorial-italic" style="color: var(--hive-gold-deep); font-weight: 400;">Space is
-          limited.</span>
-      </h2>
-      <div style="margin-top: 2.25rem;">
-        <a href="/request?cohort=beta" class="btn btn-lg btn-gold" data-cta-location="pricing_faq">
-          <span>Request beta access</span>
-          <span class="hive-star-icon">✦</span>
-        </a>
+    <section class="section-day section-day--parchment">
+      <div class="day-wrap js-reveal">
+        <h2>Questions, answered.</h2>
+        <div class="faq-list">
+          <details open>
+            <summary>What counts as AI usage?</summary>
+            <p>AI usage is the compute work ClaimHive's AI does for your firm, such as Chip and drafted replies. It is billed as AI usage, on top of the $60 seat price.</p>
+          </details>
+          <details>
+            <summary>Can my price change?</summary>
+            <p>ClaimHive is $60 per seat per month plus AI usage. Your price stays locked as long as you stay subscribed. From June 1, 2027, new subscribers pay $80 per seat per month plus AI usage.</p>
+          </details>
+          <details>
+            <summary>Is there an annual contract?</summary>
+            <p>No. Billing is month to month. You can cancel at any time.</p>
+          </details>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
+
+    <section class="closing-cta">
+      <div class="day-wrap js-reveal">
+        <h2 class="closing-heading">See it on your own claims.</h2>
+        <div class="closing-actions">
+          <a href="/request" class="btn-primary" data-cta-location="pricing_close_start_free">Start free for 60 days</a>
+        </div>
+      </div>
+    </section>
+  </main>
 
   <footer class="site-footer">
-    <div class="container container-wide">
+    <div class="day-wrap">
       <div class="footer-top">
         <div class="footer-brand">
           <img src="assets/claim-hive-horizontal.svg" alt="ClaimHive" class="footer-logo-img" width="155" height="38" loading="lazy" decoding="async">
@@ -686,19 +287,84 @@
 
         <div class="footer-nav-col">
           <div class="footer-nav-title">Release dates</div>
-          <span style="font-size: 0.8125rem; color: #CBD5E1;">Beta: Open</span>
-          <span style="font-size: 0.8125rem; color: var(--hive-gold-honey); margin-top: 0.5rem;">✦ 24 Exclusive
-            Capabilities</span>
+          <span>Now open</span>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <div>© 2026 ClaimHive Inc. Built for licensed public adjusters across the United States.</div>
+        <div>&copy; 2027 ClaimHive Inc. Built for licensed public adjusters across the United States.</div>
         <div>No Public Model Training</div>
       </div>
     </div>
   </footer>
 
-</body>
 
+  <script>
+    (function () {
+      // Progressive scroll motion. Content is visible by default, including without JavaScript.
+      var reduceMotion = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
+      if (reduceMotion && 'IntersectionObserver' in window && !reduceMotion.matches) {
+        var root = document.documentElement;
+        var reveals = Array.prototype.slice.call(document.querySelectorAll('.js-reveal'));
+        var photos = Array.prototype.slice.call(document.querySelectorAll('.photo-slot')).filter(function (slot) {
+          return slot.querySelector('img[src]');
+        });
+        reveals = reveals.filter(function (el) {
+          return !el.classList.contains('photo-slot') || photos.indexOf(el) !== -1;
+        });
+
+        var revealObserver = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              revealObserver.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0 });
+
+        reveals.forEach(function (el) {
+          if (el.getBoundingClientRect().top < window.innerHeight) {
+            el.classList.add('is-visible');
+          } else {
+            revealObserver.observe(el);
+          }
+        });
+        root.classList.add('has-js-reveal');
+
+        var photoObserver = null;
+        if (photos.length) {
+          photoObserver = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) entry.target.classList.add('photo-started');
+              entry.target.classList.toggle('photo-active', entry.isIntersecting);
+            });
+          }, { threshold: 0 });
+          photos.forEach(function (photo) { photoObserver.observe(photo); });
+        }
+
+        function revealFocused(event) {
+          var el = event.target.closest && event.target.closest('.js-reveal');
+          if (el) {
+            el.classList.add('is-visible');
+            revealObserver.unobserve(el);
+          }
+        }
+        document.addEventListener('focusin', revealFocused);
+
+        function onMotionPreference(event) {
+          if (!event.matches) return;
+          revealObserver.disconnect();
+          if (photoObserver) photoObserver.disconnect();
+          document.removeEventListener('focusin', revealFocused);
+          root.classList.remove('has-js-reveal');
+          reveals.forEach(function (el) { el.classList.add('is-visible'); });
+          photos.forEach(function (photo) { photo.classList.remove('photo-started', 'photo-active'); });
+        }
+        if (reduceMotion.addEventListener) reduceMotion.addEventListener('change', onMotionPreference);
+        else if (reduceMotion.addListener) reduceMotion.addListener(onMotionPreference);
+      }
+    })();
+  </script>
+
+</body>
 </html>

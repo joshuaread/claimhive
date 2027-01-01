@@ -270,9 +270,8 @@ a {
   font-size: 1.0625rem;
 }
 
-.mobile-menu-drawer .drawer-secondary {
-  margin-top: 1.25rem;
-  display: inline-block;
+.mobile-menu-drawer .btn-primary {
+  margin-top: var(--hive-space-4, 1rem);
 }
 
 /* ==========================================================================
@@ -898,7 +897,7 @@ a {
 
 .footer-top {
   display: grid;
-  grid-template-columns: minmax(0, 1.4fr) repeat(2, minmax(0, 0.8fr));
+  grid-template-columns: minmax(0, 1.4fr) repeat(3, minmax(0, 0.8fr));
   gap: 2.5rem;
   padding-bottom: 2.25rem;
   border-bottom: 1px solid var(--day-rule);
@@ -1691,11 +1690,6 @@ a {
   border-radius: 0;
 }
 
-.photo-slot--paid {
-  margin-top: 0;
-  margin-bottom: clamp(2rem, 4vw, 3.5rem);
-}
-
 .hero-section:has(> .photo-slot--hero > picture > img[src]:not([src=""])) {
   padding-bottom: 0;
 }
@@ -1740,7 +1734,6 @@ a {
     animation-play-state: paused;
   }
 
-  .photo-slot--morning.photo-started img,
   .photo-slot--closing.photo-started img {
     animation-name: day-photo-drift-reverse;
   }
@@ -1755,9 +1748,10 @@ a {
     transform: translate3d(0, 14px, 0);
   }
 
+  /* Phones have narrow gutters, so side reveals move vertically like other cards. */
   html.has-js-reveal .js-reveal.js-reveal--left,
   html.has-js-reveal .js-reveal.js-reveal--right {
-    transform: translate3d(calc(var(--reveal-x) * 0.4), 0, 0);
+    transform: translate3d(0, 14px, 0);
   }
 
   html.has-js-reveal .js-reveal.is-visible,

@@ -59,7 +59,7 @@
         "url": "https://claimhive.app/assets/claim-hive-logo.png"
       },
       "email": "hello@claimhive.app",
-      "description": "ClaimHive is an AI command center and CRM for licensed U.S. public adjusting firms. Beta is open.",
+      "description": "ClaimHive is an AI command center and CRM for licensed U.S. public adjusting firms. Now open.",
       "sameAs": [
         "https://www.linkedin.com/company/claimhive/",
         "https://x.com/ClaimHiveApp",
@@ -73,7 +73,7 @@
       "url": "https://claimhive.app",
       "applicationCategory": "BusinessApplication",
       "operatingSystem": "Web",
-      "description": "ClaimHive is the AI command center and CRM built with working public adjusters. Beta is open. ClaimHive costs $60 per seat per month plus AI usage. Your price stays locked as long as you stay subscribed. From June 1, 2027, new subscribers pay $80 per seat per month plus AI usage.",
+      "description": "ClaimHive is the AI command center and CRM built with working public adjusters. Now open. ClaimHive costs $60 per seat per month plus AI usage. Your price stays locked as long as you stay subscribed. From June 1, 2027, new subscribers pay $80 per seat per month plus AI usage.",
       "offers": {
         "@type": "Offer",
         "price": "60",
@@ -100,21 +100,27 @@
   ]
 }
   </script>
+  <link rel="stylesheet" href="css/home-day.css">
+  <link rel="stylesheet" href="css/pages-day.css">
+  <link rel="stylesheet" href="css/legacy-day.css">
 </head>
-<body class="bg-serene">
+<body class="home-day page-day legacy-day">
+  <a href="#main-content" class="skip-link">Skip to content</a>
 
-  <!-- TOP ASSURANCE / SCARCITY STRIP -->
-  <div class="top-assurance-bar">
-    <span class="hide-mobile">Beta: Open &nbsp;•&nbsp;</span>
-    <span>NOW OPEN / LAUNCHED JAN 1, 2027</span>
-    &nbsp;•&nbsp;
-    <span class="highlight">✦ CLAIM CRM, CHIP AND BACK OFFICE INCLUDED • NO PUBLIC MODEL TRAINING</span>
+  <div class="announce-bar" role="region" aria-label="Launch announcement">
+    <div class="announce-inner">
+      <span>Now open</span>
+      <span class="announce-dot" aria-hidden="true">·</span>
+      <span>Launched Jan 1, 2027</span>
+      <span class="announce-dot" aria-hidden="true">·</span>
+      <span class="announce-strong">Free for 60 days</span>
+    </div>
   </div>
 
   <!-- STICKY SITE HEADER -->
   <header class="site-header">
-    <div class="container container-wide">
-      <nav class="nav-bar">
+    <div class="day-wrap">
+      <nav class="nav-bar" aria-label="Primary">
         <a href="/" class="brand-logo-link" aria-label="ClaimHive Home">
           <img src="assets/claim-hive-horizontal.svg" alt="ClaimHive" class="brand-logo-img" width="155" height="38">
         </a>
@@ -123,512 +129,78 @@
           <li><a href="/" class="nav-link">Home</a></li>
           <li><a href="/product" class="nav-link">Product</a></li>
           <li><a href="/pricing" class="nav-link">Pricing</a></li>
-          <li><a href="/about" class="nav-link">About Us</a></li>
-          <li><a href="/security" class="nav-link active">Security &amp; Trust</a></li>
+          <li><a href="/about" class="nav-link active">About Us</a></li>
         </ul>
 
         <div class="nav-actions">
-          <a href="/request?cohort=beta" class="btn btn-sm btn-gold" data-cta-location="nav">
-            <span>Request beta access</span>
-            <span class="hive-star-icon">✦</span>
-          </a>
-          <button class="mobile-toggle" aria-label="Toggle Navigation">☰</button>
+          <a href="/request" class="btn-primary btn-nav" data-cta-location="nav">Start free for 60 days</a>
+          <button class="mobile-toggle" type="button" aria-label="Toggle Navigation" aria-controls="mobile-navigation" aria-expanded="false">☰</button>
         </div>
       </nav>
     </div>
   </header>
 
   <!-- MOBILE MENU DRAWER -->
-  <div class="mobile-menu-drawer">
+  <nav class="mobile-menu-drawer" id="mobile-navigation" aria-label="Mobile navigation">
     <a href="/" class="nav-link">Home</a>
-    <a href="/product" class="nav-link">Product (Six Hubs)</a>
+    <a href="/product" class="nav-link">Product</a>
     <a href="/pricing" class="nav-link">Pricing ($60 + AI usage)</a>
-    <a href="/about" class="nav-link">About Us</a>
-    <a href="/security" class="nav-link active">Security &amp; Trust</a>
-    <div style="margin-top: 1.5rem;">
-      <a href="/request?cohort=beta" class="btn btn-lg btn-gold" style="width: 100%; text-align: center;" data-cta-location="mobile_nav">
-        Request beta access ✦
-      </a>
-    </div>
-  </div>
+    <a href="/about" class="nav-link active">About Us</a>
+    <a href="/request" class="btn-primary" data-cta-location="mobile_nav">Start free for 60 days</a>
+  </nav>
 
-  <!-- HERO SECTION -->
-  <section class="hero-spacious" style="padding-bottom: clamp(2.5rem, 5vw, 4.5rem); text-align: center;">
-    <div class="container container-narrow">
-      <h1 class="page-hero-title" style="font-size: clamp(2.25rem, 4.5vw, 3.75rem); line-height: 1.15; color: var(--hive-ink); margin-bottom: 1.25rem; letter-spacing: -0.025em;">
-        Your files are your client's property.<br>
-        <span class="font-editorial-italic" style="color: var(--hive-gold-deep); font-weight: 400;">We guard them like legal counsel.</span>
-      </h1>
-      <p class="page-hero-subtitle" style="font-size: clamp(1.0625rem, 2vw, 1.25rem); color: var(--hive-text-secondary); max-width: 680px; margin: 0 auto; line-height: 1.65;">
-        Licensed Public Adjusters handle confidential policyholder financial statements, forensic estimates, and sensitive bad-faith correspondence. We engineered ClaimHive around strict work-product privilege and uncompromising data isolation.
-      </p>
-    </div>
-
-    <!-- Trust Badges Row (Full-width single line on desktop) -->
-    <div class="container" style="max-width: 1080px; margin: 2.25rem auto 0;">
-      <div style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 1rem clamp(1.25rem, 2.5vw, 2.25rem); font-size: 0.875rem; color: var(--hive-text-muted);">
-        <span style="display: inline-flex; align-items: center; gap: 0.5rem; white-space: nowrap;">
-          <svg width="14" height="12" viewBox="0 0 34 30" fill="none" stroke="var(--hive-gold-honey)" stroke-width="3" aria-hidden="true">
-            <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z"></path>
-          </svg>
-          <strong style="color: var(--hive-navy-900);">AES-256</strong> Cloud Vault
-        </span>
-        <span style="display: inline-flex; align-items: center; gap: 0.5rem; white-space: nowrap;">
-          <svg width="14" height="12" viewBox="0 0 34 30" fill="none" stroke="var(--hive-gold-honey)" stroke-width="3" aria-hidden="true">
-            <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z"></path>
-          </svg>
-          <strong style="color: var(--hive-navy-900);">No</strong> Public AI Training
-        </span>
-        <span style="display: inline-flex; align-items: center; gap: 0.5rem; white-space: nowrap;">
-          <svg width="14" height="12" viewBox="0 0 34 30" fill="none" stroke="var(--hive-gold-honey)" stroke-width="3" aria-hidden="true">
-            <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z"></path>
-          </svg>
-          <strong style="color: var(--hive-navy-900);">Encrypted</strong> Google OAuth Tokens
-        </span>
-        <span style="display: inline-flex; align-items: center; gap: 0.5rem; white-space: nowrap;">
-          <svg width="14" height="12" viewBox="0 0 34 30" fill="none" stroke="var(--hive-gold-honey)" stroke-width="3" aria-hidden="true">
-            <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z"></path>
-          </svg>
-          <strong style="color: var(--hive-navy-900);">Cloud</strong> Hosting
-        </span>
+  <main id="main-content">
+    <section class="page-hero">
+      <div class="day-wrap">
+        <p class="page-kicker">Security</p>
+        <h1>How ClaimHive looks after <em>your claim files.</em></h1>
+        <p class="page-lead">Here is what ClaimHive does with your firm's data, in plain words.</p>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- CORE SECURITY PILLARS -->
-  <section class="section-spacious" style="padding-top: 0;">
-    <div class="container container-wide">
-      
-      <!-- SECTION TITLE: THE 5 TENETS OF DATA CUSTODY -->
-      <div style="text-align: center; max-width: 720px; margin: 0 auto 3.5rem;">
-        <span class="badge badge-navy">THE 5 TENETS OF DATA CUSTODY</span>
-        <h2 style="font-family: var(--hive-font-heading); font-size: clamp(2rem, 3.5vw, 2.75rem); font-weight: 700; color: var(--hive-navy-900); line-height: 1.2; letter-spacing: -0.02em; margin: 0.75rem 0 0.5rem;">
-          Engineered for Insurance Regulatory Compliance
-        </h2>
-        <p style="font-size: 1.0625rem; color: var(--hive-text-secondary); line-height: 1.6; margin: 0;">
-          Public adjusters are fiduciaries to policyholders. Your technology stack should reflect that solemn duty.
-        </p>
-      </div>
-
-      <!-- TENET #1: NO PUBLIC AI TRAINING (PRIMARY HIGHLIGHT CARD) -->
-      <div style="background: #FFFFFF; border: 1.5px solid var(--hive-border-subtle); border-radius: var(--hive-radius-2xl); padding: clamp(2.25rem, 5vw, 3.5rem); margin-bottom: 2.5rem; box-shadow: var(--hive-shadow-card); position: relative; overflow: hidden;">
-        
-        <!-- Top Accent Strip -->
-        <div style="position: absolute; top: 0; left: 0; right: 0; height: 4px; background: linear-gradient(90deg, var(--hive-gold-honey), var(--hive-gold-deep));"></div>
-
-        <div style="display: flex; justify-content: space-between; align-items: flex-start; flex-wrap: wrap; gap: 1.5rem; margin-bottom: 2rem;">
-          <div style="display: flex; align-items: center; gap: 1.25rem;">
-            <div style="width: 54px; height: 54px; border-radius: var(--hive-radius-lg); background: var(--hive-navy-900); display: flex; align-items: center; justify-content: center; flex-shrink: 0; box-shadow: 0 4px 14px rgba(22, 27, 51, 0.15);">
-              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="var(--hive-gold-honey)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-                <path d="M9 12l2 2 4-4"></path>
-              </svg>
-            </div>
-            <div>
-              <div style="display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap;">
-                <span class="badge badge-navy" style="font-size: 0.6875rem;">TENET 01</span>
-                <span class="badge badge-gold" style="font-size: 0.75rem; font-weight: 700;">✦ OUR PRIMARY COVENANT</span>
-              </div>
-              <h2 style="font-family: var(--hive-font-heading); font-size: clamp(1.625rem, 3vw, 2.25rem); color: var(--hive-navy-900); margin: 0.4rem 0 0; font-weight: 700; letter-spacing: -0.02em;">
-                No Public AI Training on Your Customer Claim Files
-              </h2>
-            </div>
-          </div>
-          <span class="badge badge-navy" style="font-family: var(--hive-font-display); font-size: 0.8125rem; font-weight: 700; padding: 0.5rem 1rem;">
-            100% PRIVILEGED WORK PRODUCT
-          </span>
+    <section class="section-day security-plain">
+      <div class="day-wrap">
+        <div class="security-block">
+          <h2>Signing in</h2>
+          <p>You sign in to ClaimHive with Google. Two-step sign-in is available, and we recommend it for firm owners and admins.</p>
         </div>
-
-        <p style="font-size: 1.125rem; color: var(--hive-text-secondary); line-height: 1.8; margin-bottom: 2rem; max-width: 960px;">
-          Your claim files, estimates, photos, and policyholder records belong strictly to your firm. <strong>ClaimHive does not use your claim files to train public AI models or models shared across firms.</strong>        </p>
-
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.5rem; margin-bottom: 2rem;">
-          <div style="background: var(--hive-canvas); border: 1px solid var(--hive-border-subtle); border-radius: var(--hive-radius-xl); padding: 1.75rem;">
-            <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.75rem;">
-              <svg width="18" height="16" viewBox="0 0 34 30" fill="var(--hive-gold-honey)" aria-hidden="true">
-                <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z"></path>
-              </svg>
-              <h3 style="font-family: var(--hive-font-display); font-size: 1.0625rem; font-weight: 700; color: var(--hive-navy-900); margin: 0;">
-                How Document Extraction Works
-              </h3>
-            </div>
-            <p style="font-size: 0.9375rem; color: var(--hive-text-secondary); line-height: 1.65; margin: 0;">
-              When our system parses a policy limits dec sheet, carrier denial letter, or contractor invoice, it is sent through our LiteLLM proxy to Fireworks AI. Fireworks processes the content under its own terms; we do not make a retention guarantee on its behalf. AI requests and responses may be logged for debugging by our observability provider, Langfuse. We do not sell or license your data.
-            </p>
-          </div>
-
-          <div style="background: var(--hive-canvas); border: 1px solid var(--hive-border-subtle); border-radius: var(--hive-radius-xl); padding: 1.75rem;">
-            <div style="display: flex; align-items: center; gap: 0.75rem; margin-bottom: 0.75rem;">
-              <svg width="18" height="16" viewBox="0 0 34 30" fill="var(--hive-gold-honey)" aria-hidden="true">
-                <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z"></path>
-              </svg>
-              <h3 style="font-family: var(--hive-font-display); font-size: 1.0625rem; font-weight: 700; color: var(--hive-navy-900); margin: 0;">
-                Preserving Work-Product Privilege
-              </h3>
-            </div>
-            <p style="font-size: 0.9375rem; color: var(--hive-text-secondary); line-height: 1.65; margin: 0;">
-              Your litigation strategies, damage narratives, and proof of loss preparations remain strictly confidential. We do not train shared AI models across firms. If we receive a subpoena or legal demand for customer data, we promptly notify your firm administrator unless legally prohibited.
-            </p>
-          </div>
+        <div class="security-block">
+          <h2>Encryption</h2>
+          <p>Data is encrypted in transit between your device and ClaimHive.</p>
+          <p>Google OAuth tokens are encrypted with AES-256-GCM.</p>
         </div>
-
-        <!-- 4-Pillar Covenant Strip -->
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 1rem; padding-top: 1.5rem; border-top: 1px solid var(--hive-border-subtle); font-size: 0.8125rem; color: var(--hive-text-muted);">
-          <div style="display: flex; align-items: center; gap: 0.5rem;">
-            <span style="color: var(--hive-success); font-weight: 700;">✓</span> Encryption in Transit (TLS)
-          </div>
-          <div style="display: flex; align-items: center; gap: 0.5rem;">
-            <span style="color: var(--hive-success); font-weight: 700;">✓</span> No Public Model Training
-          </div>
-          <div style="display: flex; align-items: center; gap: 0.5rem;">
-            <span style="color: var(--hive-success); font-weight: 700;">✓</span> Prompt Legal Notification Policy
-          </div>
+        <div class="security-block">
+          <h2>Each firm's data stays with that firm</h2>
+          <p>Each firm's data is separated at the database level for firm users, so an adjuster at Firm A cannot access files from Firm B.</p>
         </div>
-
-      </div>
-
-      <!-- 4 ADDITIONAL TENETS GRID -->
-      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem;">
-        
-        <!-- TENET 2: US-BASED ENCRYPTED VAULT -->
-        <div style="background: #FFFFFF; border: 1.5px solid var(--hive-border-subtle); border-radius: var(--hive-radius-2xl); padding: clamp(2rem, 4vw, 2.5rem); box-shadow: var(--hive-shadow-card); display: flex; flex-direction: column; justify-content: space-between;">
-          <div>
-            <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
-              <div style="width: 48px; height: 48px; border-radius: 50%; background: var(--hive-gold-50); border: 1px solid var(--hive-gold-200); display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--hive-gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
-                  <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
-                  <line x1="6" y1="6" x2="6.01" y2="6"></line>
-                  <line x1="6" y1="18" x2="6.01" y2="18"></line>
-                </svg>
-              </div>
-              <div>
-                <span class="badge badge-navy" style="font-size: 0.6875rem;">TENET 02</span>
-                <h3 style="font-family: var(--hive-font-display); font-size: 1.25rem; font-weight: 700; color: var(--hive-navy-900); margin: 0.25rem 0 0;">
-                  Cloud Data Vault
-                </h3>
-              </div>
-            </div>
-            
-            <p style="font-size: 0.9375rem; color: var(--hive-text-secondary); line-height: 1.7; margin-bottom: 1.5rem;">
-              Uploaded files, inspection photographs, and attachments are stored with Firebase Storage or local server storage. Sign-in uses Firebase Authentication. Data is encrypted in transit via TLS.
-            </p>
-
-            <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.75rem; font-size: 0.875rem; color: var(--hive-text-secondary);">
-              <li style="display: flex; align-items: flex-start; gap: 0.65rem;">
-                <svg width="14" height="12" viewBox="0 0 34 30" fill="var(--hive-gold-honey)" style="flex-shrink: 0; margin-top: 3px;" aria-hidden="true">
-                  <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z"></path>
-                </svg>
-                <span><strong style="color: var(--hive-navy-900);">Encrypted OAuth Tokens:</strong> Google OAuth tokens are encrypted with AES-256-GCM.</span>
-              </li>
-              <li style="display: flex; align-items: flex-start; gap: 0.65rem;">
-                <svg width="14" height="12" viewBox="0 0 34 30" fill="var(--hive-gold-honey)" style="flex-shrink: 0; margin-top: 3px;" aria-hidden="true">
-                  <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z"></path>
-                </svg>
-                <span><strong style="color: var(--hive-navy-900);">TLS in Transit:</strong> Data is encrypted in transit between your device and ClaimHive.</span>
-              </li>
-            </ul>
-          </div>
-
+        <div class="security-block">
+          <h2>AI and your claim files</h2>
+          <p>ClaimHive does not use customer claim documents, estimates, photos, or messages to train public AI models or models shared across firms.</p>
+          <p>Some features, such as drafting replies and reading documents, send content to Fireworks AI through our LiteLLM proxy so the model can return a result.</p>
         </div>
-
-        <!-- TENET 3: 1-CLICK EXPORT -->
-        <div style="background: #FFFFFF; border: 1.5px solid var(--hive-border-subtle); border-radius: var(--hive-radius-2xl); padding: clamp(2rem, 4vw, 2.5rem); box-shadow: var(--hive-shadow-card); display: flex; flex-direction: column; justify-content: space-between;">
-          <div>
-            <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
-              <div style="width: 48px; height: 48px; border-radius: 50%; background: var(--hive-gold-50); border: 1px solid var(--hive-gold-200); display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--hive-gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
-                  <polyline points="7 10 12 15 17 10"></polyline>
-                  <line x1="12" y1="15" x2="12" y2="3"></line>
-                </svg>
-              </div>
-              <div>
-                <span class="badge badge-navy" style="font-size: 0.6875rem;">TENET 03</span>
-                <h3 style="font-family: var(--hive-font-display); font-size: 1.25rem; font-weight: 700; color: var(--hive-navy-900); margin: 0.25rem 0 0;">
-                  You Own Your Data
-                </h3>
-              </div>
-            </div>
-            
-            <p style="font-size: 0.9375rem; color: var(--hive-text-secondary); line-height: 1.7; margin-bottom: 1.5rem;">
-              We never hold your files hostage. Your firm owns its data. To request a copy of your firm's data, contact <a href="mailto:privacy@claimhive.app" style="color: var(--hive-gold-deep); font-weight: 600;">privacy@claimhive.app</a>.
-            </p>
-
-            <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.75rem; font-size: 0.875rem; color: var(--hive-text-secondary);">
-              <li style="display: flex; align-items: flex-start; gap: 0.65rem;">
-                <svg width="14" height="12" viewBox="0 0 34 30" fill="var(--hive-gold-honey)" style="flex-shrink: 0; margin-top: 3px;" aria-hidden="true">
-                  <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z"></path>
-                </svg>
-                <span><strong style="color: var(--hive-navy-900);">Request a Copy:</strong> To request a copy of your firm's data, contact privacy@claimhive.app.</span>
-              </li>
-              <li style="display: flex; align-items: flex-start; gap: 0.65rem;">
-                <svg width="14" height="12" viewBox="0 0 34 30" fill="var(--hive-gold-honey)" style="flex-shrink: 0; margin-top: 3px;" aria-hidden="true">
-                  <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z"></path>
-                </svg>
-                <span><strong style="color: var(--hive-navy-900);">No Proprietary Lock-In:</strong> Your data belongs to your firm, not to ClaimHive.</span>
-              </li>
-              <li style="display: flex; align-items: flex-start; gap: 0.65rem;">
-                <svg width="14" height="12" viewBox="0 0 34 30" fill="var(--hive-gold-honey)" style="flex-shrink: 0; margin-top: 3px;" aria-hidden="true">
-                  <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z"></path>
-                </svg>
-                <span><strong style="color: var(--hive-navy-900);">Total Ownership:</strong> Your firm owns the data. Unconditionally.</span>
-              </li>
-            </ul>
-          </div>
-
-          <div style="margin-top: 1.75rem; padding-top: 1.25rem; border-top: 1px solid var(--hive-border-subtle); font-size: 0.8125rem; color: var(--hive-text-muted); display: flex; align-items: center; justify-content: space-between;">
-            <span>Zero proprietary lock-in</span>
-            <span style="font-weight: 600; color: var(--hive-gold-deep);">You own your data</span>
-          </div>
+        <div class="security-block">
+          <h2>Your data belongs to your firm</h2>
+          <p>Your firm owns its data. To request a copy of your firm's data, contact <a href="mailto:privacy@claimhive.app">privacy@claimhive.app</a>.</p>
         </div>
-
-        <!-- TENET 4: FIRM DATA SEPARATION -->
-        <div style="background: #FFFFFF; border: 1.5px solid var(--hive-border-subtle); border-radius: var(--hive-radius-2xl); padding: clamp(2rem, 4vw, 2.5rem); box-shadow: var(--hive-shadow-card); display: flex; flex-direction: column; justify-content: space-between;">
-          <div>
-            <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
-              <div style="width: 48px; height: 48px; border-radius: 50%; background: var(--hive-gold-50); border: 1px solid var(--hive-gold-200); display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--hive-gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
-                  <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
-                </svg>
-              </div>
-              <div>
-                <span class="badge badge-navy" style="font-size: 0.6875rem;">TENET 04</span>
-                <h3 style="font-family: var(--hive-font-display); font-size: 1.25rem; font-weight: 700; color: var(--hive-navy-900); margin: 0.25rem 0 0;">
-                  Firm Data Separation
-                </h3>
-              </div>
-            </div>
-            
-            <p style="font-size: 0.9375rem; color: var(--hive-text-secondary); line-height: 1.7; margin-bottom: 1.5rem;">
-              Each firm's data is separated at the database level for firm users, so an adjuster at Firm A cannot access files from Firm B.
-            </p>
-
-            <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.75rem; font-size: 0.875rem; color: var(--hive-text-secondary);">
-              <li style="display: flex; align-items: flex-start; gap: 0.65rem;">
-                <svg width="14" height="12" viewBox="0 0 34 30" fill="var(--hive-gold-honey)" style="flex-shrink: 0; margin-top: 3px;" aria-hidden="true">
-                  <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z"></path>
-                </svg>
-                <span><strong style="color: var(--hive-navy-900);">Database-Level Separation:</strong> Each firm's data is separated at the database level for firm users.</span>
-              </li>
-              <li style="display: flex; align-items: flex-start; gap: 0.65rem;">
-                <svg width="14" height="12" viewBox="0 0 34 30" fill="var(--hive-gold-honey)" style="flex-shrink: 0; margin-top: 3px;" aria-hidden="true">
-                  <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z"></path>
-                </svg>
-                <span><strong style="color: var(--hive-navy-900);">Encryption in Transit:</strong> Data is encrypted in transit between your device and ClaimHive via TLS.</span>
-              </li>
-              <li style="display: flex; align-items: flex-start; gap: 0.65rem;">
-                <svg width="14" height="12" viewBox="0 0 34 30" fill="var(--hive-gold-honey)" style="flex-shrink: 0; margin-top: 3px;" aria-hidden="true">
-                  <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z"></path>
-                </svg>
-                <span><strong style="color: var(--hive-navy-900);">Tamper-Evident Audit Logs:</strong> Access timestamps and document actions are recorded for security and compliance.</span>
-              </li>
-            </ul>
-          </div>
-
-          <div style="margin-top: 1.75rem; padding-top: 1.25rem; border-top: 1px solid var(--hive-border-subtle); font-size: 0.8125rem; color: var(--hive-text-muted); display: flex; align-items: center; justify-content: space-between;">
-            <span>Database-level separation</span>
-            <span style="font-weight: 600; color: var(--hive-gold-deep);">Encrypted OAuth tokens</span>
-          </div>
-        </div>
-
-        <!-- TENET 5: DIRECT SENIOR ESCALATION -->
-        <div style="background: #FFFFFF; border: 1.5px solid var(--hive-border-subtle); border-radius: var(--hive-radius-2xl); padding: clamp(2rem, 4vw, 2.5rem); box-shadow: var(--hive-shadow-card); display: flex; flex-direction: column; justify-content: space-between;">
-          <div>
-            <div style="display: flex; align-items: center; gap: 1rem; margin-bottom: 1.5rem;">
-              <div style="width: 48px; height: 48px; border-radius: 50%; background: var(--hive-gold-50); border: 1px solid var(--hive-gold-200); display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
-                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--hive-gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
-                </svg>
-              </div>
-              <div>
-                <span class="badge badge-navy" style="font-size: 0.6875rem;">TENET 05</span>
-                <h3 style="font-family: var(--hive-font-display); font-size: 1.25rem; font-weight: 700; color: var(--hive-navy-900); margin: 0.25rem 0 0;">
-                  Direct Senior Leadership Escalation
-                </h3>
-              </div>
-            </div>
-            
-            <p style="font-size: 0.9375rem; color: var(--hive-text-secondary); line-height: 1.7; margin-bottom: 1.5rem;">
-              When carrier counsel serves a formal subpoena or an adjuster loses field hardware in an active hurricane zone, you don't file a ticket with an offshore call center.
-            </p>
-
-            <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 0.75rem; font-size: 0.875rem; color: var(--hive-text-secondary);">
-              <li style="display: flex; align-items: flex-start; gap: 0.65rem;">
-                <svg width="14" height="12" viewBox="0 0 34 30" fill="var(--hive-gold-honey)" style="flex-shrink: 0; margin-top: 3px;" aria-hidden="true">
-                  <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z"></path>
-                </svg>
-                <span><strong style="color: var(--hive-navy-900);">Direct US Senior Support:</strong> Priority contact with Josh Read and our senior technical leadership team.</span>
-              </li>
-              <li style="display: flex; align-items: flex-start; gap: 0.65rem;">
-                <svg width="14" height="12" viewBox="0 0 34 30" fill="var(--hive-gold-honey)" style="flex-shrink: 0; margin-top: 3px;" aria-hidden="true">
-                  <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z"></path>
-                </svg>
-                <span><strong style="color: var(--hive-navy-900);">Emergency Account Lock:</strong> Immediate 1-call session revocation if field tablets or laptops are misplaced.</span>
-              </li>
-              <li style="display: flex; align-items: flex-start; gap: 0.65rem;">
-                <svg width="14" height="12" viewBox="0 0 34 30" fill="var(--hive-gold-honey)" style="flex-shrink: 0; margin-top: 3px;" aria-hidden="true">
-                  <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z"></path>
-                </svg>
-                <span><strong style="color: var(--hive-navy-900);">Legal Hold Assistance:</strong> Prompt assistance freezing files for formal appraisal or bad-faith litigation.</span>
-              </li>
-            </ul>
-          </div>
-
-          <div style="margin-top: 1.75rem; padding-top: 1.25rem; border-top: 1px solid var(--hive-border-subtle); font-size: 0.8125rem; color: var(--hive-text-muted); display: flex; align-items: center; justify-content: space-between;">
-            <span>Founder-level accountability</span>
-            <span style="font-weight: 600; color: var(--hive-gold-deep);">Zero support runarounds</span>
-          </div>
-        </div>
-
-      </div>
-
-      <!-- DATA SOVEREIGNTY ARCHITECTURE DIAGRAM -->
-      <div style="margin-top: 5rem; background: #FFFFFF; border: 1.5px solid var(--hive-border-subtle); border-radius: var(--hive-radius-2xl); padding: clamp(2rem, 4vw, 3.5rem); box-shadow: var(--hive-shadow-card);">
-        <div style="text-align: center; max-width: 650px; margin: 0 auto 3rem;">
-          <span class="badge badge-gold">
-            <span class="hive-star-gold">✦</span> SECURE DATA FLOW
-          </span>
-          <h2 style="font-family: var(--hive-font-heading); font-size: clamp(1.75rem, 3vw, 2.375rem); color: var(--hive-navy-900); margin: 0.75rem 0 0.5rem; font-weight: 700; letter-spacing: -0.02em;">
-            How Your Files Move Through the Vault
-          </h2>
-          <p style="font-size: 1rem; color: var(--hive-text-secondary); margin: 0; line-height: 1.6;">
-            Isolated at every stage. Never exposed to public search indexing or third-party ad networks.
-          </p>
-        </div>
-
-        <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 1.5rem;">
-          
-          <!-- STEP 1 -->
-          <div style="background: var(--hive-canvas); border: 1px solid var(--hive-border-subtle); border-radius: var(--hive-radius-xl); padding: 1.75rem 1.25rem; text-align: center; display: flex; flex-direction: column; justify-content: space-between;">
-            <div>
-              <div style="width: 44px; height: 44px; border-radius: 50%; background: var(--hive-gold-50); border: 1px solid var(--hive-gold-200); display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem;">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--hive-gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <rect x="5" y="2" width="14" height="20" rx="2" ry="2"></rect>
-                  <line x1="12" y1="18" x2="12.01" y2="18"></line>
-                </svg>
-              </div>
-              <div style="font-family: var(--hive-font-mono); font-size: 0.6875rem; font-weight: 700; color: var(--hive-gold-deep); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.25rem;">
-                STAGE 01
-              </div>
-              <div style="font-family: var(--hive-font-display); font-weight: 700; font-size: 1.0625rem; color: var(--hive-navy-900); margin-bottom: 0.5rem;">
-                Field Intake
-              </div>
-              <p style="font-size: 0.875rem; color: var(--hive-text-secondary); line-height: 1.55; margin: 0;">
-                Loss photos &amp; dec sheets captured on mobile or desktop in the field.
-              </p>
-            </div>
-            <div style="margin-top: 1.25rem; font-family: var(--hive-font-mono); font-size: 0.6875rem; font-weight: 600; color: var(--hive-navy-900); background: #FFFFFF; padding: 0.35rem 0.5rem; border-radius: var(--hive-radius-sm); border: 1px solid var(--hive-border-subtle);">
-              TLS 1.3 Transport
-            </div>
-          </div>
-
-          <!-- STEP 2 -->
-          <div style="background: var(--hive-canvas); border: 1px solid var(--hive-border-subtle); border-radius: var(--hive-radius-xl); padding: 1.75rem 1.25rem; text-align: center; display: flex; flex-direction: column; justify-content: space-between;">
-            <div>
-              <div style="width: 44px; height: 44px; border-radius: 50%; background: var(--hive-gold-50); border: 1px solid var(--hive-gold-200); display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem;">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--hive-gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
-                </svg>
-              </div>
-              <div style="font-family: var(--hive-font-mono); font-size: 0.6875rem; font-weight: 700; color: var(--hive-gold-deep); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.25rem;">
-                STAGE 02
-              </div>
-              <div style="font-family: var(--hive-font-display); font-weight: 700; font-size: 1.0625rem; color: var(--hive-navy-900); margin-bottom: 0.5rem;">
-                Isolated Vault
-              </div>
-              <p style="font-size: 0.875rem; color: var(--hive-text-secondary); line-height: 1.55; margin: 0;">
-                Stored per firm with Firebase Storage or local server storage.
-              </p>
-            </div>
-            <div style="margin-top: 1.25rem; font-family: var(--hive-font-mono); font-size: 0.6875rem; font-weight: 600; color: var(--hive-navy-900); background: #FFFFFF; padding: 0.35rem 0.5rem; border-radius: var(--hive-radius-sm); border: 1px solid var(--hive-border-subtle);">
-              Encrypted in Transit
-            </div>
-          </div>
-
-          <!-- STEP 3 -->
-          <div style="background: var(--hive-canvas); border: 1px solid var(--hive-border-subtle); border-radius: var(--hive-radius-xl); padding: 1.75rem 1.25rem; text-align: center; display: flex; flex-direction: column; justify-content: space-between;">
-            <div>
-              <div style="width: 44px; height: 44px; border-radius: 50%; background: var(--hive-gold-50); border: 1px solid var(--hive-gold-200); display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem;">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--hive-gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="16 18 22 12 16 6"></polyline>
-                  <polyline points="8 6 2 12 8 18"></polyline>
-                </svg>
-              </div>
-              <div style="font-family: var(--hive-font-mono); font-size: 0.6875rem; font-weight: 700; color: var(--hive-gold-deep); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.25rem;">
-                STAGE 03
-              </div>
-              <div style="font-family: var(--hive-font-display); font-weight: 700; font-size: 1.0625rem; color: var(--hive-navy-900); margin-bottom: 0.5rem;">
-                Ephemeral AI
-              </div>
-              <p style="font-size: 0.875rem; color: var(--hive-text-secondary); line-height: 1.55; margin: 0;">
-                Policy limit extraction and timeline parsing through our AI proxy.
-              </p>
-            </div>
-            <div style="margin-top: 1.25rem; font-family: var(--hive-font-mono); font-size: 0.6875rem; font-weight: 600; color: var(--hive-navy-900); background: #FFFFFF; padding: 0.35rem 0.5rem; border-radius: var(--hive-radius-sm); border: 1px solid var(--hive-border-subtle);">
-              No Public Model Training
-            </div>
-          </div>
-
-          <!-- STEP 4 -->
-          <div style="background: var(--hive-canvas); border: 1px solid var(--hive-border-subtle); border-radius: var(--hive-radius-xl); padding: 1.75rem 1.25rem; text-align: center; display: flex; flex-direction: column; justify-content: space-between;">
-            <div>
-              <div style="width: 44px; height: 44px; border-radius: 50%; background: var(--hive-gold-50); border: 1px solid var(--hive-gold-200); display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem;">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="var(--hive-gold-deep)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"></path>
-                  <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"></path>
-                </svg>
-              </div>
-              <div style="font-family: var(--hive-font-mono); font-size: 0.6875rem; font-weight: 700; color: var(--hive-gold-deep); text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 0.25rem;">
-                STAGE 04
-              </div>
-              <div style="font-family: var(--hive-font-display); font-weight: 700; font-size: 1.0625rem; color: var(--hive-navy-900); margin-bottom: 0.5rem;">
-                Controlled Access
-              </div>
-              <p style="font-size: 0.875rem; color: var(--hive-text-secondary); line-height: 1.55; margin: 0;">
-                Claim records and documents are available within your firm's workspace to the users who have access.
-              </p>
-            </div>
-            <div style="margin-top: 1.25rem; font-family: var(--hive-font-mono); font-size: 0.6875rem; font-weight: 600; color: var(--hive-navy-900); background: #FFFFFF; padding: 0.35rem 0.5rem; border-radius: var(--hive-radius-sm); border: 1px solid var(--hive-border-subtle);">
-              Firm-Level Access
-            </div>
-          </div>
-
+        <div class="security-block">
+          <h2>Questions about security</h2>
+          <p>For questions about security, email <a href="mailto:hello@claimhive.app?subject=Security%20question">hello@claimhive.app</a>.</p>
         </div>
       </div>
+    </section>
 
-    </div>
-  </section>
-
-  <!-- FINAL SCARCITY CTA SECTION -->
-  <section class="section-spacious" style="text-align: center; padding-top: 1rem;">
-    <div class="container container-reading">
-      <svg width="46" height="40" viewBox="0 0 34 30" fill="none" stroke="var(--hive-gold-honey)" stroke-width="2" aria-hidden="true">
-        <path d="M9.5 2 L24.5 2 L32 15 L24.5 28 L9.5 28 L2 15 Z"></path>
-      </svg>
-      <h2 style="font-family: var(--hive-font-heading); font-size: clamp(2.25rem, 4.5vw, 3.5rem); font-weight: 700; line-height: 1.15; color: var(--hive-navy-900); margin: 1.25rem 0 0; letter-spacing: -0.02em;">
-        Beta is open.<br>
-        <span class="font-editorial-italic" style="color: var(--hive-gold-deep); font-weight: 400;">Space is limited.</span>
-      </h2>
-      <p style="font-size: 1.125rem; color: var(--hive-text-secondary); margin: 1rem auto 0; max-width: 600px; line-height: 1.6;">
-        Have a specific enterprise security review, vendor compliance questionnaire, or custom NDA? We review them directly with managing partners.
-      </p>
-      <div style="margin-top: 2.25rem; display: flex; gap: 1rem; justify-content: center; flex-wrap: wrap;">
-        <a href="/request?cohort=beta" class="btn btn-lg btn-gold" data-cta-location="page_end">
-          <span>Request beta access</span>
-          <span class="hive-star-icon">✦</span>
-        </a>
-        <a href="mailto:hello@claimhive.app?subject=Security%20%26%20Compliance%20Inquiry" class="btn btn-lg btn-outline" style="color: var(--hive-navy-900); border-color: var(--hive-border-default);">
-          <span>Submit Security Review</span>
-        </a>
+    <section class="closing-cta">
+      <div class="day-wrap">
+        <h2 class="closing-heading">See it on your own claims.</h2>
+        <div class="closing-actions">
+          <a href="/request" class="btn-primary" data-cta-location="security_close">Start free for 60 days</a>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
-  <!-- GLOBAL FOOTER (STANDARDIZED ACROSS ALL PAGES) -->
   <footer class="site-footer">
-    <div class="container container-wide">
+    <div class="day-wrap">
       <div class="footer-top">
         <div class="footer-brand">
           <img src="assets/claim-hive-horizontal.svg" alt="ClaimHive" class="footer-logo-img" width="155" height="38" loading="lazy" decoding="async">
@@ -672,13 +244,12 @@
 
         <div class="footer-nav-col">
           <div class="footer-nav-title">Release dates</div>
-          <span style="font-size: 0.8125rem; color: #CBD5E1;">Beta: Open</span>
-          <span style="font-size: 0.8125rem; color: var(--hive-gold-honey); margin-top: 0.5rem;">✦ 24 Exclusive Capabilities</span>
+          <span>Now open</span>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <div>© 2026 ClaimHive Inc. Built for licensed public adjusters across the United States.</div>
+        <div>&copy; 2027 ClaimHive Inc. Built for licensed public adjusters across the United States.</div>
         <div>No Public Model Training</div>
       </div>
     </div>
