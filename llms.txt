@@ -37,6 +37,7 @@ ClaimHive is a cloud-based practice management and document-automation platform 
 - Start free for 60 days: https://claimhive.app/request
 - Security: https://claimhive.app/security
 - About: https://claimhive.app/about
+- Partners: https://claimhive.app/partners — Partners earn 20% of each referred seat's monthly subscription for the first 12 months. At today's $60 seat price, that's $12 a month per seat. No ClaimHive account is needed to apply.
 - Privacy: https://claimhive.app/privacy
 - Terms: https://claimhive.app/terms
 - Start: https://claimhive.app/start
