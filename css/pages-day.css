@@ -605,3 +605,11 @@ body.page-day {
     grid-template-columns: 1fr;
   }
 }
+
+/* About: founder and origin at the top of the page. */
+.about-origin {
+  margin-top: 0.25rem;
+}
+.founder-row--top {
+  margin: 0 0 1.5rem;
+}
