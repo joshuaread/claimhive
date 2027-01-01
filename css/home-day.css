@@ -897,7 +897,7 @@ a {
 
 .footer-top {
   display: grid;
-  grid-template-columns: minmax(0, 1.4fr) repeat(2, minmax(0, 0.8fr));
+  grid-template-columns: minmax(0, 1.4fr) repeat(3, minmax(0, 0.8fr));
   gap: 2.5rem;
   padding-bottom: 2.25rem;
   border-bottom: 1px solid var(--day-rule);
