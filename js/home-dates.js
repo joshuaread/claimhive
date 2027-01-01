@@ -44,6 +44,11 @@
       el.textContent = stamp(date, '8:18 AM');
     } else if (format === 'stamp') {
       el.textContent = stamp(date, el.getAttribute('data-sample-time'));
+    } else if (format === 'weekday') {
+      el.textContent = weekdayLong.format(date);
+      el.closest('.rem-title, .settled p').classList.add('sample-due-reserved');
+    } else if (format === 'full') {
+      el.textContent = monthShort.format(date) + ' ' + date.getDate() + ', ' + date.getFullYear();
     } else if (format === 'short') {
       el.textContent = monthShort.format(date) + ' ' + date.getDate();
     } else if (format === 'due') {

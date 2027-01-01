@@ -601,3 +601,19 @@
     font-size: 1.125rem;
   }
 }
+
+/* Reserve the space of the widest due weekday so the cards keep their
+   size on every day of the week. Without JavaScript, Friday stays as written. */
+.sample-due-reserved {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+}
+.sample-due-reserved::before,
+.sample-due-reserved > .sample-due-text {
+  grid-area: 1 / 1;
+}
+.sample-due-reserved::before {
+  content: "Proof of loss due Wednesday";
+  visibility: hidden;
+  pointer-events: none;
+}
