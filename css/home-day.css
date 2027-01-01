@@ -1709,21 +1709,6 @@ a {
   }
 }
 
-/* Quiet label identifying generated scenes as illustrations. */
-.photo-caption {
-  position: absolute;
-  right: 12px;
-  bottom: 12px;
-  z-index: 1;
-  padding: 3px 8px;
-  border-radius: 4px;
-  background: var(--day-paper);
-  color: var(--day-ink-soft);
-  font-family: var(--day-sans);
-  font-size: 0.75rem;
-  line-height: 1.4;
-  pointer-events: none;
-}
 
 /* Scroll motion: opacity and transforms only. */
 @media (prefers-reduced-motion: no-preference) {
