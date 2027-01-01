@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="color-scheme" content="only light">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Privacy Policy | ClaimHive</title>
   <meta name="description" content="Plain-English privacy policy for ClaimHive, including how we handle Google user data. No public AI model training on claim files.">
@@ -58,7 +59,7 @@
         "url": "https://claimhive.app/assets/claim-hive-logo.png"
       },
       "email": "hello@claimhive.app",
-      "description": "ClaimHive is an AI command center and CRM for licensed U.S. public adjusting firms. Beta is open.",
+      "description": "ClaimHive is an AI command center and CRM for licensed U.S. public adjusting firms. Now open.",
       "sameAs": [
         "https://www.linkedin.com/company/claimhive/",
         "https://x.com/ClaimHiveApp",
@@ -78,22 +79,28 @@
   ]
 }
   </script>
+  <link rel="stylesheet" href="css/home-day.css">
+  <link rel="stylesheet" href="css/pages-day.css">
+  <link rel="stylesheet" href="css/legacy-day.css">
 </head>
-<body class="bg-serene">
+<body class="home-day page-day legacy-day">
+  <a href="#main-content" class="skip-link">Skip to content</a>
 
-  <!-- TOP ASSURANCE BAR -->
-  <div class="top-assurance-bar">
-    <span class="hide-mobile">PLAIN ENGLISH • NO LEGALESE TRAPS &nbsp;•&nbsp;</span>
-    <span>ZERO SALE OF ADJUSTER OR CLIENT DATA</span>
-    &nbsp;•&nbsp;
-    <span class="highlight">✦ NO PUBLIC AI MODEL TRAINING ON CLAIM FILES</span>
+  <div class="announce-bar" role="region" aria-label="Launch announcement">
+    <div class="announce-inner">
+      <span>Now open</span>
+      <span class="announce-dot" aria-hidden="true">·</span>
+      <span>Launched Jan 1, 2027</span>
+      <span class="announce-dot" aria-hidden="true">·</span>
+      <span class="announce-strong">Free for 60 days</span>
+    </div>
   </div>
 
   <!-- STICKY SITE HEADER -->
   <header class="site-header">
-    <div class="container container-wide">
-      <nav class="nav-bar">
-        <a href="/" class="brand-logo-link">
+    <div class="day-wrap">
+      <nav class="nav-bar" aria-label="Primary">
+        <a href="/" class="brand-logo-link" aria-label="ClaimHive Home">
           <img src="assets/claim-hive-horizontal.svg" alt="ClaimHive" class="brand-logo-img" width="155" height="38">
         </a>
 
@@ -101,33 +108,25 @@
           <li><a href="/" class="nav-link">Home</a></li>
           <li><a href="/product" class="nav-link">Product</a></li>
           <li><a href="/pricing" class="nav-link">Pricing</a></li>
-          <li><a href="/about" class="nav-link">About Us</a></li>
-          <li><a href="/security" class="nav-link">Security &amp; Trust</a></li>
+          <li><a href="/about" class="nav-link active">About Us</a></li>
         </ul>
 
         <div class="nav-actions">
-          <a href="/request?cohort=beta" class="btn btn-sm btn-gold" data-cta-location="nav">
-            <span>Request beta access</span>
-            <span class="hive-star-icon">✦</span>
-          </a>
-          <button class="mobile-toggle" aria-label="Toggle Navigation">☰</button>
+          <a href="/request" class="btn-primary btn-nav" data-cta-location="nav">Start free for 60 days</a>
+          <button class="mobile-toggle" type="button" aria-label="Toggle Navigation" aria-controls="mobile-navigation" aria-expanded="false">☰</button>
         </div>
       </nav>
     </div>
   </header>
 
   <!-- MOBILE MENU DRAWER -->
-  <div class="mobile-menu-drawer">
+  <nav class="mobile-menu-drawer" id="mobile-navigation" aria-label="Mobile navigation">
     <a href="/" class="nav-link">Home</a>
-    <a href="/product" class="nav-link">Product (Six Hubs)</a>
+    <a href="/product" class="nav-link">Product</a>
     <a href="/pricing" class="nav-link">Pricing ($60 + AI usage)</a>
-    <a href="/about" class="nav-link">About Us</a>
-    <a href="/security" class="nav-link">Security &amp; Trust</a>
-    <div style="margin-top: 1.5rem;">
-      <a href="/request?cohort=beta" class="btn btn-lg btn-gold" style="width: 100%; text-align: center;" data-cta-location="mobile_nav">
-        Request beta access ✦
-      </a>
-    </div>
+    <a href="/about" class="nav-link active">About Us</a>
+    <a href="/request" class="btn-primary" data-cta-location="mobile_nav">Start free for 60 days</a>
+  </nav>
   </div>
 
   <!-- HERO SECTION -->
@@ -140,7 +139,7 @@
         Privacy Policy
       </h1>
       <p class="page-hero-subtitle">
-        Last updated: October 31, 2026 • Effective immediately for all ClaimHive accounts.
+        Last updated: December 31, 2026 • Effective immediately for all ClaimHive accounts.
       </p>
     </div>
   </section>
@@ -170,7 +169,7 @@
         </aside>
 
         <!-- MAIN EDITORIAL CONTENT -->
-        <main class="legal-content-card">
+        <main id="main-content" class="legal-content-card">
           
           <!-- SECTION 1 -->
           <article id="summary" class="legal-article-section">
@@ -213,7 +212,6 @@
               <li>Executing file docketing, automatic policy limits extraction, and photo sorting.</li>
               <li>Calculating and monitoring state-specific statutory deadlines (e.g., 60-day Proof of Loss statutory clocks).</li>
               <li>Generating pre-drafted carrier letters and scheduling the daily Next Action morning docket.</li>
-              <li>Providing policyholders with a private, read-only status view of their ongoing claim.</li>
               <li>Diagnosing software bugs, preventing malicious access, and verifying system uptime.</li>
             </ul>
             <p style="color: var(--hive-text-secondary); line-height: 1.8; margin-top: 1rem;">
@@ -403,7 +401,7 @@
 
   <!-- GLOBAL FOOTER (STANDARDIZED ACROSS ALL PAGES) -->
   <footer class="site-footer">
-    <div class="container container-wide">
+    <div class="day-wrap">
       <div class="footer-top">
         <div class="footer-brand">
           <img src="assets/claim-hive-horizontal.svg" alt="ClaimHive" class="footer-logo-img" width="155" height="38" loading="lazy" decoding="async">
@@ -448,13 +446,12 @@
 
         <div class="footer-nav-col">
           <div class="footer-nav-title">Release dates</div>
-          <span style="font-size: 0.8125rem; color: #CBD5E1;">Beta: Open</span>
-          <span style="font-size: 0.8125rem; color: var(--hive-gold-honey); margin-top: 0.5rem;">✦ 24 Exclusive Capabilities</span>
+          <span>Now open</span>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <div>© 2026 ClaimHive Inc. Built for licensed public adjusters across the United States.</div>
+        <div>&copy; 2027 ClaimHive Inc. Built for licensed public adjusters across the United States.</div>
         <div>No Public Model Training</div>
       </div>
     </div>

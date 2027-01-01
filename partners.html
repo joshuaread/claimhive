@@ -3,6 +3,7 @@
 
 <head>
   <meta charset="UTF-8">
+  <meta name="color-scheme" content="only light">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>ClaimHive Partner Program | Refer Public Adjusters</title>
   <meta name="description" content="Earn 20% of each referred seat's subscription for 12 months. Apply to become a ClaimHive partner with your name and email. No ClaimHive account needed.">
@@ -26,13 +27,12 @@
   <!-- Typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" onload="this.onload=null;this.rel='stylesheet'">
-  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Merriweather:ital,wght@0,300;0,400;0,700;0,900;1,300;1,400;1,700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400;1,6..72,500&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"></noscript>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap" onload="this.onload=null;this.rel='stylesheet'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap"></noscript>
 
   <!-- Core Stylesheets -->
-  <link rel="stylesheet" href="css/tokens.css">
-  <link rel="stylesheet" href="css/components.css">
-  <link rel="stylesheet" href="css/site.css">
+  <link rel="stylesheet" href="css/home-day.css">
+  <link rel="stylesheet" href="css/pages-day.css">
 
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
@@ -85,7 +85,7 @@
           "name": "What does ClaimHive cost for firms?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "ClaimHive is software for licensed U.S. public adjusting firms. Free for 60 days, then $60 per seat per month plus AI usage."
+            "text": "ClaimHive is software for licensed U.S. public adjusting firms. Free for 60 days, then $60 per seat per month plus AI usage. Your price stays locked as long as you stay subscribed. From June 1, 2027, new subscribers pay $80 per seat per month plus AI usage."
           }
         }
       ]
@@ -93,22 +93,33 @@
   ]
 }
   </script>
+  <style>
+    .partners-copy {
+      font-size: 1.05rem;
+      line-height: 1.55;
+      margin-top: 1.25rem;
+    }
+    .partners-pricing-link {
+      margin-top: 1.5rem;
+    }
+  </style>
 </head>
+<body class="home-day page-day">
+  <a href="#main-content" class="skip-link">Skip to content</a>
 
-<body class="bg-serene">
-
-  <!-- TOP ASSURANCE / SCARCITY STRIP -->
-  <div class="top-assurance-bar">
-    <span class="hide-mobile">Beta: Open &nbsp;•&nbsp;</span>
-    <span>NOW OPEN / LAUNCHED JAN 1, 2027</span>
-    &nbsp;•&nbsp;
-    <span class="highlight">✦ CLAIM CRM, CHIP AND BACK OFFICE INCLUDED • NO PUBLIC MODEL TRAINING</span>
+  <div class="announce-bar" role="region" aria-label="Launch announcement">
+    <div class="announce-inner">
+      <span>Now open</span>
+      <span class="announce-dot" aria-hidden="true">·</span>
+      <span>Launched Jan 1, 2027</span>
+      <span class="announce-dot" aria-hidden="true">·</span>
+      <span class="announce-strong">Free for 60 days</span>
+    </div>
   </div>
 
-  <!-- STICKY SITE HEADER -->
   <header class="site-header">
-    <div class="container container-wide">
-      <nav class="nav-bar">
+    <div class="day-wrap">
+      <nav class="nav-bar" aria-label="Primary">
         <a href="/" class="brand-logo-link" aria-label="ClaimHive Home">
           <img src="assets/claim-hive-horizontal.svg" alt="ClaimHive" class="brand-logo-img" width="155" height="38">
         </a>
@@ -121,130 +132,108 @@
         </ul>
 
         <div class="nav-actions">
-          <a href="/request?cohort=beta" class="btn btn-sm btn-gold" data-cta-location="nav">
-            <span>Request beta access</span>
-            <span class="hive-star-icon">✦</span>
-          </a>
-          <button class="mobile-toggle" aria-label="Toggle Navigation">☰</button>
+          <a href="/request" class="btn-primary btn-nav" data-cta-location="nav">Start free for 60 days</a>
+          <button class="mobile-toggle" type="button" aria-label="Toggle Navigation" aria-controls="mobile-navigation" aria-expanded="false">☰</button>
         </div>
       </nav>
     </div>
   </header>
 
-  <!-- MOBILE MENU DRAWER -->
-  <div class="mobile-menu-drawer">
+  <nav class="mobile-menu-drawer" id="mobile-navigation" aria-label="Mobile navigation">
     <a href="/" class="nav-link">Home</a>
-    <a href="/product" class="nav-link">Product (Six Hubs)</a>
+    <a href="/product" class="nav-link">Product</a>
     <a href="/pricing" class="nav-link">Pricing ($60 + AI usage)</a>
     <a href="/about" class="nav-link">About Us</a>
-    <div style="margin-top: 1.5rem;">
-      <a href="/request?cohort=beta" class="btn btn-lg btn-gold" style="width: 100%; text-align: center;" data-cta-location="mobile_nav">
-        Request beta access ✦
-      </a>
-    </div>
-  </div>
+    <a href="/request" class="btn-primary" data-cta-location="mobile_nav">Start free for 60 days</a>
+  </nav>
 
   <main id="main-content">
-  <!-- HERO SECTION -->
-  <section class="hero-spacious" style="padding-bottom: clamp(2.5rem, 5vw, 4.5rem); text-align: center;">
-    <div class="container container-narrow">
-      <h1 class="page-hero-title"
-        style="font-size: clamp(2.25rem, 4.5vw, 3.75rem); line-height: 1.15; color: var(--hive-ink); margin-bottom: 1.25rem; letter-spacing: -0.025em;">
-        Become a ClaimHive partner
-      </h1>
-      <p class="page-hero-subtitle"
-        style="font-size: clamp(1.0625rem, 2vw, 1.25rem); color: var(--hive-text-secondary); max-width: 640px; margin: 0 auto 2.5rem; line-height: 1.65;">
-        Refer licensed U.S. public adjusting firms to ClaimHive and earn 20% of each referred seat's subscription for 12 months.
-      </p>
-      <a href="https://ops.claimhive.app/partners" class="btn btn-lg btn-gold" data-cta-location="partners_hero">
-          <span>Apply to be a partner</span>
-        </a>
-    </div>
-  </section>
-
-  <!-- HOW IT WORKS -->
-  <section class="section-spacious" style="padding-top: 0;">
-    <div class="container container-wide">
-      <div style="text-align: center; max-width: 720px; margin: 0 auto 2.5rem;">
-        <h2 style="font-family: var(--hive-font-heading); font-size: clamp(2rem, 4vw, 3rem); font-weight: 700; color: var(--hive-navy-900); line-height: 1.2; letter-spacing: -0.02em; margin-bottom: 1rem; margin-bottom: 0;">How it works</h2>
-      </div>
-      <ol style="display: grid; grid-template-columns: repeat(auto-fit, minmax(min(290px, 100%), 1fr)); gap: 1.75rem; list-style: none; padding: 0; margin: 0;">
-          <li style="padding: clamp(1.5rem, 4vw, 3rem); border-radius: var(--hive-radius-2xl); background: #FFFFFF; border: 1.5px solid var(--hive-border-subtle); box-shadow: var(--hive-shadow-card); display: flex; flex-direction: column;">
-            <h3 style="font-family: var(--hive-font-display); font-size: 1.35rem; font-weight: 700; color: var(--hive-navy-900); margin: 0 0 0.75rem; letter-spacing: -0.015em;">1. Apply</h3>
-            <p style="font-family: var(--hive-font-body); font-size: 1.0625rem; color: var(--hive-text-secondary); line-height: 1.65; margin: 0;">Enter your name and email on the partner application form. You can also add an optional note.</p>
-          </li>
-          <li style="padding: clamp(1.5rem, 4vw, 3rem); border-radius: var(--hive-radius-2xl); background: #FFFFFF; border: 1.5px solid var(--hive-border-subtle); box-shadow: var(--hive-shadow-card); display: flex; flex-direction: column;">
-            <h3 style="font-family: var(--hive-font-display); font-size: 1.35rem; font-weight: 700; color: var(--hive-navy-900); margin: 0 0 0.75rem; letter-spacing: -0.015em;">2. Get approved</h3>
-            <p style="font-family: var(--hive-font-body); font-size: 1.0625rem; color: var(--hive-text-secondary); line-height: 1.65; margin: 0;">ClaimHive reviews each application. Approved partners get their own referral link.</p>
-          </li>
-          <li style="padding: clamp(1.5rem, 4vw, 3rem); border-radius: var(--hive-radius-2xl); background: #FFFFFF; border: 1.5px solid var(--hive-border-subtle); box-shadow: var(--hive-shadow-card); display: flex; flex-direction: column;">
-            <h3 style="font-family: var(--hive-font-display); font-size: 1.35rem; font-weight: 700; color: var(--hive-navy-900); margin: 0 0 0.75rem; letter-spacing: -0.015em;">3. Share your link</h3>
-            <p style="font-family: var(--hive-font-body); font-size: 1.0625rem; color: var(--hive-text-secondary); line-height: 1.65; margin: 0;">Share your referral link with licensed U.S. public adjusting firms.</p>
-          </li>
-      </ol>
-    </div>
-  </section>
-
-  <!-- EARNINGS -->
-  <section class="section-spacious" style="padding-top: 0;">
-    <div class="container container-narrow">
-      <div style="text-align: center; max-width: 720px; margin: 0 auto 2.5rem;">
-        <h2 style="font-family: var(--hive-font-heading); font-size: clamp(2rem, 4vw, 3rem); font-weight: 700; color: var(--hive-navy-900); line-height: 1.2; letter-spacing: -0.02em; margin-bottom: 1rem; margin-bottom: 0;">What you earn</h2>
-      </div>
-      <div style="padding: clamp(1.5rem, 4vw, 3rem); border-radius: var(--hive-radius-2xl); background: #FFFFFF; border: 1.5px solid var(--hive-border-subtle); box-shadow: var(--hive-shadow-card); display: flex; flex-direction: column; text-align: center;">
-        <p style="font-family: var(--hive-font-heading); font-size: clamp(2.5rem, 5vw, 3.5rem); font-weight: 700; color: var(--hive-navy-900); line-height: 1.15; margin: 0 0 1rem;">20%</p>
-        <p style="font-family: var(--hive-font-body); font-size: 1.0625rem; color: var(--hive-text-secondary); line-height: 1.65; margin: 0;">Partners earn 20% of each referred seat's monthly subscription for the first 12 months. At today's $60 seat price, that's $12 a month per seat.</p>
-        <p style="font-family: var(--hive-font-body); font-size: 1rem; color: var(--hive-text-secondary); line-height: 1.65; margin: 0.75rem 0 0;">Payouts are made by hand. No self-referrals: if the partner and the person creating the referred firm use the same email address, the referral is not credited.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- AUDIENCE -->
-  <section class="section-spacious" style="padding-top: 0; text-align: center;">
-    <div class="container container-narrow">
-      <h2 style="font-family: var(--hive-font-heading); font-size: clamp(2rem, 4vw, 3rem); font-weight: 700; color: var(--hive-navy-900); line-height: 1.2; letter-spacing: -0.02em; margin-bottom: 1rem;">Who it's for</h2>
-      <p style="font-family: var(--hive-font-body); font-size: 1.0625rem; color: var(--hive-text-secondary); line-height: 1.65; margin: 0;">The program is for people who work with public adjusting firms. You do not need a ClaimHive account to apply.</p>
-    </div>
-  </section>
-
-  <!-- FAQ -->
-  <section class="section-spacious" style="padding-top: 0;">
-    <div class="container container-reading">
-      <div style="text-align: center; max-width: 720px; margin: 0 auto 2.5rem;">
-        <h2 style="font-family: var(--hive-font-heading); font-size: clamp(2rem, 4vw, 3rem); font-weight: 700; color: var(--hive-navy-900); line-height: 1.2; letter-spacing: -0.02em; margin-bottom: 1rem; margin-bottom: 0;">Frequently asked questions</h2>
-      </div>
-        <div style="padding: 2rem 0; border-top: 1px solid var(--hive-border-subtle);">
-          <h3 style="font-family: var(--hive-font-display); font-size: 1.1875rem; font-weight: 700; color: var(--hive-navy-900); margin-bottom: 0.5rem;">Do I need a ClaimHive account?</h3>
-          <p style="font-family: var(--hive-font-body); font-size: 1rem; color: var(--hive-text-secondary); line-height: 1.65; margin: 0;">No. You can apply with your name and email without a ClaimHive account.</p>
+    <section class="page-hero">
+      <div class="day-wrap">
+        <h1>Become a ClaimHive partner</h1>
+        <p class="page-lead">Refer licensed U.S. public adjusting firms to ClaimHive and earn 20% of each referred seat's subscription for 12 months.</p>
+        <div class="page-cta-row">
+          <a href="/request" class="btn-primary" data-cta-location="partners_hero_start_free">Start free for 60 days</a>
+          <a href="https://ops.claimhive.app/partners" class="btn-secondary" data-cta-location="partners_hero">Apply to be a partner</a>
         </div>
-        <div style="padding: 2rem 0; border-top: 1px solid var(--hive-border-subtle);">
-          <h3 style="font-family: var(--hive-font-display); font-size: 1.1875rem; font-weight: 700; color: var(--hive-navy-900); margin-bottom: 0.5rem;">How do I apply?</h3>
-          <p style="font-family: var(--hive-font-body); font-size: 1rem; color: var(--hive-text-secondary); line-height: 1.65; margin: 0;">Enter your name and email on the partner application form. You can also add an optional note. ClaimHive reviews each application, and approved partners get their own referral link.</p>
-        </div>
-        <div style="padding: 2rem 0; border-top: 1px solid var(--hive-border-subtle);">
-          <h3 style="font-family: var(--hive-font-display); font-size: 1.1875rem; font-weight: 700; color: var(--hive-navy-900); margin-bottom: 0.5rem;">How much do partners earn?</h3>
-          <p style="font-family: var(--hive-font-body); font-size: 1rem; color: var(--hive-text-secondary); line-height: 1.65; margin: 0;">Partners earn 20% of each referred seat's monthly subscription for the first 12 months. At today's $60 seat price, that's $12 a month per seat. Payouts are made by hand. No self-referrals: if the partner and the person creating the referred firm use the same email address, the referral is not credited.</p>
-        </div>
-        <div style="padding: 2rem 0; border-top: 1px solid var(--hive-border-subtle);">
-          <h3 style="font-family: var(--hive-font-display); font-size: 1.1875rem; font-weight: 700; color: var(--hive-navy-900); margin-bottom: 0.5rem;">What does ClaimHive cost for firms?</h3>
-          <p style="font-family: var(--hive-font-body); font-size: 1rem; color: var(--hive-text-secondary); line-height: 1.65; margin: 0;">ClaimHive is software for licensed U.S. public adjusting firms. Free for 60 days, then $60 per seat per month plus AI usage.</p>
-        </div>
-      <p style="font-family: var(--hive-font-body); font-size: 1.0625rem; color: var(--hive-text-secondary); line-height: 1.65; margin: 0; margin-top: 1.5rem;"><a href="/pricing" style="color: var(--hive-gold-700); text-decoration: underline; font-weight: 600;">See ClaimHive pricing</a></p>
-    </div>
-  </section>
+      </div>
+    </section>
 
-  <!-- APPLY -->
-  <section class="section-spacious" style="text-align: center; padding-top: 1rem;">
-    <div class="container container-reading">
-      <a href="https://ops.claimhive.app/partners" class="btn btn-lg btn-gold" data-cta-location="partners_page_end">
-          <span>Apply to be a partner</span>
-        </a>
-    </div>
-  </section>
+    <section class="section-day section-day--parchment">
+      <div class="day-wrap">
+        <div class="js-reveal">
+          <h2>How it works</h2>
+        </div>
+        <div class="principle-grid">
+          <article class="hub-card js-reveal">
+            <h3>1. Apply</h3>
+            <p>Enter your name and email on the partner application form. You can also add an optional note.</p>
+          </article>
+          <article class="hub-card js-reveal">
+            <h3>2. Get approved</h3>
+            <p>ClaimHive reviews each application. Approved partners get their own referral link.</p>
+          </article>
+          <article class="hub-card js-reveal">
+            <h3>3. Share your link</h3>
+            <p>Share your referral link with licensed U.S. public adjusting firms.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-day">
+      <div class="day-wrap split-day">
+        <div class="price-card js-reveal">
+          <h2>What you earn</h2>
+          <p class="price-figure"><strong>20%</strong></p>
+          <p class="program-line partners-copy">Partners earn 20% of each referred seat's monthly subscription for the first 12 months. At today's $60 seat price, that's $12 a month per seat.</p>
+          <p class="program-line">Payouts are made by hand. No self-referrals: if the partner and the person creating the referred firm use the same email address, the referral is not credited.</p>
+        </div>
+        <div class="js-reveal">
+          <h2>Who it's for</h2>
+          <p class="section-copy">The program is for people who work with public adjusting firms. You do not need a ClaimHive account to apply.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-day section-day--parchment">
+      <div class="day-wrap js-reveal">
+        <h2>Frequently asked questions</h2>
+        <div class="faq-list">
+          <details open>
+            <summary>Do I need a ClaimHive account?</summary>
+            <p>No. You can apply with your name and email without a ClaimHive account.</p>
+          </details>
+          <details open>
+            <summary>How do I apply?</summary>
+            <p>Enter your name and email on the partner application form. You can also add an optional note. ClaimHive reviews each application, and approved partners get their own referral link.</p>
+          </details>
+          <details open>
+            <summary>How much do partners earn?</summary>
+            <p>Partners earn 20% of each referred seat's monthly subscription for the first 12 months. At today's $60 seat price, that's $12 a month per seat. Payouts are made by hand. No self-referrals: if the partner and the person creating the referred firm use the same email address, the referral is not credited.</p>
+          </details>
+          <details open>
+            <summary>What does ClaimHive cost for firms?</summary>
+            <p>ClaimHive is software for licensed U.S. public adjusting firms. Free for 60 days, then $60 per seat per month plus AI usage. Your price stays locked as long as you stay subscribed. From June 1, 2027, new subscribers pay $80 per seat per month plus AI usage.</p>
+          </details>
+        </div>
+        <p class="page-note partners-pricing-link"><a href="/pricing">See ClaimHive pricing</a></p>
+      </div>
+    </section>
+
+    <section class="closing-cta">
+      <div class="day-wrap js-reveal">
+        <h2 class="closing-heading">See it on your own claims.</h2>
+        <div class="closing-actions">
+          <a href="/request" class="btn-primary" data-cta-location="partners_page_end_start_free">Start free for 60 days</a>
+          <a href="https://ops.claimhive.app/partners" class="btn-secondary" data-cta-location="partners_page_end">Apply to be a partner</a>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="site-footer">
-    <div class="container container-wide">
+    <div class="day-wrap">
       <div class="footer-top">
         <div class="footer-brand">
           <img src="assets/claim-hive-horizontal.svg" alt="ClaimHive" class="footer-logo-img" width="155" height="38" loading="lazy" decoding="async">
@@ -289,19 +278,84 @@
 
         <div class="footer-nav-col">
           <div class="footer-nav-title">Release dates</div>
-          <span style="font-size: 0.8125rem; color: #CBD5E1;">Beta: Open</span>
-          <span style="font-size: 0.8125rem; color: var(--hive-gold-honey); margin-top: 0.5rem;">✦ 24 Exclusive
-            Capabilities</span>
+          <span>Now open</span>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <div>© 2026 ClaimHive Inc. Built for licensed public adjusters across the United States.</div>
+        <div>&copy; 2027 ClaimHive Inc. Built for licensed public adjusters across the United States.</div>
         <div>No Public Model Training</div>
       </div>
     </div>
   </footer>
 
-</body>
 
+  <script>
+    (function () {
+      // Progressive scroll motion. Content is visible by default, including without JavaScript.
+      var reduceMotion = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
+      if (reduceMotion && 'IntersectionObserver' in window && !reduceMotion.matches) {
+        var root = document.documentElement;
+        var reveals = Array.prototype.slice.call(document.querySelectorAll('.js-reveal'));
+        var photos = Array.prototype.slice.call(document.querySelectorAll('.photo-slot')).filter(function (slot) {
+          return slot.querySelector('img[src]');
+        });
+        reveals = reveals.filter(function (el) {
+          return !el.classList.contains('photo-slot') || photos.indexOf(el) !== -1;
+        });
+
+        var revealObserver = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+              revealObserver.unobserve(entry.target);
+            }
+          });
+        }, { threshold: 0 });
+
+        reveals.forEach(function (el) {
+          if (el.getBoundingClientRect().top < window.innerHeight) {
+            el.classList.add('is-visible');
+          } else {
+            revealObserver.observe(el);
+          }
+        });
+        root.classList.add('has-js-reveal');
+
+        var photoObserver = null;
+        if (photos.length) {
+          photoObserver = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) entry.target.classList.add('photo-started');
+              entry.target.classList.toggle('photo-active', entry.isIntersecting);
+            });
+          }, { threshold: 0 });
+          photos.forEach(function (photo) { photoObserver.observe(photo); });
+        }
+
+        function revealFocused(event) {
+          var el = event.target.closest && event.target.closest('.js-reveal');
+          if (el) {
+            el.classList.add('is-visible');
+            revealObserver.unobserve(el);
+          }
+        }
+        document.addEventListener('focusin', revealFocused);
+
+        function onMotionPreference(event) {
+          if (!event.matches) return;
+          revealObserver.disconnect();
+          if (photoObserver) photoObserver.disconnect();
+          document.removeEventListener('focusin', revealFocused);
+          root.classList.remove('has-js-reveal');
+          reveals.forEach(function (el) { el.classList.add('is-visible'); });
+          photos.forEach(function (photo) { photo.classList.remove('photo-started', 'photo-active'); });
+        }
+        if (reduceMotion.addEventListener) reduceMotion.addEventListener('change', onMotionPreference);
+        else if (reduceMotion.addListener) reduceMotion.addListener(onMotionPreference);
+      }
+    })();
+  </script>
+
+</body>
 </html>
