@@ -1,0 +1,94 @@
+/* Launch banner copied from css/home-day.css for pages that do not load that file.
+   Colors are literal so this file does not add a :root block. Does not set color-scheme. */
+
+.announce-bar {
+  background: #14192E;
+  color: #F6F3EC;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.announce-inner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 36px;
+  padding: 0.4rem 0.75rem;
+  font-size: 0.8125rem;
+  line-height: 1.25;
+  letter-spacing: 0.005em;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.announce-dot {
+  display: inline-block;
+  margin: 0 0.5rem;
+  color: #D9A21B;
+}
+
+.announce-strong {
+  color: #F7D473;
+  font-weight: 600;
+}
+
+@media (max-width: 720px) {
+  .announce-inner {
+    font-size: 0.72rem;
+    min-height: 34px;
+    padding: 0.35rem 0.5rem;
+  }
+
+  .announce-dot {
+    margin: 0 0.32rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .announce-inner {
+    padding-left: 0.25rem;
+    padding-right: 0.25rem;
+    font-size: 0.6875rem;
+    letter-spacing: -0.015em;
+  }
+
+  .announce-dot {
+    margin: 0 0.2rem;
+  }
+}
+
+/* /start uses a fixed header. Keep the banner above it and offset the fixed chrome. */
+body.has-launch-banner .announce-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 220;
+}
+
+body.has-launch-banner .hg-header {
+  top: 36px;
+}
+
+body.has-launch-banner .hg-hero {
+  padding-top: calc(var(--hg-nav-h) + 36px + clamp(44px, 6.5vh, 84px));
+}
+
+body.has-launch-banner .hg-pile-sticky {
+  top: calc(var(--hg-nav-h) + 36px);
+}
+
+@media (max-width: 720px) {
+  body.has-launch-banner .hg-header {
+    top: 34px;
+  }
+
+  body.has-launch-banner .hg-hero {
+    padding-top: calc(var(--hg-nav-h) + 34px + clamp(44px, 6.5vh, 84px));
+  }
+
+  body.has-launch-banner .hg-pile-sticky {
+    top: calc(var(--hg-nav-h) + 34px);
+  }
+}
