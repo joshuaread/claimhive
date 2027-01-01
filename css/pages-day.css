@@ -521,3 +521,87 @@ body.page-day {
   text-decoration: underline;
   text-underline-offset: 2px;
 }
+
+/* Product: hero sample claim, built features first, coming soon as a small list. */
+.product-file {
+  padding: 1rem 1.1rem 1.15rem;
+}
+.product-file-id {
+  padding: 0.9rem 1rem;
+  border-radius: 8px;
+  background: var(--day-gold-wash);
+}
+.product-file-number,
+.product-file-kind {
+  margin: 0;
+  color: var(--day-ink-soft);
+  font-size: 0.9375rem;
+}
+.product-file-name {
+  margin: 0.2rem 0;
+  font-family: var(--day-serif);
+  font-size: 1.75rem;
+  line-height: 1.1;
+  color: var(--day-ink);
+}
+.product-file-timeline {
+  list-style: none;
+  margin: 0.75rem 0 0;
+  padding: 0;
+}
+.product-file-timeline li {
+  display: grid;
+  grid-template-columns: 4rem minmax(0, 1fr);
+  gap: 0.75rem;
+  padding: 0.6rem 0.25rem;
+  border-bottom: 1px solid var(--day-rule);
+  font-size: 0.9375rem;
+}
+.product-file-timeline li:last-child {
+  border-bottom: 0;
+}
+.product-file-timeline span {
+  color: var(--day-ink-soft);
+}
+.product-file-timeline strong {
+  font-weight: 600;
+}
+.hub-grid--two {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.soon-compact {
+  margin-top: 1.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--day-rule);
+}
+.soon-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.5rem 1.5rem;
+  color: var(--day-ink-soft);
+  font-size: 0.9375rem;
+  line-height: 1.5;
+}
+.soon-list strong {
+  color: var(--day-ink);
+  font-weight: 600;
+  margin-right: 0.35rem;
+}
+.privacy-band .day-wrap {
+  max-width: 46rem;
+}
+.privacy-band a {
+  color: var(--day-ink);
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+@media (max-width: 900px) {
+  .hub-grid--two,
+  .soon-list {
+    grid-template-columns: 1fr;
+  }
+}
