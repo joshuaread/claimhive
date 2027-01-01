@@ -33,7 +33,12 @@
 
 html {
   scroll-behavior: smooth;
+  scroll-padding-top: 84px;
   -webkit-text-size-adjust: 100%;
+}
+
+#main-content {
+  scroll-margin-top: 84px;
 }
 
 body.home-day {
@@ -250,6 +255,8 @@ a {
   z-index: 95;
   flex-direction: column;
   gap: 0.25rem;
+  overflow-y: auto;
+  -webkit-overflow-scrolling: touch;
 }
 
 .mobile-menu-drawer.open {
@@ -973,13 +980,13 @@ a {
 /* ==========================================================================
    Subtle Motion (added last, respects prefers-reduced-motion)
    ========================================================================== */
-.js-reveal {
+html.has-js-reveal .js-reveal {
   opacity: 0;
   transform: translateY(10px);
   transition: opacity 0.45s ease, transform 0.45s ease;
 }
 
-.js-reveal.is-visible {
+html.has-js-reveal .js-reveal.is-visible {
   opacity: 1;
   transform: translateY(0);
 }
@@ -988,8 +995,8 @@ a {
   html {
     scroll-behavior: auto;
   }
-  .js-reveal,
-  .js-reveal.is-visible {
+  html.has-js-reveal .js-reveal,
+  html.has-js-reveal .js-reveal.is-visible {
     opacity: 1;
     transform: none;
     transition: none;

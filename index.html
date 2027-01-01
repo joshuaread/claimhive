@@ -592,12 +592,11 @@
         });
       }
 
-      // Calm scroll reveal (respects prefers-reduced-motion)
+      // Calm scroll reveal (progressive enhancement; visible by default without JS)
       var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
       var els = document.querySelectorAll('.js-reveal');
-      if (reduced || !('IntersectionObserver' in window)) {
-        els.forEach(function (el) { el.classList.add('is-visible'); });
-      } else {
+      if (!reduced && 'IntersectionObserver' in window && els.length) {
+        document.documentElement.classList.add('has-js-reveal');
         var io = new IntersectionObserver(function (entries) {
           entries.forEach(function (entry) {
             if (entry.isIntersecting) {
