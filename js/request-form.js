@@ -12,11 +12,17 @@ const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 let isSubmitting = false;
 let lastSubmittedSignature = '';
 let lastSubmittedTime = 0;
+const REQUEST_TIMEOUT_MS = 15000;
 
 /**
- * Dispatch lead data to Google Sheets via EXACTLY ONE request.
- * Primary: fetch with mode: 'no-cors' (text/plain JSON)
- * Fallback: Hidden iframe POST only if fetch is unavailable
+ * Send the request to Google Sheets with EXACTLY ONE request and report
+ * whether the browser could send it.
+ * Resolves when the fetch completes without a network error. The endpoint is
+ * called with mode: 'no-cors', so the response is opaque and its status
+ * cannot be read; a resolved fetch means the request left the browser, not
+ * that the Sheet stored it.
+ * Rejects on a network error, after 15 seconds without a response, or when
+ * fetch is unavailable.
  */
 function dispatchToGoogleSheets(payload) {
   const signature = `${payload.Email || ''}_${payload.Shop || ''}`.toLowerCase();
@@ -24,63 +30,40 @@ function dispatchToGoogleSheets(payload) {
 
   // Deduplication guard: ignore duplicate submissions within 30 seconds
   if (signature && signature === lastSubmittedSignature && (now - lastSubmittedTime < 30000)) {
-    console.warn('[Claim Hive] Duplicate submission suppressed locally:', signature);
-    return;
+    console.warn('[Claim Hive] Duplicate submission suppressed locally.');
+    return Promise.resolve();
   }
 
-  lastSubmittedSignature = signature;
-  lastSubmittedTime = now;
-
-  console.log('[Claim Hive] Dispatching single lead to Google Sheets:', payload.Shop);
-
-  if (typeof fetch === 'function') {
-    // Send single fetch request
-    fetch(LIVE_WEBHOOK_URL, {
-      method: 'POST',
-      mode: 'no-cors',
-      cache: 'no-cache',
-      headers: { 'Content-Type': 'text/plain;charset=utf-8' },
-      body: JSON.stringify(payload)
-    }).catch(err => {
-      console.warn('[Claim Hive] Fetch failed, attempting fallback iframe:', err);
-      sendViaIframe(payload);
-    });
-  } else {
-    sendViaIframe(payload);
+  if (typeof fetch !== 'function') {
+    return Promise.reject(new Error('fetch unavailable'));
   }
-}
 
-function sendViaIframe(payload) {
-  try {
-    let iframe = document.getElementById('claim_hive_gform_sink');
-    if (!iframe) {
-      iframe = document.createElement('iframe');
-      iframe.name = 'claim_hive_gform_sink';
-      iframe.id = 'claim_hive_gform_sink';
-      iframe.style.display = 'none';
-      document.body.appendChild(iframe);
-    }
+  const controller = new AbortController();
+  let timer;
+  const timeout = new Promise((_, reject) => {
+    timer = setTimeout(() => {
+      const err = new Error('Request timed out');
+      err.name = 'TimeoutError';
+      reject(err);
+      controller.abort();
+    }, REQUEST_TIMEOUT_MS);
+  });
 
-    const hiddenForm = document.createElement('form');
-    hiddenForm.method = 'POST';
-    hiddenForm.action = LIVE_WEBHOOK_URL;
-    hiddenForm.target = 'claim_hive_gform_sink';
-    hiddenForm.style.display = 'none';
+  const request = fetch(LIVE_WEBHOOK_URL, {
+    method: 'POST',
+    mode: 'no-cors',
+    cache: 'no-cache',
+    headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+    body: JSON.stringify(payload),
+    signal: controller.signal
+  });
 
-    for (const [key, val] of Object.entries(payload)) {
-      const input = document.createElement('input');
-      input.type = 'hidden';
-      input.name = key;
-      input.value = val;
-      hiddenForm.appendChild(input);
-    }
-
-    document.body.appendChild(hiddenForm);
-    hiddenForm.submit();
-    setTimeout(() => { hiddenForm.remove(); }, 4000);
-  } catch (e) {
-    console.error('[Claim Hive] Iframe fallback error:', e);
-  }
+  return Promise.race([request, timeout]).then(() => {
+    lastSubmittedSignature = signature;
+    lastSubmittedTime = now;
+  }).finally(() => {
+    clearTimeout(timer);
+  });
 }
 
 document.addEventListener('DOMContentLoaded', () => {
@@ -98,6 +81,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   if (!form) return;
+  let failedBackup = null;
 
   // Form Submission Handler
   form.addEventListener('submit', (e) => {
@@ -143,6 +127,9 @@ document.addEventListener('DOMContentLoaded', () => {
     // Lock submission button immediately
     isSubmitting = true;
     const submitBtn = form.querySelector('button[type="submit"]');
+    const submitLabel = submitBtn ? submitBtn.innerHTML : '';
+    const errorBox = document.getElementById('request-send-error');
+    if (errorBox) errorBox.hidden = true;
     if (submitBtn) {
       submitBtn.disabled = true;
       submitBtn.innerHTML = '<span>Securing your spot...</span>';
@@ -193,31 +180,60 @@ document.addEventListener('DOMContentLoaded', () => {
       hp_website_url: (honeypot && honeypot.value) || ''
     };
 
-    // Save to local backup for offline resilience
+    // Keep one local copy of the latest attempt for offline resilience.
+    // A retry replaces the copy saved by the previous failed attempt.
     try {
       const localSubmissions = JSON.parse(localStorage.getItem('claim_hive_seats_200') || '[]');
+      if (failedBackup) {
+        const index = localSubmissions.findIndex(item =>
+          item.SubmittedAt === failedBackup.SubmittedAt && item.Email === failedBackup.Email);
+        if (index !== -1) localSubmissions.splice(index, 1);
+      }
       localSubmissions.push(payload);
       localStorage.setItem('claim_hive_seats_200', JSON.stringify(localSubmissions));
+      failedBackup = null;
     } catch (e) {}
 
-    // Trigger Analytics Event (GA4 & Clarity)
-    if (typeof window.trackClaimHiveEvent === 'function') {
-      const eventName = 'join_january';
-      window.trackClaimHiveEvent(eventName, {
-        firm_name: firmName,
-        seats_hoped: seatsNeeded,
-        cohort: cohort,
-        owner: owner,
-        referral_code: referral
-      });
-    }
+    // Dispatch EXACTLY ONCE to Google Sheets Webhook.
+    // Show the thank-you screen only after the send completes without a
+    // network error; otherwise show the error message and let them retry.
+    dispatchToGoogleSheets(payload).then(() => {
+      failedBackup = null;
+      showSuccessScreen(payload);
 
-    // Dispatch EXACTLY ONCE to Google Sheets Webhook
-    dispatchToGoogleSheets(payload);
-
-    // Show Success Screen immediately
-    showSuccessScreen(payload);
+      // Record the conversion (GA4 & Clarity) only after the send completes.
+      if (typeof window.trackClaimHiveEvent === 'function') {
+        try {
+          window.trackClaimHiveEvent('join_january', {
+            firm_name: firmName,
+            seats_hoped: seatsNeeded,
+            cohort: cohort,
+            owner: owner,
+            referral_code: referral
+          });
+        } catch (e) {
+          console.warn('[Claim Hive] Conversion event could not be recorded.');
+        }
+      }
+    }).catch((err) => {
+      failedBackup = payload;
+      console.warn('[Claim Hive] Request could not be sent:', err && err.name);
+      showSendError();
+    }).finally(() => {
+      isSubmitting = false;
+      if (submitBtn) {
+        submitBtn.disabled = false;
+        submitBtn.innerHTML = submitLabel;
+      }
+    });
   });
+
+  function showSendError() {
+    const box = document.getElementById('request-send-error');
+    if (!box) return;
+    box.hidden = false;
+    box.focus();
+  }
 
   function showSuccessScreen(data) {
     if (formContainer && successContainer) {

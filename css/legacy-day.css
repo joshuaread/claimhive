@@ -217,3 +217,8 @@ body.legacy-day .footer-bottom {
   color: var(--day-ink-soft);
   font-size: 0.875rem;
 }
+
+/* Centered legacy heroes: center the day lead under the centered heading. */
+body.legacy-day .page-hero .page-lead {
+  margin-inline: auto;
+}
