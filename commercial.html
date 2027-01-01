@@ -2,6 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8">
+  <meta name="color-scheme" content="only light">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>ClaimHive — Software for Public Adjusters</title>
   <meta name="description" content="ClaimHive helps public adjusters track claim deadlines and draft replies to claim emails in Gmail. Nothing leaves without your yes. Free for 60 days.">
@@ -29,6 +30,7 @@
   <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Merriweather:ital,wght@0,400;0,700;1,400&display=swap"></noscript>
 
   <link rel="stylesheet" href="css/home-day.css">
+  <link rel="stylesheet" href="css/home-graphics.css">
 
   <link rel="icon" href="favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="assets/favicon-32.png">
@@ -37,6 +39,7 @@
 
   <script src="js/analytics.js" defer></script>
   <script src="js/site.js?v=2026-12-30" defer></script>
+  <script src="js/home-graphics.js" defer></script>
 
   <script type="application/ld+json">
 {
@@ -227,6 +230,185 @@
       </div>
     </section>
 
+    <!-- HIVE: THE SYSTEM AT A GLANCE (from the previous homepage hero hub, restyled) -->
+    <section class="hg-hive-section" id="hive" aria-labelledby="hive-heading">
+      <div class="day-wrap">
+        <div class="hg-head">
+          <h2 class="chapter-heading" id="hive-heading">ClaimHive, at a glance.</h2>
+        </div>
+        <div class="hero-graphic-side hg-hive" role="img" aria-label="Diagram: the ClaimHive core hub connected to CRM, Chip AI and Finance, plus Growth, Weather and the client Portal, which are marked coming soon.">
+        <div id="hg-hub" class="hero-hub-stage">
+        <div class="hub-parallax-card">
+        <svg class="hub-3d-plane plane-bg" viewBox="0 0 580 540" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+        <pattern id="constellation-pattern" width="83.14" height="144" patternUnits="userSpaceOnUse">
+        <path d="M41.57,0 L83.14,24 L83.14,72 L41.57,96 L0,72 L0,24 Z" stroke="#D9A21B" stroke-opacity="0.10" stroke-width="0.8" fill="none"/>
+        <path d="M41.57,96 L83.14,120 L83.14,168 L41.57,192 L0,168 L0,120 Z" stroke="#D9A21B" stroke-opacity="0.10" stroke-width="0.8" fill="none"/>
+        <path d="M124.71,72 L166.28,96 L166.28,144 L124.71,168 L83.14,144 L83.14,96 Z" stroke="#D9A21B" stroke-opacity="0.10" stroke-width="0.8" fill="none"/>
+        <path d="M-41.57,72 L0,96 L0,144 L-41.57,168 L-83.14,144 L-83.14,96 Z" stroke="#D9A21B" stroke-opacity="0.10" stroke-width="0.8" fill="none"/>
+        <circle cx="41.57" cy="0" r="1.5" fill="#D9A21B" fill-opacity="0.25"/>
+        <circle cx="83.14" cy="24" r="1.5" fill="#D9A21B" fill-opacity="0.25"/>
+        <circle cx="83.14" cy="72" r="1.5" fill="#D9A21B" fill-opacity="0.25"/>
+        <circle cx="41.57" cy="96" r="1.5" fill="#D9A21B" fill-opacity="0.25"/>
+        <circle cx="0" cy="72" r="1.5" fill="#D9A21B" fill-opacity="0.25"/>
+        <circle cx="0" cy="24" r="1.5" fill="#D9A21B" fill-opacity="0.25"/>
+        </pattern>
+        </defs>
+        <rect width="580" height="540" fill="url(#constellation-pattern)"/>
+        </svg>
+        <svg class="hub-3d-plane plane-conduits" viewBox="0 0 580 540" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+        <filter id="gold-glow-filter" x="-30%" y="-30%" width="160%" height="160%">
+        <feGaussianBlur stdDeviation="8" result="blur"/>
+        <feComposite in="SourceGraphic" in2="blur" operator="over"/>
+        </filter>
+        </defs>
+        <line x1="290" y1="90" x2="290" y2="450" stroke="#D9A21B" stroke-opacity="0.12" stroke-width="1.2" stroke-dasharray="4 6"/>
+        <line class="pulse-stream-fwd" x1="290" y1="90" x2="290" y2="450" stroke-opacity="0.4" stroke-width="1.2"/>
+        <line class="pulse-stream-rev" x1="290" y1="450" x2="290" y2="90" stroke-opacity="0.4" stroke-width="1.2"/>
+        <line x1="134" y1="180" x2="446" y2="360" stroke="#D9A21B" stroke-opacity="0.12" stroke-width="1.2" stroke-dasharray="4 6"/>
+        <line class="pulse-stream-fwd" x1="134" y1="180" x2="446" y2="360" stroke-opacity="0.4" stroke-width="1.2"/>
+        <line class="pulse-stream-rev" x1="446" y1="360" x2="134" y2="180" stroke-opacity="0.4" stroke-width="1.2"/>
+        <line x1="134" y1="360" x2="446" y2="180" stroke="#D9A21B" stroke-opacity="0.12" stroke-width="1.2" stroke-dasharray="4 6"/>
+        <line class="pulse-stream-fwd" x1="134" y1="360" x2="446" y2="180" stroke-opacity="0.4" stroke-width="1.2"/>
+        <line class="pulse-stream-rev" x1="446" y1="180" x2="134" y2="360" stroke-opacity="0.4" stroke-width="1.2"/>
+        <polygon points="290,90 446,180 446,360 290,450 134,360 134,180" stroke="#D9A21B" stroke-opacity="0.22" stroke-width="1.2" stroke-dasharray="5 6" fill="none"/>
+        <line class="conduit-track" x1="345.4" y1="122" x2="390.6" y2="148"/>
+        <line class="pulse-stream-fwd" x1="345.4" y1="122" x2="390.6" y2="148"/>
+        <line class="pulse-stream-rev" x1="390.6" y1="148" x2="345.4" y2="122"/>
+        <line class="conduit-track" x1="446" y1="244" x2="446" y2="296"/>
+        <line class="pulse-stream-hero" x1="446" y1="244" x2="446" y2="296"/>
+        <line class="pulse-stream-rev" x1="446" y1="296" x2="446" y2="244"/>
+        <line class="conduit-track" x1="390.6" y1="392" x2="345.4" y2="418"/>
+        <line class="pulse-stream-fwd" x1="390.6" y1="392" x2="345.4" y2="418"/>
+        <line class="pulse-stream-rev" x1="345.4" y1="418" x2="390.6" y2="392"/>
+        <line class="conduit-track" x1="234.6" y1="418" x2="189.4" y2="392"/>
+        <line class="pulse-stream-fwd" x1="234.6" y1="418" x2="189.4" y2="392"/>
+        <line class="pulse-stream-rev" x1="189.4" y1="392" x2="234.6" y2="418"/>
+        <line class="conduit-track" x1="134" y1="296" x2="134" y2="244"/>
+        <line class="pulse-stream-fwd" x1="134" y1="296" x2="134" y2="244"/>
+        <line class="pulse-stream-rev" x1="134" y1="244" x2="134" y2="296"/>
+        <line class="conduit-track" x1="189.4" y1="148" x2="234.6" y2="122"/>
+        <line class="pulse-stream-fwd" x1="189.4" y1="148" x2="234.6" y2="122"/>
+        <line class="pulse-stream-rev" x1="234.6" y1="122" x2="189.4" y2="148"/>
+        <line class="conduit-track" x1="290" y1="200" x2="290" y2="154"/>
+        <line class="pulse-stream-fwd" x1="290" y1="200" x2="290" y2="154"/>
+        <line class="pulse-stream-rev" x1="290" y1="154" x2="290" y2="200"/>
+        <line class="conduit-track" x1="350.6" y1="235" x2="390.6" y2="212"/>
+        <line class="pulse-stream-fwd" x1="350.6" y1="235" x2="390.6" y2="212"/>
+        <line class="pulse-stream-rev" x1="390.6" y1="212" x2="350.6" y2="235"/>
+        <line class="conduit-track" x1="350.6" y1="305" x2="390.6" y2="328"/>
+        <line class="pulse-stream-hero" x1="350.6" y1="305" x2="390.6" y2="328"/>
+        <line class="pulse-stream-rev" x1="390.6" y1="328" x2="350.6" y2="305"/>
+        <line class="conduit-track" x1="290" y1="340" x2="290" y2="386"/>
+        <line class="pulse-stream-fwd" x1="290" y1="340" x2="290" y2="386"/>
+        <line class="pulse-stream-rev" x1="290" y1="386" x2="290" y2="340"/>
+        <line class="conduit-track" x1="229.4" y1="305" x2="189.4" y2="328"/>
+        <line class="pulse-stream-fwd" x1="229.4" y1="305" x2="189.4" y2="328"/>
+        <line class="pulse-stream-rev" x1="189.4" y1="328" x2="229.4" y2="305"/>
+        <line class="conduit-track" x1="229.4" y1="235" x2="189.4" y2="212"/>
+        <line class="pulse-stream-fwd" x1="229.4" y1="235" x2="189.4" y2="212"/>
+        <line class="pulse-stream-rev" x1="189.4" y1="212" x2="229.4" y2="235"/>
+        <circle cx="368" cy="135" r="2.4" fill="#D9A21B"/>
+        <circle cx="446" cy="270" r="2.8" fill="#D9A21B" filter="url(#gold-glow-filter)"/>
+        <circle cx="368" cy="405" r="2.8" fill="#D9A21B" filter="url(#gold-glow-filter)"/>
+        <circle cx="212" cy="405" r="2.4" fill="#D9A21B"/>
+        <circle cx="134" cy="270" r="2.4" fill="#D9A21B"/>
+        <circle cx="212" cy="135" r="2.4" fill="#D9A21B"/>
+        <circle cx="290" cy="200" r="2.8" fill="#D9A21B"/>
+        <circle cx="350.6" cy="235" r="2.8" fill="#D9A21B"/>
+        <circle cx="350.6" cy="305" r="3.6" fill="#D9A21B" filter="url(#gold-glow-filter)"/>
+        <circle cx="290" cy="340" r="2.8" fill="#D9A21B"/>
+        <circle cx="229.4" cy="305" r="2.8" fill="#D9A21B"/>
+        <circle cx="229.4" cy="235" r="2.8" fill="#D9A21B"/>
+        <circle cx="290" cy="154" r="2.6" fill="#D9A21B"/>
+        <circle cx="390.6" cy="212" r="2.6" fill="#D9A21B"/>
+        <circle cx="390.6" cy="328" r="3.6" fill="#D9A21B" filter="url(#gold-glow-filter)"/>
+        <circle cx="290" cy="386" r="2.6" fill="#D9A21B"/>
+        <circle cx="189.4" cy="328" r="2.6" fill="#D9A21B"/>
+        <circle cx="189.4" cy="212" r="2.6" fill="#D9A21B"/>
+        </svg>
+        <svg class="hub-3d-plane plane-tier1" viewBox="0 0 580 540" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <g class="hex-node" id="node-backoffice">
+        <polygon class="hex-outline" points="134,296 189.4,328 189.4,392 134,424 78.6,392 78.6,328" stroke="#D9A21B" stroke-opacity="0.55" stroke-width="1.4" fill="#FFFFFF" fill-opacity="0.94"/>
+        <circle cx="134" cy="342" r="16" fill="#FBF8F1" stroke="#D9A21B" stroke-opacity="0.45" stroke-width="1.3"/>
+        <text x="134" y="348" text-anchor="middle" font-family="'Merriweather', serif" font-size="15" font-weight="700" fill="#A18312">$</text>
+        <text x="134" y="375" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="13.5" font-weight="700" fill="#1A1A1A" letter-spacing="0.04em">FINANCE</text>
+        <text x="134" y="390" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="9" font-weight="600" fill="#718096" letter-spacing="0.05em">VIRTUAL CFO</text>
+        </g>
+        <g class="hex-node" id="node-growth">
+        <polygon class="hex-outline" points="134,116 189.4,148 189.4,212 134,244 78.6,212 78.6,148" stroke="#D9A21B" stroke-opacity="0.55" stroke-width="1.4" fill="#FFFFFF" fill-opacity="0.94"/>
+        <circle cx="134" cy="162" r="16" fill="#FBF8F1" stroke="#D9A21B" stroke-opacity="0.45" stroke-width="1.3"/>
+        <path d="M126.5,167 L132,160 L136,164 L141.5,155" stroke="#A18312" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        <text x="134" y="195" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="13.5" font-weight="700" fill="#1A1A1A" letter-spacing="0.04em">GROWTH</text>
+        <text x="134" y="210" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="9" font-weight="600" fill="#718096" letter-spacing="0.05em">REVIEWS &amp; BD</text>
+        <text class="hg-soon-full" x="134" y="224" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="6.5" font-weight="700" fill="#A18312" letter-spacing="0.04em">COMING SOON</text><text x="134" y="224" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="6.5" font-weight="700" fill="#A18312" letter-spacing="0.04em" class="hg-soon-split" aria-hidden="true"><tspan x="134" y="223.0">COMING</tspan><tspan x="134" y="253.0">SOON</tspan></text>
+        </g>
+        </svg>
+        <svg class="hub-3d-plane plane-tier2" viewBox="0 0 580 540" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <g class="hex-node" id="node-crm">
+        <polygon class="hex-outline" points="290,26 345.4,58 345.4,122 290,154 234.6,122 234.6,58" stroke="#D9A21B" stroke-opacity="0.55" stroke-width="1.4" fill="#FFFFFF" fill-opacity="0.94"/>
+        <circle cx="290" cy="72" r="16" fill="#FBF8F1" stroke="#D9A21B" stroke-opacity="0.45" stroke-width="1.3"/>
+        <path d="M283,71.5 L288,76.5 L297,67.5" stroke="#A18312" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" fill="none"/>
+        <text x="290" y="105" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="13.5" font-weight="700" fill="#1A1A1A" letter-spacing="0.04em">CRM</text>
+        <text x="290" y="120" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="9" font-weight="600" fill="#718096" letter-spacing="0.05em">PIPELINE</text>
+        </g>
+        <g class="hex-node" id="node-weather">
+        <polygon class="hex-outline" points="446,116 501.4,148 501.4,212 446,244 390.6,212 390.6,148" stroke="#D9A21B" stroke-opacity="0.55" stroke-width="1.4" fill="#FFFFFF" fill-opacity="0.94"/>
+        <circle cx="446" cy="162" r="16" fill="#FBF8F1" stroke="#D9A21B" stroke-opacity="0.45" stroke-width="1.3"/>
+        <path d="M446,153 L453,161 L446,171 L439,161 Z" stroke="#A18312" stroke-width="1.8" fill="none"/>
+        <circle cx="446" cy="162" r="2.5" fill="#D9A21B"/>
+        <text x="446" y="195" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="13.5" font-weight="700" fill="#1A1A1A" letter-spacing="0.04em">WEATHER</text>
+        <text x="446" y="210" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="9" font-weight="600" fill="#718096" letter-spacing="0.05em">RADAR &amp; ROOFS</text>
+        <text class="hg-soon-full" x="446" y="224" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="6.5" font-weight="700" fill="#A18312" letter-spacing="0.04em">COMING SOON</text><text x="446" y="224" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="6.5" font-weight="700" fill="#A18312" letter-spacing="0.04em" class="hg-soon-split" aria-hidden="true"><tspan x="446" y="223.0">COMING</tspan><tspan x="446" y="253.0">SOON</tspan></text>
+        </g>
+        <g class="hex-node" id="node-portal">
+        <polygon class="hex-outline" points="290,386 345.4,418 345.4,482 290,514 234.6,482 234.6,418" stroke="#D9A21B" stroke-opacity="0.55" stroke-width="1.4" fill="#FFFFFF" fill-opacity="0.94"/>
+        <circle cx="290" cy="432" r="16" fill="#FBF8F1" stroke="#D9A21B" stroke-opacity="0.45" stroke-width="1.3"/>
+        <circle cx="290" cy="428" r="4.8" stroke="#A18312" stroke-width="1.6" fill="none"/>
+        <path d="M281,439.5 C281,435.5 285,434 290,434 C295,434 299,435.5 299,439.5" stroke="#A18312" stroke-width="1.6" fill="none"/>
+        <text x="290" y="465" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="13.5" font-weight="700" fill="#1A1A1A" letter-spacing="0.04em">PORTAL</text>
+        <text x="290" y="480" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="9" font-weight="600" fill="#718096" letter-spacing="0.05em">MAGIC LINKS</text>
+        <text class="hg-soon-full" x="290" y="494" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="6.5" font-weight="700" fill="#A18312" letter-spacing="0.04em">COMING SOON</text><text x="290" y="494" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="6.5" font-weight="700" fill="#A18312" letter-spacing="0.04em" class="hg-soon-split" aria-hidden="true"><tspan x="290" y="493.0">COMING</tspan><tspan x="290" y="523.0">SOON</tspan></text>
+        </g>
+        </svg>
+        <svg class="hub-3d-plane plane-core" viewBox="0 0 580 540" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+        <linearGradient id="gold-stroke-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#ECCE72"/>
+        <stop offset="50%" stop-color="#D9A21B"/>
+        <stop offset="100%" stop-color="#A18312"/>
+        </linearGradient>
+        </defs>
+        <g class="hex-node hex-center">
+        <polygon class="hex-outline" points="290,200 350.6,235 350.6,305 290,340 229.4,305 229.4,235" stroke="url(#gold-stroke-gradient)" stroke-width="2.4" fill="#FAF8F3" fill-opacity="0.96"/>
+        <circle cx="290" cy="250" r="23" fill="#FAF2DC" stroke="#D9A21B" stroke-width="1.8"/>
+        <polygon points="285,242 295,242 300,250 295,258 285,258 280,250" fill="#D9A21B"/>
+        <text x="290" y="293" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="14.5" font-weight="800" fill="#7D6409" letter-spacing="0.08em">CORE HUB</text>
+        <text x="290" y="309" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="10" font-weight="700" fill="#A18312" letter-spacing="0.07em">CLAIMHIVE</text>
+        </g>
+        </svg>
+        <svg class="hub-3d-plane plane-chip" viewBox="0 0 580 540" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <defs>
+        <linearGradient id="active-cell-gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#FDF9ED" stop-opacity="0.96"/>
+        <stop offset="100%" stop-color="#F5E4B3" stop-opacity="0.92"/>
+        </linearGradient>
+        </defs>
+        <g class="hex-node active-gold" id="node-chip">
+        <polygon class="hex-fill" points="446,296 501.4,328 501.4,392 446,424 390.6,392 390.6,328" fill="url(#active-cell-gradient)" stroke="#D9A21B" stroke-width="2.6"/>
+        <circle cx="446" cy="342" r="19" fill="#FAF2DC" stroke="#D9A21B" stroke-width="1.8"/>
+        <path d="M446,331 L449.2,338.5 L457,342 L449.2,345.5 L446,353 L442.8,345.5 L435,342 L442.8,338.5 Z" fill="#D9A21B"/>
+        <text x="446" y="375" text-anchor="middle" font-family="'Plus Jakarta Sans', sans-serif" font-size="14.5" font-weight="800" fill="#7D6409" letter-spacing="0.05em">CHIP AI</text>
+        <text x="446" y="391" text-anchor="middle" font-family="'JetBrains Mono', monospace" font-size="9.5" font-weight="700" fill="#A18312" letter-spacing="0.06em">ASSISTANT</text>
+        </g>
+        </svg>
+        </div>
+        </div>
+        </div>
+      </div>
+    </section>
+
     <section class="statement-band" aria-label="Your approval">
       <div class="day-wrap js-reveal">
         <p>Nothing leaves without your yes.</p>
@@ -285,6 +467,131 @@
         </div>
       </div>
     </section>
+
+    <!-- CLAIM RUN: AGENTS WORKING ONE EXAMPLE CLAIM (from the previous homepage, restyled) -->
+    <section class="chs" id="chs" aria-labelledby="chs-heading">
+      <div class="day-wrap">
+        <div class="chs-head">
+          <div>
+            <p class="chs-eyebrow">Coming soon</p>
+            <h2 class="chs-h1" id="chs-heading">Your whole claim team,<br> working at once.</h2>
+            <p class="chs-sub">Nothing leaves without your yes.</p>
+          </div>
+          <div class="chs-foot">
+            <button type="button" class="chs-btn gold" id="chxWatch">&#9654;&nbsp; Watch the full run</button>
+            <button type="button" class="chs-btn out" id="chxReplay">Replay</button>
+          </div>
+        </div>
+        <div class="chs-board">
+          <div class="chs-prog" aria-hidden="true"><b id="chsProg"></b></div>
+          <div class="chs-stagebox" id="chsBox">
+            <div class="chs-stage" id="chsStage">
+            <svg class="chs-svg" id="chsSvg" viewBox="0 0 1000 620"><path d="M170 80 C230 80 165 60 225 60" class="chs-e"></path><path d="M170 215 C230 215 165 60 225 60" class="chs-e"></path><path d="M170 350 C230 350 165 60 225 60" class="chs-e"></path><path d="M170 485 C230 485 165 60 225 60" class="chs-e"></path><path d="M331 110 C331 137.5 331 137.5 331 165" class="chs-e"></path><path d="M331 110 C331 210 331 210 331 310" class="chs-e"></path><path d="M331 110 C331 282.5 331 282.5 331 455" class="chs-e"></path><path d="M437 495 C497 495 420 60 480 60" class="chs-e"></path><path d="M586 110 C586 137.5 586 137.5 586 165" class="chs-e"></path><path d="M692 205 C752 205 695 60 755 60" class="chs-e"></path><path d="M437 205 C497 205 420 370 480 370" class="chs-e"></path><path d="M586 420 C586 447.5 586 447.5 586 475" class="chs-e"></path><path d="M692 370 C752 370 695 60 755 60" class="chs-e"></path><path d="M861 240 C861 260 861 260 861 280" class="chs-e"></path><path d="M861 280 C861 195 861 195 861 110" class="chs-e"></path><path d="M692 515 C752 515 695 60 755 60" class="chs-e"></path><path d="M861 500 C861 515 861 515 861 530" class="chs-e"></path></svg>
+            <div class="chs-n in" data-n="email" style="left: 20px; top: 40px;">
+            <div class="chs-nh"><span>Input</span></div>
+            <div class="chs-nb">
+            <div class="chs-nn">Claim email</div>
+            <div class="chs-ns">waiting</div><div class="chs-bar"><b></b></div></div></div>
+            <div class="chs-n in" data-n="photos" style="left: 20px; top: 175px;">
+            <div class="chs-nh"><span>Input</span></div>
+            <div class="chs-nb">
+            <div class="chs-nn">24 roof photos</div>
+            <div class="chs-ns">waiting</div><div class="chs-bar"><b></b></div></div></div>
+            <div class="chs-n in" data-n="pdf" style="left: 20px; top: 310px;">
+            <div class="chs-nh"><span>Input</span></div>
+            <div class="chs-nb">
+            <div class="chs-nn">Policy PDF</div>
+            <div class="chs-ns">waiting</div><div class="chs-bar"><b></b></div></div></div>
+            <div class="chs-n in" data-n="voice" style="left: 20px; top: 445px;">
+            <div class="chs-nh"><span>Input</span></div>
+            <div class="chs-nb">
+            <div class="chs-nn">Voice note</div>
+            <div class="chs-ns">waiting</div><div class="chs-bar"><b></b></div></div></div>
+            <div class="chs-n" data-n="sort" style="left: 225px; top: 20px;">
+            <div class="chs-nh"><span>Intake</span></div>
+            <div class="chs-nb">
+            <div class="chs-nn">Claim Sorter</div>
+            <div class="chs-ns">standby</div><div class="chs-bar"><b></b></div></div></div>
+            <div class="chs-n" data-n="read" style="left: 225px; top: 165px;">
+            <div class="chs-nh"><span>Intake</span></div>
+            <div class="chs-nb">
+            <div class="chs-nn">Policy Reader</div>
+            <div class="chs-ns">standby</div><div class="chs-bar"><b></b></div></div></div>
+            <div class="chs-n" data-n="wx" style="left: 225px; top: 310px;">
+            <div class="chs-nh"><span>Intake</span></div>
+            <div class="chs-nb">
+            <div class="chs-nn">Weather Check</div>
+            <div class="chs-ns">standby</div><div class="chs-bar"><b></b></div></div></div>
+            <div class="chs-n" data-n="flag" style="left: 225px; top: 455px;">
+            <div class="chs-nh"><span>Intake</span></div>
+            <div class="chs-nb">
+            <div class="chs-nn">Red-Flag Screen</div>
+            <div class="chs-ns">standby</div><div class="chs-bar"><b></b></div></div></div>
+            <div class="chs-n" data-n="lic" style="left: 480px; top: 20px;">
+            <div class="chs-nh"><span>Legal</span></div>
+            <div class="chs-nb">
+            <div class="chs-nn">License Check</div>
+            <div class="chs-ns">standby</div><div class="chs-bar"><b></b></div></div></div>
+            <div class="chs-n" data-n="paper" style="left: 480px; top: 165px;">
+            <div class="chs-nh"><span>Representation</span></div>
+            <div class="chs-nb">
+            <div class="chs-nn">Paperwork Drafter</div>
+            <div class="chs-ns">standby</div><div class="chs-bar"><b></b></div></div></div>
+            <div class="chs-n" data-n="pol" style="left: 480px; top: 330px;">
+            <div class="chs-nh"><span>POL</span></div>
+            <div class="chs-nb">
+            <div class="chs-nn">Proof-of-Loss Builder</div>
+            <div class="chs-ns">standby</div><div class="chs-bar"><b></b></div></div></div>
+            <div class="chs-n" data-n="dl" style="left: 480px; top: 475px;">
+            <div class="chs-nh"><span>POL</span></div>
+            <div class="chs-nb">
+            <div class="chs-nn">Deadline Watch</div>
+            <div class="chs-ns">standby</div><div class="chs-bar"><b></b></div></div></div>
+            <div class="chs-n hu0" data-n="gate" style="left: 755px; top: 20px;">
+            <div class="chs-nh"><span>Human · Approval gate</span></div>
+            <div class="chs-nb">
+            <div class="chs-nn">Assigned PA</div>
+            <div class="chs-ns">available</div><div class="chs-bar"><b></b></div></div></div>
+            <div class="chs-n" data-n="carrier" style="left: 755px; top: 150px;">
+            <div class="chs-nh"><span>Carrier response</span></div>
+            <div class="chs-nb">
+            <div class="chs-nn">Carrier Pushback</div>
+            <div class="chs-ns">standby</div><div class="chs-bar"><b></b></div></div></div>
+            <div class="chs-n" data-n="fu" style="left: 755px; top: 280px;">
+            <div class="chs-nh"><span>Carrier response</span></div>
+            <div class="chs-nb">
+            <div class="chs-nn">Follow-up Writer</div>
+            <div class="chs-ns">standby</div><div class="chs-bar"><b></b></div></div></div>
+            <div class="chs-n" data-n="chk" style="left: 755px; top: 410px;">
+            <div class="chs-nh"><span>Checks</span></div>
+            <div class="chs-nb">
+            <div class="chs-nn">Check Router</div>
+            <div class="chs-ns">standby</div><div class="chs-bar"><b></b></div></div></div>
+            <div class="chs-n" data-n="inv" style="left: 755px; top: 530px;">
+            <div class="chs-nh"><span>Invoicing</span></div>
+            <div class="chs-nb">
+            <div class="chs-nn">Invoice Tracker</div>
+            <div class="chs-ns">standby</div><div class="chs-bar"><b></b></div></div></div><div class="chs-chip" style="left: 445px; top: 340px;">3 agents in parallel</div>
+            <div class="chs-chip hu" style="left: 605px; top: 116px;">review LOR + W-9</div>
+            <div class="chs-chip" style="left: 470px; top: 445px;">needs a person</div>
+            <div class="chs-chip hu" style="left: 645px; top: 116px;">review reply</div>
+            <div class="chs-chip hu" style="left: 605px; top: 116px;">one click to approve</div>
+            </div>
+            <div class="chs-pay" id="chsPay" aria-hidden="true"><div class="chs-pc">
+              <div class="chs-ring">&#10003;</div>
+              <div class="chs-pt">Claim package ready.<em>Approved by the PA.</em></div>
+              <div class="chs-pk"><span>PA Agreement</span><span>Letter of Representation</span><span>Proof of loss</span><span>Carrier reply</span><span>Check route</span></div>
+            </div></div>
+          </div>
+        </div>
+        <div class="chs-score" aria-hidden="true">
+          <span><b class="chs-n1" id="chsCount">0</b> decisions handled by Chip</span>
+          <span><b class="chs-n2" id="chsApp">0</b> approvals by your PA</span>
+        </div>
+        <p class="chs-note">Preview of a feature coming soon. Agent names and decision types come from the product's agent code. Example values are fictional.</p>
+      </div>
+    </section>
+    <div class="chs-modal" id="chxModal" role="dialog" aria-modal="true" aria-label="Full run video"><button type="button" class="chs-x" id="chxClose" aria-label="Close">&times;</button><video id="chxVid" data-src="assets/video/swarm-v2-16x9.mp4" controls playsinline preload="none"></video></div>
 
     <section class="day-chapter step-paid">
       <div class="day-wrap">
