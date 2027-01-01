@@ -34,7 +34,7 @@ ClaimHive is a cloud-based practice management and document-automation platform 
 - Website: https://claimhive.app
 - Product: https://claimhive.app/product
 - Pricing: https://claimhive.app/pricing
-- Request beta access: https://claimhive.app/request
+- Start free for 60 days: https://claimhive.app/request
 - Security: https://claimhive.app/security
 - About: https://claimhive.app/about
 - Privacy: https://claimhive.app/privacy

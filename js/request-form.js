@@ -87,31 +87,7 @@ document.addEventListener('DOMContentLoaded', () => {
   const form = document.getElementById('claim-hive-request-form');
   const formContainer = document.getElementById('request-form-container');
   const successContainer = document.getElementById('request-success-container');
-  const cohortCards = document.querySelectorAll('.cohort-card-label');
-
-  // Cohort Card Radio Toggle
-  function selectCohort(card) {
-    if (!card) return;
-    cohortCards.forEach(c => c.classList.remove('selected'));
-    card.classList.add('selected');
-    const radio = card.querySelector('input[type="radio"]');
-    if (radio) radio.checked = true;
-  }
-
-  cohortCards.forEach(card => {
-    card.addEventListener('click', () => {
-      selectCohort(card);
-    });
-  });
-
-  // URL Parameter pre-selection (?cohort=beta, ?cohort=ga, or ?cohort=january).
-  // Unknown or missing values leave the default (Beta) selected.
   const urlParams = new URLSearchParams(window.location.search);
-  const cohortKey = { beta: 'beta', ga: 'ga', january: 'ga' }[(urlParams.get('cohort') || '').toLowerCase()];
-  if (cohortKey) {
-    const card = Array.from(cohortCards).find(c => c.querySelector(`input[data-cohort="${cohortKey}"]`));
-    selectCohort(card);
-  }
 
   // If redirected from "Log in" button (?view=login)
   if (urlParams.get('view') === 'login') {
@@ -148,9 +124,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const seatsNeeded = parseInt(document.getElementById('seatsNeeded')?.value, 10) || 1;
     const currentStack = document.getElementById('currentStack')?.value || 'Not Specified';
     const openFiles = document.getElementById('openFiles')?.value || 'Not Specified';
-    const cohortRadio = document.querySelector('input[name="cohort"]:checked');
-    const cohort = cohortRadio ? cohortRadio.value : 'Beta Cohort (Nov 1, 2026)';
-    const submittedCohortKey = cohortRadio && cohortRadio.dataset.cohort === 'ga' ? 'ga' : 'beta';
+    const cohort = document.getElementById('cohort').value;
     let referral = (document.getElementById('referral')?.value || '').trim();
     if (!referral) { try { referral = localStorage.getItem('claimhive_ref') || ''; } catch(e) {} }
     // Referral may come from localStorage / ?ref= — cap its length.
@@ -226,9 +200,9 @@ document.addEventListener('DOMContentLoaded', () => {
       localStorage.setItem('claim_hive_seats_200', JSON.stringify(localSubmissions));
     } catch (e) {}
 
-    // Trigger Analytics Event (GA4 & Clarity: request_beta vs join_january)
+    // Trigger Analytics Event (GA4 & Clarity)
     if (typeof window.trackClaimHiveEvent === 'function') {
-      const eventName = submittedCohortKey === 'ga' ? 'join_january' : 'request_beta';
+      const eventName = 'join_january';
       window.trackClaimHiveEvent(eventName, {
         firm_name: firmName,
         seats_hoped: seatsNeeded,

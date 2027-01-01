@@ -264,6 +264,10 @@
   margin: 0 auto 2.25rem;
 }
 
+.page-hero-subtitle:has(+ .page-hero-subtitle) {
+  margin-bottom: var(--hive-space-4);
+}
+
 .hero-cta-group {
   display: flex;
   gap: 1.25rem;
@@ -1252,7 +1256,11 @@
 
 @media (max-width: 860px) {
   .legal-layout {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .legal-layout > * {
+    min-width: 0;
   }
   .legal-sidebar {
     position: static;
@@ -1294,6 +1302,7 @@
 }
 
 .legal-article-section {
+  overflow-wrap: anywhere;
   margin-bottom: 3rem;
   padding-bottom: 2.5rem;
   border-bottom: 1px solid var(--hive-border-whisper);
