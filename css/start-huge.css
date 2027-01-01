@@ -1737,7 +1737,7 @@ html.motion .hg-h1__line:nth-child(2)>span {
 }
 
 .hg-gm-row--dim {
-  opacity: 0.58;
+  opacity: 1;
 }
 
 .hg-gm-from {
