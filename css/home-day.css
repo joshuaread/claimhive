@@ -978,19 +978,8 @@ a {
 }
 
 /* ==========================================================================
-   Subtle Motion (added last, respects prefers-reduced-motion)
+   Reduced-motion defaults
    ========================================================================== */
-html.has-js-reveal .js-reveal {
-  opacity: 0;
-  transform: translateY(10px);
-  transition: opacity 0.45s ease, transform 0.45s ease;
-}
-
-html.has-js-reveal .js-reveal.is-visible {
-  opacity: 1;
-  transform: translateY(0);
-}
-
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
@@ -1663,4 +1652,150 @@ html.has-js-reveal .js-reveal.is-visible {
   background: linear-gradient(transparent 62%, #F3D88F 62%, #F3D88F 92%, transparent 92%);
   -webkit-box-decoration-break: clone;
   box-decoration-break: clone;
+}
+
+
+/* Photo slots: hidden until a picture is inserted. CSS alone enables populated slots without JavaScript. */
+.photo-slot {
+  display: none;
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  margin-top: clamp(2rem, 4vw, 3.5rem);
+  border-radius: 12px;
+  background: var(--day-parchment);
+}
+
+.photo-slot:has(> picture > img[src]:not([src=""]), > img[src]:not([src=""])) {
+  display: block;
+}
+
+.photo-slot picture {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.photo-slot img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.photo-slot--wide {
+  border-radius: 0;
+}
+
+.photo-slot--storm {
+  margin-top: 0;
+}
+
+.photo-slot--paid {
+  margin-top: 0;
+  margin-bottom: clamp(2rem, 4vw, 3.5rem);
+}
+
+.hero-section:has(> .photo-slot--hero > picture > img[src]:not([src=""])) {
+  padding-bottom: 0;
+}
+
+@media (max-width: 720px) {
+  .photo-slot {
+    aspect-ratio: 4 / 5;
+  }
+
+  .photo-slot:not(.photo-slot--wide) {
+    border-radius: 8px;
+  }
+}
+
+/* Scroll motion: opacity and transforms only. */
+@media (prefers-reduced-motion: no-preference) {
+  html.has-js-reveal .js-reveal {
+    opacity: 0;
+    transform: translate3d(0, 24px, 0);
+    transition: opacity 0.7s ease, transform 0.85s cubic-bezier(0.2, 0.7, 0.2, 1);
+  }
+
+  html.has-js-reveal .js-reveal.js-reveal--left {
+    --reveal-x: -56px;
+    transform: translate3d(var(--reveal-x), 0, 0);
+  }
+
+  html.has-js-reveal .js-reveal.js-reveal--right {
+    --reveal-x: 56px;
+    transform: translate3d(var(--reveal-x), 0, 0);
+  }
+
+  html.has-js-reveal .js-reveal.is-visible,
+  html.has-js-reveal .js-reveal:focus-within {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+
+  .photo-slot.photo-started img {
+    animation: day-photo-drift 12s cubic-bezier(0.25, 0.1, 0.25, 1) 1 forwards;
+    animation-play-state: paused;
+  }
+
+  .photo-slot--storm.photo-started img,
+  .photo-slot--closing.photo-started img {
+    animation-name: day-photo-drift-reverse;
+  }
+
+  .photo-slot.photo-started.photo-active img {
+    animation-play-state: running;
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) and (max-width: 720px) {
+  html.has-js-reveal .js-reveal {
+    transform: translate3d(0, 14px, 0);
+  }
+
+  html.has-js-reveal .js-reveal.js-reveal--left,
+  html.has-js-reveal .js-reveal.js-reveal--right {
+    transform: translate3d(calc(var(--reveal-x) * 0.4), 0, 0);
+  }
+
+  html.has-js-reveal .js-reveal.is-visible,
+  html.has-js-reveal .js-reveal:focus-within {
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes day-photo-drift {
+  from { transform: scale(1) translate3d(0, 0, 0); }
+  to { transform: scale(1.06) translate3d(-0.5%, -0.5%, 0); }
+}
+
+@keyframes day-photo-drift-reverse {
+  from { transform: scale(1) translate3d(0, 0, 0); }
+  to { transform: scale(1.06) translate3d(0.5%, 0.5%, 0); }
+}
+
+@media (prefers-reduced-motion: reduce), print {
+  html {
+    scroll-behavior: auto !important;
+  }
+
+  body.home-day,
+  body.home-day *,
+  body.home-day *::before,
+  body.home-day *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+
+  html.has-js-reveal .js-reveal,
+  html.has-js-reveal .js-reveal.is-visible,
+  .photo-slot img {
+    opacity: 1;
+    transform: none !important;
+  }
 }

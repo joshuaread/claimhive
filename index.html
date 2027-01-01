@@ -184,6 +184,14 @@
         </div>
         <p class="hero-privacy">ClaimHive does not use customer claim documents, estimates, photos, or messages to train public AI models or models shared across firms.</p>
       </div>
+      <!-- Photo slot (prompt 1): Early morning: adjuster seen from behind on the lawn, facing the storm-damaged house.
+           To enable, add the WebP files and insert the picture below into the empty container.
+      <picture>
+        <source media="(max-width: 720px)" type="image/webp" srcset="/assets/home/hero-phone-400.webp 400w, /assets/home/hero-phone-800.webp 800w, /assets/home/hero-phone-1200.webp 1200w" sizes="100vw" width="800" height="1000">
+        <img src="/assets/home/hero-desktop-1440.webp" srcset="/assets/home/hero-desktop-720.webp 720w, /assets/home/hero-desktop-1440.webp 1440w, /assets/home/hero-desktop-2160.webp 2160w" sizes="100vw" width="1440" height="810" alt="An adjuster stands on a front lawn in the morning, looking toward a house with storm damage" loading="eager" fetchpriority="high">
+      </picture>
+      -->
+      <div class="photo-slot photo-slot--hero photo-slot--wide" data-photo-slot="hero" data-intended-shot="Early morning: adjuster seen from behind on the lawn, facing the storm-damaged house"></div>
     </section>
 
     <section class="day-chapter step-file">
@@ -193,7 +201,7 @@
           <h2 class="chapter-heading">The whole claim, in one place.</h2>
           <p class="chapter-body">ClaimHive scans your Gmail and can create claims automatically. Other claims it finds are proposed for you to confirm or dismiss.</p>
         </div>
-        <div class="moment-card file-panorama js-reveal" role="group" aria-label="Sample claim: Alvarez claim file">
+        <div class="moment-card file-panorama js-reveal js-reveal--right" role="group" aria-label="Sample claim: Alvarez claim file">
           <div class="moment-head">
             <span class="moment-sample-tag">Sample claim</span>
             <span class="moment-meta">Mon, Jan 4 · 9:00 AM</span>
@@ -215,15 +223,24 @@
     </section>
 
     <section class="statement-band" aria-label="Your approval">
-      <div class="day-wrap">
+      <div class="day-wrap js-reveal">
         <p>Nothing leaves without your yes.</p>
       </div>
     </section>
 
+    <!-- Photo slot (prompt 3): Late morning: adjuster walking across the yard toward the storm-damaged property.
+         To enable, add the WebP files and insert the picture below into the empty container.
+    <picture>
+      <source media="(max-width: 720px)" type="image/webp" srcset="/assets/home/storm-phone-400.webp 400w, /assets/home/storm-phone-800.webp 800w, /assets/home/storm-phone-1200.webp 1200w" sizes="100vw" width="800" height="1000">
+      <img src="/assets/home/storm-desktop-1440.webp" srcset="/assets/home/storm-desktop-720.webp 720w, /assets/home/storm-desktop-1440.webp 1440w, /assets/home/storm-desktop-2160.webp 2160w" sizes="100vw" width="1440" height="810" alt="An adjuster walks across a yard toward a house with lifted roof shingles" loading="lazy" decoding="async">
+    </picture>
+    -->
+    <div class="photo-slot photo-slot--storm photo-slot--wide js-reveal" data-photo-slot="storm" data-intended-shot="Late morning: adjuster walking across the yard toward the storm-damaged property"></div>
+
     <section class="day-chapter step-deadline">
       <div class="day-wrap">
-        <div class="split-7-5 js-reveal">
-          <div class="moment-card deadline-card" role="group" aria-label="Sample claim: proof-of-loss deadline">
+        <div class="split-7-5">
+          <div class="moment-card deadline-card js-reveal js-reveal--left" role="group" aria-label="Sample claim: proof-of-loss deadline">
             <div class="moment-head">
               <span class="moment-sample-tag">Sample claim</span>
               <span class="moment-meta">Mon, Jan 4 · 12:30 PM</span>
@@ -235,7 +252,7 @@
               <p class="deadline-confirmed">Date confirmed by you</p>
             </div>
           </div>
-          <div class="chapter-copy">
+          <div class="chapter-copy js-reveal">
             <p class="chapter-time">Mon, Jan 4 · 12:30 PM</p>
             <h2 class="chapter-heading">Know what's due next.</h2>
             <p class="chapter-body">Keep proof-of-loss and other state deadlines in view. You confirm the dates for your states.</p>
@@ -246,13 +263,13 @@
 
     <section class="day-chapter step-chip">
       <div class="day-wrap">
-        <div class="split-5-7 js-reveal">
-          <div class="chapter-copy">
+        <div class="split-5-7">
+          <div class="chapter-copy js-reveal">
             <p class="chapter-time">Mon, Jan 4 · 3:45 PM</p>
             <h2 class="chapter-heading">Ask Chip.</h2>
             <p class="chapter-body">Chip answers questions about your claims. You approve any change it suggests.</p>
           </div>
-          <div class="moment-card chip-card" role="group" aria-label="Sample claim: Chip assistant">
+          <div class="moment-card chip-card js-reveal js-reveal--right" role="group" aria-label="Sample claim: Chip assistant">
             <div class="moment-head">
               <span class="moment-sample-tag">Sample claim</span>
               <span class="moment-meta">Mon, Jan 4 · 3:45 PM</span>
@@ -275,13 +292,21 @@
 
     <section class="day-chapter step-paid">
       <div class="day-wrap">
-        <div class="js-reveal">
-          <div class="step-center chapter-copy">
+        <div>
+          <div class="step-center chapter-copy js-reveal">
             <p class="chapter-time">Tue, Jan 19 · 5:30 PM</p>
             <h2 class="chapter-heading">You helped get them paid.</h2>
             <p class="chapter-body">The Alvarez claim is settled, and repairs can begin.</p>
           </div>
-          <div class="moment-card thanks-card" role="group" aria-label="Sample claim: email from the policyholder">
+          <!-- Photo slot (prompt 9): Late afternoon: adjuster shaking hands with the policyholder on the repaired house front porch.
+               To enable, add the WebP files and insert the picture below into the empty container.
+          <picture>
+            <source media="(max-width: 720px)" type="image/webp" srcset="/assets/home/paid-phone-400.webp 400w, /assets/home/paid-phone-800.webp 800w, /assets/home/paid-phone-1200.webp 1200w" sizes="calc(100vw - 36px)" width="800" height="1000">
+            <img src="/assets/home/paid-desktop-1440.webp" srcset="/assets/home/paid-desktop-720.webp 720w, /assets/home/paid-desktop-1440.webp 1440w, /assets/home/paid-desktop-2160.webp 2160w" sizes="(min-width: 1180px) 1100px, 100vw" width="1440" height="810" alt="An adjuster shakes hands with a policyholder on the front porch of a repaired house" loading="lazy" decoding="async">
+          </picture>
+          -->
+          <div class="photo-slot photo-slot--paid js-reveal" data-photo-slot="paid" data-intended-shot="Late afternoon: adjuster shaking hands with the policyholder on the repaired house front porch"></div>
+          <div class="moment-card thanks-card js-reveal js-reveal--left" role="group" aria-label="Sample claim: email from the policyholder">
             <div class="moment-head">
               <span class="moment-sample-tag">Sample claim</span>
               <span class="moment-meta">Tue, Jan 19 · 5:30 PM</span>
@@ -331,6 +356,14 @@
             <a href="/request?cohort=beta" class="text-link" data-cta-location="footer_request">Request access</a>
           </div>
         </div>
+        <!-- Photo slot (prompt 11): Dusk: adjuster holding a mug in an open doorway, with a closed laptop nearby.
+             To enable, add the WebP files and insert the picture below into the empty container.
+        <picture>
+          <source media="(max-width: 720px)" type="image/webp" srcset="/assets/home/closing-phone-400.webp 400w, /assets/home/closing-phone-800.webp 800w, /assets/home/closing-phone-1200.webp 1200w" sizes="calc(100vw - 36px)" width="800" height="1000">
+          <img src="/assets/home/closing-desktop-1440.webp" srcset="/assets/home/closing-desktop-720.webp 720w, /assets/home/closing-desktop-1440.webp 1440w, /assets/home/closing-desktop-2160.webp 2160w" sizes="(min-width: 1180px) 1100px, 100vw" width="1440" height="810" alt="An adjuster stands in an open doorway at dusk holding a mug, beside a closed laptop" loading="lazy" decoding="async">
+        </picture>
+        -->
+        <div class="photo-slot photo-slot--closing js-reveal" data-photo-slot="closing" data-intended-shot="Dusk: adjuster holding a mug in an open doorway, with a closed laptop nearby"></div>
       </div>
     </section>
   </main>
@@ -402,27 +435,68 @@
         });
       }
 
-      // Calm scroll reveal (progressive enhancement; visible by default without JS)
-      var reduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-      var els = document.querySelectorAll('.js-reveal');
-      if (!reduced && 'IntersectionObserver' in window && els.length) {
-        document.documentElement.classList.add('has-js-reveal');
-        var io = new IntersectionObserver(function (entries) {
+      // Progressive scroll motion. Content is visible by default, including without JavaScript.
+      var reduceMotion = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
+      if (reduceMotion && 'IntersectionObserver' in window && !reduceMotion.matches) {
+        var root = document.documentElement;
+        var reveals = Array.prototype.slice.call(document.querySelectorAll('.js-reveal'));
+        var photos = Array.prototype.slice.call(document.querySelectorAll('.photo-slot')).filter(function (slot) {
+          return slot.querySelector('img[src]');
+        });
+        reveals = reveals.filter(function (el) {
+          return !el.classList.contains('photo-slot') || photos.indexOf(el) !== -1;
+        });
+
+        var revealObserver = new IntersectionObserver(function (entries) {
           entries.forEach(function (entry) {
             if (entry.isIntersecting) {
               entry.target.classList.add('is-visible');
-              io.unobserve(entry.target);
+              revealObserver.unobserve(entry.target);
             }
           });
         }, { threshold: 0 });
-        els.forEach(function (el) {
-          // Keep content that is already on screen or above it visible.
+
+        reveals.forEach(function (el) {
+          // Content already on screen or above it stays visible.
           if (el.getBoundingClientRect().top < window.innerHeight) {
             el.classList.add('is-visible');
           } else {
-            io.observe(el);
+            revealObserver.observe(el);
           }
         });
+        root.classList.add('has-js-reveal');
+
+        var photoObserver = null;
+        if (photos.length) {
+          photoObserver = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) entry.target.classList.add('photo-started');
+              entry.target.classList.toggle('photo-active', entry.isIntersecting);
+            });
+          }, { threshold: 0 });
+          photos.forEach(function (photo) { photoObserver.observe(photo); });
+        }
+
+        function revealFocused(event) {
+          var el = event.target.closest && event.target.closest('.js-reveal');
+          if (el) {
+            el.classList.add('is-visible');
+            revealObserver.unobserve(el);
+          }
+        }
+        document.addEventListener('focusin', revealFocused);
+
+        function onMotionPreference(event) {
+          if (!event.matches) return;
+          revealObserver.disconnect();
+          if (photoObserver) photoObserver.disconnect();
+          document.removeEventListener('focusin', revealFocused);
+          root.classList.remove('has-js-reveal');
+          reveals.forEach(function (el) { el.classList.add('is-visible'); });
+          photos.forEach(function (photo) { photo.classList.remove('photo-started', 'photo-active'); });
+        }
+        if (reduceMotion.addEventListener) reduceMotion.addEventListener('change', onMotionPreference);
+        else if (reduceMotion.addListener) reduceMotion.addListener(onMotionPreference);
       }
     })();
   </script>
