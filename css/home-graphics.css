@@ -515,3 +515,9 @@
 @media (prefers-reduced-motion: reduce) and (max-width: 760px) {
   .commercial-page .chs-stagebox::before { display: none; }
 }
+
+/* The closing call to action no longer follows the offer, so it does not need the divider that sat under the offer. */
+.commercial-page .offer-section:not(.offer-section--early) .closing-cta {
+  border-top: 0;
+  padding-top: 0;
+}
