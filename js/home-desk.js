@@ -11,6 +11,11 @@
   if (!track) return;
 
   var reduce = window.matchMedia('(prefers-reduced-motion: reduce)');
+  /* Same queries as the CSS media rules, so both switch at the same size.
+     innerWidth differs from the CSS width when a scrollbar takes space. */
+  var mobileQuery = window.matchMedia('(max-width: 760px)');
+  var shortQuery = window.matchMedia('(max-width: 760px) and (max-height: 760px)');
+  var landscapeQuery = window.matchMedia('(max-width: 760px) and (max-height: 480px)');
   var pieces = Array.prototype.slice.call(track.querySelectorAll('[data-piece]'));
   var copy = track.querySelector('.mess-copy');
   var settled = track.querySelector('.settled');
@@ -68,20 +73,28 @@
 
     var p = progress();
     var pin = track.querySelector('.mess-pin').getBoundingClientRect();
-    var isMobile = window.innerWidth < 760;
+    var isMobile = mobileQuery.matches;
+    var landscape = landscapeQuery.matches;
     var starts = startsFor(isMobile);
     var liftAmount = smooth(clamp((p - 0.38) / 0.14));
     copy.style.opacity = '1';
     var lift = liftAmount * (isMobile ? 0 : -210);
-    if (isMobile) {
+    if (landscape) {
+      copy.style.transform = 'translate(0, -50%)';
+    } else if (isMobile) {
       copy.style.transform = 'translate(-50%, 0)';
     } else {
       copy.style.transform = 'translate(-50%, calc(-50% + ' + lift.toFixed(1) + 'px))';
     }
     var headline = copy.getBoundingClientRect();
 
-    var shortPhone = isMobile && window.innerHeight <= 760;
-    settled.style.transform = shortPhone ? 'translate(-50%, 0)' : 'translate(-50%, -50%)';
+    var shortPhone = shortQuery.matches;
+    function settledTransform(shift) {
+      if (landscape) return 'translate(0, calc(-50% + ' + shift + 'px))';
+      if (shortPhone) return 'translate(-50%, ' + shift + 'px)';
+      return 'translate(-50%, calc(-50% + ' + shift + 'px))';
+    }
+    settled.style.transform = settledTransform(0);
     var target = settled.getBoundingClientRect();
     var cx = target.left + target.width / 2;
     var cy = target.top + target.height / 2;
@@ -142,11 +155,7 @@
 
     var card = p < 0.68 ? 0 : ease(clamp((p - 0.68) / 0.24));
     settled.style.opacity = card.toFixed(3);
-    if (shortPhone) {
-      settled.style.transform = 'translate(-50%, ' + lerp(18, 0, card).toFixed(1) + 'px)';
-    } else {
-      settled.style.transform = 'translate(-50%, calc(-50% + ' + lerp(18, 0, card).toFixed(1) + 'px))';
-    }
+    settled.style.transform = settledTransform(lerp(18, 0, card).toFixed(1));
   }
 
   var ticking = false;
@@ -161,6 +170,9 @@
 
   window.addEventListener('scroll', onScroll, {passive: true});
   window.addEventListener('resize', onScroll);
+  [mobileQuery, shortQuery, landscapeQuery].forEach(function (q) {
+    if (q.addEventListener) q.addEventListener('change', onScroll);
+  });
   if (reduce.addEventListener) reduce.addEventListener('change', layout);
   layout();
 })();

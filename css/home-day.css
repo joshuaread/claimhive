@@ -1672,6 +1672,12 @@ a {
   display: block;
 }
 
+/* The settlement photo sits between the chapter text and the thank-you card.
+   Match the space above it so the card below does not touch it. */
+.photo-slot--paid {
+  margin-bottom: clamp(2rem, 4vw, 3.5rem);
+}
+
 .photo-slot picture {
   display: block;
   width: 100%;

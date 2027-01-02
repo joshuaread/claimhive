@@ -141,7 +141,7 @@
     height: 106.299213%;
   }
   /* "Coming soon" on phones: two stacked lines at a readable size. */
-  .hg-hive .hg-soon { font-size: 20px; letter-spacing: 0; transform: translateY(-10px); }
+  .hg-hive .hg-soon { font-size: 18px; letter-spacing: 0; transform: translateY(-10px); }
   .hg-hive .hg-soon tspan:last-child { transform: translateY(7px); }
   .hg-hive #node-backoffice text[font-size="15"] { font-size: 18px; }
   .hg-hive .hex-center text[font-size="14.5"] { transform: translateY(8px); }
@@ -418,6 +418,7 @@
   .chs-nn, .chs-ns { text-align: left; }
   .chs-nn { font-size: 14px; }
   .chs-ns { margin-top: 1px; font-size: 11.5px; }
+  .chs-ns { flex-wrap: wrap; overflow-wrap: anywhere; }
   .chs-bar { display: none; }
   .chs-n:not(.in)::before {
     content: "";
